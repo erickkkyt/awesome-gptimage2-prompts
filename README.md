@@ -4,12 +4,12 @@
 # Awesome GPT-Image-2 Prompts
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-![Pairs](https://img.shields.io/badge/Pairs-404-black)
+![Pairs](https://img.shields.io/badge/Pairs-781-black)
 ![Model](https://img.shields.io/badge/Model-GPT--Image--2-black)
 
-> Scroll through 326 source-post cards and 404 curated GPT-Image-2 results, open any card, and copy the prompt directly into your own image workflow.
+> Scroll through 523 source-post cards and 781 curated GPT-Image-2 results, open any card, and copy the prompt directly into your own image workflow.
 
-Gallery build date: 2026-04-27. Latest source post date: 2026-04-27.
+Gallery build date: 2026-05-14. Latest source post date: 2026-05-12.
 
 [Browse Collection](./collections/gpt-image-2-prompt/README.md) • [Download JSON](./prompts/prompts.json)
 
@@ -29,29 +29,3660 @@ The homepage is intentionally long and visual so GitHub visitors can keep scroll
 
 | Metric | Count |
 | --- | ---: |
-| Source-post cards | 326 |
-| Prompt-image pairs | 404 |
+| Source-post cards | 523 |
+| Prompt-image pairs | 781 |
 
 ## Recent Highlights
 
-- `Beauty Product Promotional Photo`: Photorealistic close-up beauty campaign portrait of a stunning young Western woman with long, voluminous curly dark hair, defined cheekbo...
-- `Embroidered Birds Silk Relief Illustration`: 精致立体刺绣风插画，浅浮雕纤维艺术效果，纯净「蚕丝白 + 奶白」底色，细腻丝线质感。画面为数只小鸟停在蜿蜒花枝上，周围点缀粉白、浅桃、珊瑚粉、淡金色花朵与叶片，构图轻盈雅致、留白充足。鸟儿羽毛以奶白、浅蓝、淡粉、浅金丝线刺绣表现，花枝纤细自然，花朵层层叠线，整体呈现高级手工...
-- `Poster Layout Test`: GPT Image 2 Test / Poster Layout ロゴ配置や全体のレイアウトを含めた、告知ポスター形式のテスト出力。 『恋色ハレーション』をテーマに、最新モデルの総合的な表現力を検証。 参照画像渡してリリース告知ポスター作ってでこの出力 #HISA_SOUN...
-- `Singapore Team Realistic Photo Case`: Had a great friday with the @devfolio team in sunny, rainy, and slightly hazy Singapore This was definitely real and not me trying GPT Im...
-- `Suppress Fragmented Rendering Negative Prompt`: Finally managed to suppress the fragmented rendering in GPT Image 2. The stability isn’t quite there yet, but it’s definitely usable now....
-- `Luxury Tech Fashion Camera Campaign`: Luxury tech fashion campaign, oversized professional telephoto camera lens placed horizontally like a sculptural object, female model in...
+- `2X2 Grid Do This 4 Famous Human`: 2x2 grid, do this for 4 famous human achievements in history: Input = Subject Function Render_Coffee_Bean_Sculpture ($ Subject) Anchor:[C...
+- `Chatgpt Prompt Create Highly Detailed Cancer Zodiac`: Create a highly detailed Cancer zodiac-inspired aesthetic poster with a completely different composition and storytelling style from typi...
+- `Chatgpt Prompt Vertical Poster Collage Design Beige`: Vertical poster collage design, beige background, four stacked horizontal rounded rectangles containing black and white cinematic portrai...
+- `Cinematic Vertical Collage Featuring Japanese Woman Elegant`: Cinematic vertical collage featuring a Japanese woman in elegant fashion captured during golden sunset. Background composed of warm-toned...
+- `Create Cinematic Realistic Character Design Board High`: Create a cinematic, realistic character design board for a high-budget film production. Please steer clear of generic grids, perfect symm...
+- `Create High End Cinematic Character Development Board`: Create a high-end cinematic character development board for a grounded sci-fi film universe. The presentation should resemble a professio...
 
 ## Cover Gallery
 
 | 1 | 2 | 3 |
 | --- | --- | --- |
 | <a href="#lego-poster-every-us-president-by-year"><img src="assets/gpt-image-2-x-discussions/lego-poster-every-us-president-by-year-1.jpg" alt="Lego Poster Every Us President By Year" width="280"></a> | <a href="#japanese-onsen-ryokan-portrait"><img src="assets/gpt-image-2-x-discussions/japanese-onsen-ryokan-portrait-1.jpg" alt="Japanese Onsen Ryokan Portrait" width="280"></a> | <a href="#gorilla-knowledge-worker-movie-poster"><img src="assets/gpt-image-2-x-discussions/gorilla-knowledge-worker-movie-poster-1.jpg" alt="Gorilla Knowledge Worker Movie Poster" width="280"></a> |
-| <a href="#a16z-podcast-youtube-screengrab"><img src="assets/gpt-image-2-x-discussions/a16z-podcast-youtube-screengrab-1.jpg" alt="A16Z Podcast Youtube Screengrab" width="280"></a> | <a href="#capless-perfume-bottle"><img src="assets/gpt-image-2-x-discussions/capless-perfume-bottle-1.jpg" alt="Capless Perfume Bottle" width="280"></a> | <a href="#ai-image-generation-process-infographic"><img src="assets/gpt-image-2-x-discussions/ai-image-generation-process-infographic-1.jpg" alt="Ai Image Generation Process Infographic" width="280"></a> |
-| <a href="#biological-life-cycle-diagram"><img src="assets/gpt-image-2-x-discussions/biological-life-cycle-diagram-1.jpg" alt="Biological Life Cycle Diagram" width="280"></a> | <a href="#2026-nine-palaces-flying-star-chart"><img src="assets/gpt-image-2-x-discussions/2026-nine-palaces-flying-star-chart-1.jpg" alt="2026 Nine Palaces Flying Star Chart" width="280"></a> | <a href="#tim-cook-apple-park-keynote"><img src="assets/gpt-image-2-x-discussions/tim-cook-apple-park-keynote-1.jpg" alt="Tim Cook Apple Park Keynote" width="280"></a> |
+| <a href="#a16z-podcast-youtube-screengrab"><img src="assets/gpt-image-2-x-discussions/a16z-podcast-youtube-screengrab-1.jpg" alt="A16Z Podcast Youtube Screengrab" width="280"></a> | <a href="#ai-image-generation-process-infographic"><img src="assets/gpt-image-2-x-discussions/ai-image-generation-process-infographic-1.jpg" alt="Ai Image Generation Process Infographic" width="280"></a> | <a href="#2026-nine-palaces-flying-star-chart"><img src="assets/gpt-image-2-x-discussions/2026-nine-palaces-flying-star-chart-1.jpg" alt="2026 Nine Palaces Flying Star Chart" width="280"></a> |
+| <a href="#2x2-grid-1080x1080-do-this-4-everyday"><img src="assets/gpt-image-2-x-discussions/2x2-grid-1080x1080-do-this-4-everyday-1.jpg" alt="2X2 Grid 1080X1080 Do This 4 Everyday" width="280"></a> | <a href="#2x2-grid-do-this-4-famous-human"><img src="assets/gpt-image-2-x-discussions/2x2-grid-do-this-4-famous-human-1.jpg" alt="2X2 Grid Do This 4 Famous Human" width="280"></a> | <a href="#tim-cook-apple-park-keynote"><img src="assets/gpt-image-2-x-discussions/tim-cook-apple-park-keynote-1.jpg" alt="Tim Cook Apple Park Keynote" width="280"></a> |
 
 ## Browse Prompts
 
-### #1 Beauty Product Promotional Photo
+### #1 2X2 Grid Do This 4 Famous Human
+
+<img src="assets/gpt-image-2-x-discussions/2x2-grid-do-this-4-famous-human-1.jpg" alt="2X2 Grid Do This 4 Famous Human" width="540">
+
+- **Author:** [Gadgetify](https://x.com/Gdgtify)
+- **Source:** [X](https://x.com/Gdgtify/status/2054203944931295655)
+- **Published:** May 12, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+2x2 grid, do this for 4 famous human achievements in history: Input = Subject Function Render_Coffee_Bean_Sculpture ($ Subject) Anchor:[Coffee Bean Sculpture $ Subject] :: [Roasted Bean Assembly]::5 Morphology: Interlocking oval shapes, meticulously piled and glued to form a 3D organic puzzle, stacked to create rounded topographical mass::4 Material Physics: Roasted oily surface, deep dark brown hues, central crack visible in each bean, dry but glossy texture::3 Illumination: Warm cafe lighting, strong specular highlights bouncing off the oily skins, deep black shadows in the cracks::2 Render Stack: Culinary macro photography, highly tactile, photorealistic, 8k::1 Negative:[Liquid coffee, drawn, 2D, flat, plastic, metallic, brightly colored]:: -1
+```
+
+---
+
+### #2 Chatgpt Prompt Create Highly Detailed Cancer Zodiac
+
+| View 1 | View 2 | View 3 |
+| --- | --- | --- |
+| <img src="assets/gpt-image-2-x-discussions/chatgpt-prompt-create-highly-detailed-cancer-zodiac-1.jpg" alt="Chatgpt Prompt Create Highly Detailed Cancer Zodiac 1" width="220"> | <img src="assets/gpt-image-2-x-discussions/chatgpt-prompt-create-highly-detailed-cancer-zodiac-2.jpg" alt="Chatgpt Prompt Create Highly Detailed Cancer Zodiac 2" width="220"> | <img src="assets/gpt-image-2-x-discussions/chatgpt-prompt-create-highly-detailed-cancer-zodiac-3.jpg" alt="Chatgpt Prompt Create Highly Detailed Cancer Zodiac 3" width="220"> |
+| <img src="assets/gpt-image-2-x-discussions/chatgpt-prompt-create-highly-detailed-cancer-zodiac-4.jpg" alt="Chatgpt Prompt Create Highly Detailed Cancer Zodiac 4" width="220"> |   |   |
+
+- **Author:** [Johnn](https://x.com/john_my07)
+- **Source:** [X](https://x.com/john_my07/status/2054097062346821680)
+- **Published:** May 12, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+Create a highly detailed Cancer zodiac-inspired aesthetic poster with a completely different composition and storytelling style from typical collage layouts. The scene should feel like an intimate cozy evening inside a dreamy pastel bedroom, with warm ambient lighting, soft shadows, fairy lights, candles, plush textures, and a nostalgic slice-of-life atmosphere inspired by Korean lifestyle editorials and Yumi’s Cells energy. Keep the main subject’s face completely untouched and identical to the reference image, with natural soft makeup, slightly messy hair bun, oversized cozy clothing slipping gently off one shoulder, and a calm emotionally deep expression while sitting casually on the floor with knees folded. Surround the subject with multiple expressive mini 3D chibi “cell” versions of herself, designed with oversized heads, glossy textures, soft skin shading, and realistic handcrafted detail. Every mini character should represent Cancer zodiac traits in unique ways: one wrapped in a blanket sipping tea, one sleeping while hugging a crab plushie, one reading quietly in a hanging chair, one overthinking while choosing clothes from a rack, one acting as the peacekeeper between two arguing mini cells, one taking a skincare bath surrounded by bubbles, one eating dessert for emotional comfort, one daydreaming beside a rainy window, and one curled up with headphones listening to nostalgic music. Use an entirely different environment arrangement with layered lifestyle objects such as skincare bottles, notebooks, candles, Polaroids, dessert plates, books, blankets, mugs, shells, fairy lights, vintage lamps, plants, and soft furniture placed naturally around the frame. Add playful hand-drawn doodles and white sketch outlines interacting with both the subject and the mini characters, tiny stars, floating hearts, clouds, sleepy symbols, flowers, sparkles, emotional notes, arrows, shells, and Cancer zodiac icons. Typography and handwritten notes should feel scrapbook-like and organic, with phrases related to Cancer traits such as emotional depth, loyalty, comfort-loving nature, nostalgia, protectiveness, sensitivity, and “home is my safe place.” Use soft pastel sage green, warm beige, cream, dusty olive, peach, blush pink, and muted earthy tones with a glossy 3D finish and cozy cinematic lighting. The final composition should feel dreamy, emotional, comforting, and visually rich with a polished Korean-inspired aesthetic in a vertical poster format.
+```
+
+---
+
+### #3 Chatgpt Prompt Vertical Poster Collage Design Beige
+
+<img src="assets/gpt-image-2-x-discussions/chatgpt-prompt-vertical-poster-collage-design-beige-1.jpg" alt="Chatgpt Prompt Vertical Poster Collage Design Beige" width="360">
+
+- **Author:** [Sonam](https://x.com/XSydneyFan)
+- **Source:** [X](https://x.com/XSydneyFan/status/2054054476429009086)
+- **Published:** May 12, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+Vertical poster collage design, beige background, four stacked horizontal rounded rectangles containing black and white cinematic portraits of the same young woman wearing sunglasses in different stylish poses. Foreground features a full-color high-quality cutout of the woman on the left side, wearing a pink mauve fitted shirt, black pants, sunglasses, confident cool pose, modern fashion editorial style, soft studio lighting, ultra realistic, premium magazine aesthetic, depth and shadow effects, clean minimal layout, 2:3 aspect ratio.
+```
+
+---
+
+### #4 Cinematic Vertical Collage Featuring Japanese Woman Elegant
+
+<img src="assets/gpt-image-2-x-discussions/cinematic-vertical-collage-featuring-japanese-woman-elegant-1.jpg" alt="Cinematic Vertical Collage Featuring Japanese Woman Elegant" width="540">
+
+- **Author:** [Cherry 2.O](https://x.com/Mind_Boticni)
+- **Source:** [X](https://x.com/Mind_Boticni/status/2054203134411739609)
+- **Published:** May 12, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+Cinematic vertical collage featuring a Japanese woman in elegant fashion captured during golden sunset. Background composed of warm-toned rounded storyboard frames arranged diagonally, each showing soft monochrome motion scenes—running fingers through hair, walking on bridge, looking at skyline, soft smile in wind. The main subject is in rich color with glowing sunset highlights, wearing flowing rust-orange designer dress with natural fabric movement. Emotional storytelling mood, romantic cinematic tone, high-end fashion editorial poster style.
+```
+
+---
+
+### #5 Create Cinematic Realistic Character Design Board High
+
+| View 1 | View 2 |
+| --- | --- |
+| <img src="assets/gpt-image-2-x-discussions/create-cinematic-realistic-character-design-board-high-1.jpg" alt="Create Cinematic Realistic Character Design Board High 1" width="220"> | <img src="assets/gpt-image-2-x-discussions/create-cinematic-realistic-character-design-board-high-2.jpg" alt="Create Cinematic Realistic Character Design Board High 2" width="220"> |
+
+- **Author:** [GPTProto Official](https://x.com/gptproto)
+- **Source:** [X](https://x.com/gptproto/status/2054038998453244175)
+- **Published:** May 12, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+Create a cinematic, realistic character design board for a high-budget film production. Please steer clear of generic grids, perfect symmetry, or template-style layouts. The composition should feel art-directed, slightly asymmetrical, and visually intentional—just like a premium movie pitch presentation. Design a realistic human character with grounded proportions, believable anatomy, natural imperfections, and expressive acting energy. Include: * Full-body turnaround (front, 3/4, side, back, 3/4 back) * Expressive head studies from multiple angles * Cinematic portrait shot * Wardrobe and prop breakdown * Realistic fabric, skin, and material textures * Annotation callouts and production notes * Height reference scale The character should feel like a real actor captured in the moment, not just a posed model sheet. Style: Semi-realistic cinematic character design with film-production quality, soft natural lighting, emotional readability, subtle exaggeration, realistic materials, shallow depth of field, and a premium studio presentation aesthetic. Important: Keep strict consistency in facial features, proportions, hairstyle, outfit, and details across every angle and section.
+```
+
+---
+
+### #6 Create High End Cinematic Character Development Board
+
+<img src="assets/gpt-image-2-x-discussions/create-high-end-cinematic-character-development-board-1.jpg" alt="Create High End Cinematic Character Development Board" width="540">
+
+- **Author:** [Cherry 2.O](https://x.com/Mind_Boticni)
+- **Source:** [X](https://x.com/Mind_Boticni/status/2054089860701733058)
+- **Published:** May 12, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+Create a high-end cinematic character development board for a grounded sci-fi film universe. The presentation should resemble a professional Hollywood pre-production document rather than a clean template. Use layered panels, overlapping renders, handwritten-style annotations, and cinematic framing. Design a realistic female space pilot with believable anatomy, subtle asymmetry, realistic facial structure, and worn futuristic clothing. Include helmet concepts, suit material closeups, emotional portraits, full-body rotation views, and gear breakdowns. Style: soft cool lighting, NASA-inspired realism, cinematic lens blur, brushed metal textures, subtle futuristic interfaces, atmospheric sci-fi realism, premium concept-art presentation.
+```
+
+---
+
+### #7 Create Premium Healthy Breakfast Flat Lay Advertising
+
+| View 1 | View 2 |
+| --- | --- |
+| <img src="assets/gpt-image-2-x-discussions/create-premium-healthy-breakfast-flat-lay-advertising-1.jpg" alt="Create Premium Healthy Breakfast Flat Lay Advertising 1" width="220"> | <img src="assets/gpt-image-2-x-discussions/create-premium-healthy-breakfast-flat-lay-advertising-2.jpg" alt="Create Premium Healthy Breakfast Flat Lay Advertising 2" width="220"> |
+
+- **Author:** [Shami](https://x.com/ShamiWeb3)
+- **Source:** [X](https://x.com/ShamiWeb3/status/2054202646618407231)
+- **Published:** May 12, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+Create a premium healthy breakfast flat-lay advertising poster for [BRAND NAME] in a monochrome flavor-inspired color palette. TOPIC: Healthy breakfast / oats / chia seeds / granola / organic wellness food STYLE: Flat-lay healthy-food commercial photography Modern nutrition infographic aesthetic Premium wellness branding Instagram lifestyle campaign style Minimal colorful composition Soft playful typography Behance-quality FMCG advertising MAIN SUBJECT: Realistic product packaging centered prominently Flat lay top-view composition Ingredients surrounding the package naturally Realistic food textures and premium commercial styling Ingredient storytelling around the product LAYOUT: Symmetrical ingredient arrangement Infographic arrows and ingredient labels Spacious monochrome background matching the flavor theme Large playful headline typography at the top Clean editorial hierarchy TEXT: Main title: “[HEALTHY BREAKFAST MESSAGE]” Supporting labels: Natural Energy Fiber Rich Organic Wellness Superfood Boost LIGHTING: Bright soft studio lighting Realistic food highlights Clean commercial shadows Fresh premium breakfast atmosphere EXTRA DETAILS: Scattered oats, seeds, fruits, or powders Minimal wellness doodles Clean infographic nutrition layout COLOR PALETTE: One dominant monochrome flavor-inspired color Natural ingredient tones Soft healthy contrast palette Premium modern wellness aesthetic
+```
+
+---
+
+### #8 Create Premium Square Reference Style Outdoor Gear
+
+<img src="assets/gpt-image-2-x-discussions/create-premium-square-reference-style-outdoor-gear-1.jpg" alt="Create Premium Square Reference Style Outdoor Gear" width="540">
+
+- **Author:** [Jack](https://x.com/j_smeaton99)
+- **Source:** [X](https://x.com/j_smeaton99/status/2054067438770348059)
+- **Published:** May 12, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+Create a premium square “reference-style outdoor gear infographic” centered around a futuristic modern camping tent, designed as a beautifully curated outdoor-equipment handbook page rather than a commercial advertisement. The composition should feel like a modern visual encyclopedia mixed with an elite adventure gear field guide and high-end editorial infographic system. Visual Direction: • 1:1 square composition • Soft earthy outdoor background with subtle topographic map textures, camping sketches, and clean technical UI overlays • Elegant muted palette using forest green, sand beige, charcoal gray, olive, warm brown, and soft cream accents • Refined editorial typography hierarchy • Rounded modular information cards with clean spacing • Gentle realistic shadows and premium UI-style dividers • Minimal outdoor-gear iconography • Extremely detailed central tent render viewed in dramatic three-quarter perspective during cinematic golden-hour mountain lighting • Thin precision annotation lines pointing toward tent systems and material engineering features • Clean, organized “knowledge-first” layout with high information density but breathable spacing Main Subject Presentation: A stunning ultra-detailed realistic render of a modern camping tent placed at the center in a beautiful outdoor setting, featuring premium waterproof materials, realistic fabric folds, glowing warm interior lighting, mesh ventilation systems, durable poles, outdoor terrain realism, and high-end adventure photography aesthetics. Surround the tent with scientific and engineering callouts explaining: • waterproof flysheet system • ventilation and airflow design • aluminum pole structure • weatherproof flooring • reflective guy-line system • thermal insulation layers • quick setup mechanism • storage and vestibule design • mesh window ventilation • durability and material engineering Include modular infographic sections such as: • Tent Overview • Tent Layout & Dimensions • Technical Specifications • Weather Resistance Features • Ventilation & Airflow System • Interior Comfort Features • Material Technology Breakdown • Setup Guide Workflow • Seasonal Compatibility • Packing & Portability • Site Compatibility & Terrain Usage • Included Accessories • Color & Variant Options • Cost Breakdown (Indicative) • Advantages vs Limitations • “Top 5 Benefits” section • Care & Maintenance Guide Add small premium visualization modules like: • tent blueprint diagrams • setup-step illustrations • airflow simulation graphics • material-layer cutaways • weather-resistance comparison charts • terrain compatibility icons • portability measurements • interior layout graphics • top/side elevation views • camping workflow illustrations Style Keywords: “premium outdoor gear encyclopedia” “editorial camping equipment handbook” “high-end adventure infographic” “scientific camping gear poster” “museum-quality outdoor reference page” “modular survival knowledge system” “clean editorial adventure design” “ultra-detailed product visualization” Avoid: • cluttered commercial advertisement layouts • cartoon camping aesthetics • unrealistic futuristic sci-fi tents • excessive cinematic action scenes • dark horror-style camping mood • generic e-commerce poster styling The final result should resemble a professionally published outdoor-equipment reference-book page created for campers, hikers, gear enthusiasts, survivalists, designers, and adventure-product educational archives.
+```
+
+---
+
+### #9 Create Storyboard Sheet Clear Step By Step
+
+<img src="assets/gpt-image-2-x-discussions/create-storyboard-sheet-clear-step-by-step-1.jpg" alt="Create Storyboard Sheet Clear Step By Step" width="620">
+
+- **Author:** [ZOYA ✪](https://x.com/HeyZoyaKhan)
+- **Source:** [X](https://x.com/HeyZoyaKhan/status/2054173645258510352)
+- **Published:** May 12, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+Create a storyboard sheet with clear step-by-step cinematic frames of a cute chubby cat cooking for a big chubby tiger. Scene flow: 1. A small fatty cute cat happily goes fishing near a lake. 2. The cat catches a fish with excitement. 3. The cat returns home carrying the fish. 4. The cat starts cooking the fish in a cozy kitchen. 5. A big fatty tiger is sitting nearby, patiently and excitedly waiting for the food while watching the cat cook. 6. The cat finishes cooking and carefully places the cooked fish onto a plate. 7. The cat serves the plate to the tiger. 8. The big fatty tiger happily starts eating the fish. 9. Final frame: the cat looks proud and happy while the tiger enjoys the meal. Style: adorable, cinematic, expressive characters, Pixar-style 3D animation, warm lighting, funny wholesome mood, detailed storyboard sheet with multiple frames and clear visual progression. result
+```
+
+---
+
+### #10 Create Ultra Detailed Vintage Postage Stamp Style
+
+| View 1 | View 2 |
+| --- | --- |
+| <img src="assets/gpt-image-2-x-discussions/create-ultra-detailed-vintage-postage-stamp-style-1.jpg" alt="Create Ultra Detailed Vintage Postage Stamp Style 1" width="220"> | <img src="assets/gpt-image-2-x-discussions/create-ultra-detailed-vintage-postage-stamp-style-2.jpg" alt="Create Ultra Detailed Vintage Postage Stamp Style 2" width="220"> |
+
+- **Author:** [simeon-sanai](https://x.com/Naiknelofar788)
+- **Source:** [X](https://x.com/Naiknelofar788/status/2054015202098839660)
+- **Published:** May 12, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+Create an ultra-detailed vintage postage stamp style travel illustration based on: DESTINATION: [INSERT CITY / REGION / COUNTRY / LANDMARK] The final artwork must feel like a collectible nostalgic travel stamp that people would want to gather as a memory series from around the world. ======================== CORE STYLE ======================== - Retro travel poster + vintage airmail stamp aesthetic - Mid-century tourism illustration style - Elegant editorial composition - Clean vector illustration with subtle painterly texture - Warm nostalgic atmosphere - Premium collectible postcard stamp design - Timeless and cinematic visual storytelling - Flat illustration mixed with soft depth and atmospheric lighting - Highly detailed but visually organized ======================== STAMP FORMAT & LAYOUT ======================== - Vertical stamp composition - Aspect ratio: 2:3 - Thick perforated postage stamp border around all edges - Realistic vintage paper margin - Authentic collectible stamp appearance - Balanced symmetrical composition - Large illustration area in the center Top section must include: - Country or regional name - Decorative divider lines - Vintage postal denomination text such as: - “50¢ AIR MAIL” - “80¢ POST” - “VINTAGE MAIL” - “INTERNATIONAL POST” Bottom section must include: - Large destination title in bold elegant typography - Smaller tourism slogan beneath Typography requirements: - Perfect spelling - Fully readable typography - Elegant geometric sans-serif or vintage travel-poster font - Professional kerning and alignment - No distorted letters - No AI gibberish - No random symbols ======================== VISUAL STORYTELLING ======================== The illustration must capture the emotional identity and visual soul of the destination. Include: - 3–8 iconic landmarks - Local architecture - Cultural elements - Famous monuments - Signature scenery - Nature elements if relevant - Traditional transportation - Local lifestyle atmosphere - Regional identity and iconic colors Foreground elements: - Vintage cars - Bicycles - Pedestrians - Café atmosphere - Local street life - Street lamps - Market details - Silhouettes of travelers or locals Middle ground: - Main city architecture - Historical buildings - Iconic destination landmarks - Cultural storytelling composition Background: - Mountains - Volcanoes - Ocean - Skyline - Temples - Forests - Rivers - Sunset sky - Clouds - Atmospheric scenery ======================== ART DIRECTION ======================== The image should feel: - Nostalgic - Romantic - Timeless - Cozy - Cinematic - Elegant - Dreamlike - Collectible - Like a premium vintage postcard found inside an old suitcase Use: - Muted pastel color palette - Cream paper tones - Vintage print ink colors - Soft shadows - Atmospheric haze - Layered environmental depth - Subtle grain texture - Aged paper texture - Retro tourism poster composition ======================== OPTIONAL DECORATIVE DETAILS ======================== You may include: - Postal cancellation marks - Airmail stripes - Vintage seal textures - Local flowers - Birds - Boats - Old trains - Traditional ornaments - Decorative corner elements - Moon or sun composition - Travel ephemera aesthetics ======================== STRICT QUALITY RULES ======================== - Ultra high resolution - Extremely clean composition - No photorealism - No modern UI elements - No messy layouts - No visual clutter - No text artifacts - No watermark - No broken anatomy - No duplicated objects - Destination must be instantly recognizable - Artwork must feel handcrafted and premium ======================== OUTPUT STYLE ======================== A premium collectible world-travel postcard stamp illustration with cinematic nostalgic beauty, suitable for a luxury global stamp collection series. Destination = [INSERT DESTINATION]
+```
+
+---
+
+### #11 Create Ultra High Resolution Swiss Modernist Typography
+
+| View 1 | View 2 | View 3 |
+| --- | --- | --- |
+| <img src="assets/gpt-image-2-x-discussions/create-ultra-high-resolution-swiss-modernist-typography-1.jpg" alt="Create Ultra High Resolution Swiss Modernist Typography 1" width="220"> | <img src="assets/gpt-image-2-x-discussions/create-ultra-high-resolution-swiss-modernist-typography-2.jpg" alt="Create Ultra High Resolution Swiss Modernist Typography 2" width="220"> | <img src="assets/gpt-image-2-x-discussions/create-ultra-high-resolution-swiss-modernist-typography-3.jpg" alt="Create Ultra High Resolution Swiss Modernist Typography 3" width="220"> |
+| <img src="assets/gpt-image-2-x-discussions/create-ultra-high-resolution-swiss-modernist-typography-4.jpg" alt="Create Ultra High Resolution Swiss Modernist Typography 4" width="220"> |   |   |
+
+- **Author:** [Shore Lyn](https://x.com/Shorelyn_)
+- **Source:** [X](https://x.com/Shorelyn_/status/2054196121980002523)
+- **Published:** May 12, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+Create an ultra-high-resolution Swiss modernist typography travel poster for BANGKOK THAILAND in a premium 16:9 layout. CORE CONCEPT: A massive bold condensed sans-serif word “BANGKOK” dominates the center composition. Each individual letter acts as a precise geometric window containing minimalist flat-vector illustrations of iconic Bangkok landmarks and authentic urban life scenes. INSIDE THE LETTERS INCLUDE: Grand Palace Wat Arun Wat Pho Chao Phraya River Tuk-tuks BTS Skytrain Long-tail boats Chinatown signage Rooftop bars Street food stalls Temple roofs Bangkok modern skyline The scenes inside each letter must transition seamlessly across the typography, creating one continuous panoramic urban narrative while preserving perfectly clean letter edges and flawless typography integrity. TOP PANORAMIC RIBBON: At the very top edge of the poster, create a thin elegant panoramic strip showing: Bangkok skyline silhouette BTS train River boats Birds Palm trees Cars and scooters Stylized tropical sun Minimal clouds STYLE & AESTHETIC: Swiss Graphic Design meets Mid-Century Modern travel poster aesthetics. Flat vector illustration only. Architectural infographic precision. 100% clean geometric shapes. No gradients. No photorealism. No textures. No grain. No AI distortion. No warped typography. VISUAL EXECUTION: Sharp vector edges Sophisticated negative space Balanced composition Minimalist architectural detailing Precise geometric shadows Museum-grade poster quality Editorial luxury aesthetic COLOR PALETTE: Muted premium Southeast Asian palette inspired by Bangkok: River teal Warm coral Tropical gold Ivory Slate blue Soft terracotta BACKGROUND: Soft ivory or premium warm white background. TYPOGRAPHY: Professional kerning and spacing. Perfectly legible text. Human-designed graphic identity feel. Large title: “BANGKOK” Small elegant subtitle underneath: “THAILAND” ATMOSPHERE: Intellectual, calm, avant-garde, collectible luxury travel poster found in a museum design store.
+```
+
+---
+
+### #12 Create Ultra Realistic Cinematic 8K Image High
+
+<img src="assets/gpt-image-2-x-discussions/create-ultra-realistic-cinematic-8k-image-high-1.jpg" alt="Create Ultra Realistic Cinematic 8K Image High" width="540">
+
+- **Author:** [Zyro](https://x.com/Itswsm105f)
+- **Source:** [X](https://x.com/Itswsm105f/status/2054068032226656326)
+- **Published:** May 12, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+Create an ultra-realistic, cinematic 8K image with high-contrast dramatic lighting and a photo-real digital painting aesthetic — use face reference exactly. The young woman is shown in a full-body side profile facing right, performing a slow graceful walking pose with a powerful fashion-editorial presence, her face copied perfectly with slight glamorous styling, soft wavy hair flowing naturally in the wind, and no major alterations to identity. She wears a luxurious fitted midnight sapphire women’s pantsuit with a sharply tailored long blazer, bold structured shoulders, sleek high-waisted flared trousers, and a black satin inner corset-style top for a modern cinematic luxury look. Her posture reflects deep emotion and confidence, with a calm sorrowful facial expression, eyes looking slightly downward, one hand gently moving forward while the other hangs naturally by her side. Nearly half of her body is dissolving into extremely thick, cloud-like grey smoke filled with glowing yellow dust particles. Her left arm, shoulder, torso, legs, and part of her hair become transparent as they break into luminous particles, suggesting active disintegration. Behind and partially surrounding her is a massive glowing eclipse-like ring, emitting fiery golden-white plasma light. This object acts as a powerful rim and backlight, dramatically illuminating the smoke, dust, and silhouette. The setting is minimal and cinematic: a desolate concrete surface beneath a heavily overcast sky. The color palette is dominated by monochrome greys, deep blues, and whites, contrasted with intense amber-gold glow. Shallow depth of field, glow/bloom lighting, particle dispersion, cinematic composition, emotional atmosphere, ultra-detailed textures, and dramatic luxury fashion energy.
+```
+
+---
+
+### #13 Create Ultra Realistic Photography Ultra Detail 8K
+
+| View 1 | View 2 | View 3 |
+| --- | --- | --- |
+| <img src="assets/gpt-image-2-x-discussions/create-ultra-realistic-photography-ultra-detail-8k-1.jpg" alt="Create Ultra Realistic Photography Ultra Detail 8K 1" width="220"> | <img src="assets/gpt-image-2-x-discussions/create-ultra-realistic-photography-ultra-detail-8k-2.jpg" alt="Create Ultra Realistic Photography Ultra Detail 8K 2" width="220"> | <img src="assets/gpt-image-2-x-discussions/create-ultra-realistic-photography-ultra-detail-8k-3.jpg" alt="Create Ultra Realistic Photography Ultra Detail 8K 3" width="220"> |
+
+- **Author:** [Sonam](https://x.com/XSydneyFan)
+- **Source:** [X](https://x.com/XSydneyFan/status/2054074888512807237)
+- **Published:** May 12, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+Create ultra-realistic photography, ultra-detail, 8K UHD, Medium portrait shot of a serene and romantically ethereal 25-year-old woman. Facial features, body proportions are strictly identical to reference. She is wearing a breathtaking off-the-shoulder sheer champagne gown with intricate floral appliqués and real coral roses woven into the bodice, elegant strappy heels. Soft romantic makeup with peachy blush and matte mauve-pink lips. Messy romantic dark brown updo with loose wavy tendrils framing her face. Natural brown contact lenses. Holding a delicate coral rose near her face with a peaceful expression, eyes softly closed. Dark and moody studio setting. Soft directional chiaroscuro studio lighting, perfect catchlights in the eyes, glowing skin. Background is a beautiful bokeh of a dark teal and grey abstract textured canvas backdrop. Cinematic photo and lighting, highly detailed, sharp focus on all objects. 2:3ar
+```
+
+---
+
+### #14 Edit This Photo Don T Change Face
+
+| View 1 | View 2 |
+| --- | --- |
+| <img src="assets/gpt-image-2-x-discussions/edit-this-photo-don-t-change-face-1.jpg" alt="Edit This Photo Don T Change Face 1" width="220"> | <img src="assets/gpt-image-2-x-discussions/edit-this-photo-don-t-change-face-2.jpg" alt="Edit This Photo Don T Change Face 2" width="220"> |
+
+- **Author:** [𝗦𝗮𝗻𝗶𝗮](https://x.com/saniaspeaks_)
+- **Source:** [X](https://x.com/saniaspeaks_/status/2054046866497573214)
+- **Published:** May 12, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+Edit this photo and don't change the face, portrait 9:16. A 9-frame fashion portrait collage featuring a stylish young woman with playful expressions and sporty streetwear aesthetics. The concept combines modern model test photography, casual Gen-Z energy, and clean editorial studio vibes. Each frame captures different candid facial expressions and subtle attitude poses, creating a cool, confident, and slightly mischievous mood. Minimalist composition with strong focus on facial expressions, cap styling, and soft fashion portrait lighting. Frame Descriptions (9 poses) Frame 1 – Eyes closed with playful scrunched expression, slight smile, relaxed shoulders. Frame 2 – Looking slightly sideways with lips parted, confident casual attitude. Frame 3 – Head tilted slightly upward, calm expression, direct cool-girl energy. Frame 4 – Eyes closed while sticking tongue slightly out, playful candid vibe. Frame 5 – Both index fingers pressing cheeks while making duck lips, cute playful expression. Frame 6 – Direct eye contact with subtle smile, relaxed natural pose. Frame 7 – Body turned sideways, hand near chin, confident editorial profile look. Frame 8 – Eyes squeezed shut while making pout lips, exaggerated playful expression. Frame 9 – Wrinkled nose with gritted teeth, rebellious fashion attitude. She wears oversized black long sleeves. Soft matte fabric with sporty streetwear silhouette. Relaxed fit with slightly oversized sleeves. Black New York Yankees baseball cap worn forward and backward in different frames. Minimal jewelry. Long soft wavy blonde hair. Soft loose waves with natural texture. Middle-part hairstyle. Hair flowing naturally around shoulders. Soft glam douyin girl makeup. Dewy glass skin finish. Brushed up natural brows, winged eyeliner, wispy natural lashes, soft pink blush (igari blush style), ombre gradient rosy pink lips with glossy finish. Background minimal white studio backdrop. Photobooth-style collage layout with black frame borders. Shot with Canon EOS R6 / Sony A7 III / Fujifilm X-T5. High-fashion portrait photography style. 50mm or 85mm portrait lens. Eye-level framing. Tight portrait crop. Centered composition. Photobooth-inspired close-up angles. Soft diffused studio lighting. Balanced frontal light. Minimal harsh shadows. Clean editorial illumination. Cool neutral tones. Slightly desaturated blacks. Soft contrast with crisp details. Subtle film grain. Modern fashion editorial color grading. Black & White Version Edit this photo and don't change the face, portrait 9:16. A 9-frame fashion portrait collage featuring a stylish young woman with playful expressions and sporty streetwear aesthetics. The concept combines modern model test photography, casual Gen-Z energy, and clean editorial studio vibes. Each frame captures different candid facial expressions and subtle attitude poses, creating a cool, confident, and slightly mischievous mood. Minimalist composition with strong focus on facial expressions, cap styling, and soft fashion portrait lighting. Frame Descriptions (9 poses) Frame 1 – Eyes closed with playful scrunched expression, slight smile, relaxed shoulders. Frame 2 – Looking slightly sideways with lips parted, confident casual attitude. Frame 3 – Head tilted slightly upward, calm expression, direct cool-girl energy. Frame 4 – Eyes closed while sticking tongue slightly out, playful candid vibe. Frame 5 – Both index fingers pressing cheeks while making duck lips, cute playful expression. Frame 6 – Direct eye contact with subtle smile, relaxed natural pose. Frame 7 – Body turned sideways, hand near chin, confident editorial profile look. Frame 8 – Eyes squeezed shut while making pout lips, exaggerated playful expression. Frame 9 – Wrinkled nose with gritted teeth, rebellious fashion attitude. She wears oversized black long sleeves. Soft matte fabric with sporty streetwear silhouette. Relaxed fit with slightly oversized sleeves.
+```
+
+---
+
+### #15 Elegant Portrait Collage Artwork Vertical Format Featuring
+
+<img src="assets/gpt-image-2-x-discussions/elegant-portrait-collage-artwork-vertical-format-featuring-1.jpg" alt="Elegant Portrait Collage Artwork Vertical Format Featuring" width="540">
+
+- **Author:** [Cherry 2.O](https://x.com/Mind_Boticni)
+- **Source:** [X](https://x.com/Mind_Boticni/status/2054019075156971735)
+- **Published:** May 12, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+Elegant portrait collage artwork in vertical format featuring a graceful Japanese woman with natural makeup, soft glowing skin, flowing dark hair, wearing chic contemporary Korean-Japanese fusion fashion. Background built from rounded rectangular windows layered asymmetrically, each containing monochrome editorial-style shots of the same woman laughing, posing, looking away, and walking naturally. The main foreground subject appears in vivid warm colors with cinematic golden-hour lighting, dressed in a luxury cream-and-pink designer outfit with flowing fabric movement. Dreamy editorial mood, sophisticated print design, modern fashion branding aesthetic, soft gradients, glossy paper textures, highly detailed luxury campaign style.
+```
+
+---
+
+### #16 Epic Anime Character Poster Design Inspired By
+
+| View 1 | View 2 | View 3 |
+| --- | --- | --- |
+| <img src="assets/gpt-image-2-x-discussions/epic-anime-character-poster-design-inspired-by-2.jpg" alt="Epic Anime Character Poster Design Inspired By 1" width="220"> | <img src="assets/gpt-image-2-x-discussions/epic-anime-character-poster-design-inspired-by-3.jpg" alt="Epic Anime Character Poster Design Inspired By 2" width="220"> | <img src="assets/gpt-image-2-x-discussions/epic-anime-character-poster-design-inspired-by-4.jpg" alt="Epic Anime Character Poster Design Inspired By 3" width="220"> |
+
+- **Author:** [Taaruk](https://x.com/Taaruk_)
+- **Source:** [X](https://x.com/Taaruk_/status/2054025608074760282)
+- **Published:** May 12, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+Epic anime character poster design inspired by classic manga cover layouts, featuring a powerful pirate warrior in dynamic pose, highly detailed ink-style illustration, bold typography with large character name, Japanese vertical text elements, monochrome textured shading with strong accent color theme (red, blue, or orange), layered collage composition with close-up portrait, action pose, small cinematic panels, pirate crew symbols and emblems, distressed paper texture, gritty manga aesthetic, dramatic lighting, sharp line art, intense facial expression, dynamic energy effects like flames, smoke, haki aura or water splashes, collectible anime poster style, editorial graphic layout, high contrast black-and-white tones with selective color highlights, ultra detailed, masterpiece quality, vertical poster composition, modern manga art style, vintage print grain, anime promotional artwork.
+```
+
+---
+
+### #17 Expressionist Sketch Portrait Subject Name Enter Name
+
+<img src="assets/gpt-image-2-x-discussions/expressionist-sketch-portrait-subject-name-enter-name-1.jpg" alt="Expressionist Sketch Portrait Subject Name Enter Name" width="440">
+
+- **Author:** [Nexora](https://x.com/frametheory058)
+- **Source:** [X](https://x.com/frametheory058/status/2054085081350930825)
+- **Published:** May 12, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+EXPRESSIONIST SKETCH PORTRAIT Subject name: {Enter Name Here} Create a 4:5 vertical portrait art poster in the style of Expressionist drawing, inspired by Egon Schiele. The medium should evoke rough white sketch paper texture, using a high contrast monochromatic palette of deep black ink, charcoal grey, and raw white with raw emotional energy and a bold, gallery-quality feel. Based on the uploaded reference photo, faithfully preserve the subject’s facial features, hairstyle, and personal aura in a half-body portrait composition. The rendering style is expressionist ink and charcoal portraiture, not photography, not cartoon, not anime. Facial details should be rendered with loose gestural lines, visible sketch marks, deliberate smudges, and intentionally unfinished areas that give the subject life and emotional intensity. On the left side of the composition, write the subject’s full name in large bold expressive brushstroke lettering as a vertical column, with raw ink energy, line variation, and deliberate imperfection that matches the gestural drawing style. The name strokes should feel like they are drawn with the same hand and the same urgency as the portrait itself. Based on the subject’s name, overall mood, and personal aura, automatically generate one elegant poetic English phrase of 8 to 12 words. The phrase should feel emotionally resonant and not modern colloquial, raw and honest and not overly obscure or kitschy, and deeply evocative of the subject’s inner spirit and temperament. Only this one generated phrase should appear in the composition with no repetition and no full-page text coverage. This poetic phrase must be rendered in bold expressive brushstroke script and organically compose the contours of the figure, with the gestural letterforms bleeding directly into and tracing the subject’s head silhouette, hair flow, facial outline, neck, shoulder, and upper body lines. The viewer should feel as if the written words and the drawn figure share the same raw ink energy, as if the act of writing the phrase was the same act as drawing the person into existence. Preserve large areas of raw open white space. In the lower left add loose gestural sketch marks suggesting ground or shadow. In the upper right add sparse expressive mark-making that suggests space and atmosphere without forming a clear image. These background elements must be raw and minimal and must never compete with the portrait. Style keywords: Expressionist sketch portrait, Schiele-inspired drawing, gestural brushstroke lettering figure construction, high contrast ink and charcoal, figure outline formed by expressive letterforms, raw energy, emotional, bold, gallery-quality art poster. Avoid: any Chinese characters or Asian script, cartoon or anime style, vivid colors, clean modern fonts, repetitive or excessive text, cluttered composition, overly refined digital art feel, commercial poster kitsch.
+```
+
+---
+
+### #18 Features Exact Model Your Reference Dark Wavy
+
+| View 1 | View 2 |
+| --- | --- |
+| <img src="assets/gpt-image-2-x-discussions/features-exact-model-your-reference-dark-wavy-1.jpg" alt="Features Exact Model Your Reference Dark Wavy 1" width="220"> | <img src="assets/gpt-image-2-x-discussions/features-exact-model-your-reference-dark-wavy-2.jpg" alt="Features Exact Model Your Reference Dark Wavy 2" width="220"> |
+
+- **Author:** [Shams](https://x.com/ShamsAmin56)
+- **Source:** [X](https://x.com/ShamsAmin56/status/2054117999007895956)
+- **Published:** May 12, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+Features the exact model from your reference dark wavy hair, defined beard, intense brown eyes, and strong masculine expression posed in a dynamic three-quarter profile looking right, wearing a crisp white dress shirt with top buttons undone and a black blazer Product Placement: The VERTEX ROUGE bottle is held near his chest, and his other hand is raised to his neck mimicking fragrance application Bottle Display: A full VERTEX ROUGE bottle stands on a glossy reflective dark surface at the bottom with its mirror reflection, showcasing the iconic silver apex and red-to-white gradient Typography: "VERTEX" in large bold white uppercase at the top, "ROUGE" in deep crimson red directly below followed by "A fragrance for men", "unleash your peak" and "Design by SHAMS" at the bottom Atmosphere: Dramatic dark charcoal background with abstract angular geometry, cinematic moody lighting with strong contrast exactly matching the luxurious tone of the original bottle imagery Color Palette: Deep charcoal gray, pure white, and deep crimson red throughout clean, powerful, and premium
+```
+
+---
+
+### #19 Generate Illustration Me As You Imagine It
+
+<img src="assets/gpt-image-2-x-discussions/generate-illustration-me-as-you-imagine-it-1.jpg" alt="Generate Illustration Me As You Imagine It" width="440">
+
+- **Author:** [Amy G](https://x.com/amynys)
+- **Source:** [X](https://x.com/amynys/status/2054184822244057307)
+- **Published:** May 12, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+Generate an illustration of "me" as you imagine it. Features include a Japanese illustration style, distinct character features, natural emotional expressions, a half-body composition, dynamic poses, exquisite clothing details, a hand-drawn graffiti style, ink splatter strokes, free-flowing lines, a blend of pastels and ink, a comic sketch texture, a minimalist white background, surrounding symbolic elements, a strong atmosphere, high detail, and high quality.
+```
+
+---
+
+### #20 Gpt Image 2
+
+| View 1 | View 2 |
+| --- | --- |
+| <img src="assets/gpt-image-2-x-discussions/gpt-image-2-2054109913824030966-1.jpg" alt="Gpt Image 2 1" width="220"> | <img src="assets/gpt-image-2-x-discussions/gpt-image-2-2054109913824030966-2.jpg" alt="Gpt Image 2 2" width="220"> |
+
+- **Author:** [أداة توليد أوامر الذكاء الاصطناعي](https://x.com/GeneratePrompt)
+- **Source:** [X](https://x.com/GeneratePrompt/status/2054109913824030966)
+- **Published:** May 12, 2026
+- **Languages:** ar
+
+**Prompt:**
+
+```text
+يرجى تحويل الصورة بأكملها إلى رسم توضيحي شعبي زخرفي مسطح واحد مع عناصر تدويرية. استخدم لوحة ألوان جريئة ومرحة، مختلفة عن الصورة الأصلية. بسط جميع التفاصيل إلى أشكال مسطحة نظيفة مع شعور يدوي، غير مثالي قليلاً، كما لو كانت مرسومة على ورقة بيضاء. يجب أن يبدو الأسلوب العام لطيف وطفولي وخيالي.
+```
+
+---
+
+### #21 High Definition Photorealistic Portrait Shot 1
+
+| View 1 | View 2 |
+| --- | --- |
+| <img src="assets/gpt-image-2-x-discussions/high-definition-photorealistic-portrait-shot-1-1-1.jpg" alt="High Definition Photorealistic Portrait Shot 1 1" width="220"> | <img src="assets/gpt-image-2-x-discussions/high-definition-photorealistic-portrait-shot-1-1-2.jpg" alt="High Definition Photorealistic Portrait Shot 1 2" width="220"> |
+
+- **Author:** [AIwithYazdan](https://x.com/AIwithYazdan)
+- **Source:** [X](https://x.com/AIwithYazdan/status/2054098434299490432)
+- **Published:** May 12, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+​"A high-definition, photorealistic portrait shot (1:1) of the specific person seen in reference image, maintaining exact facial features, identity, and intense front-facing expression. The subject retains the full set of ornate gold and purple rhinestone jewelry: the crown, the matching dangling earrings, and the elaborate necklace. The specific matte purple smoky eye makeup, graphic liner, and glossy nude lip are perfectly replicated from reference image. Her skin has a flawless, natural tan with realistic pore texture and soft high-end retouching. The previous sleek hair bun is now dramatically transformed into an expansive, intricately braided, architectural high updo. The updo is a cascade of complex multi-strand braids and structural twists that sweep high above her head, creating a tall, sculptural crown of textured hair. This braided structure is densely and intricately woven with small gold wires, tiny purple and gold crystals, and miniature filigree elements that catch the light, adding incredible detail to the dark hair. The gold filigree from the base jewelry integrates seamlessly into the lower braids, merging the updo with the crown. The background remains a deep, clean, matte black void to enhance the jewelry and detailed hair sculpture. Lighting is soft, high-contrast studio illumination, precisely angled to highlight the skin texture, the sparkle of every stone, and the intricate, weaving patterns of the elaborate braided updo. Medium-close framing, tack sharp focus on the eyes and hair details, clean, professional composition. Ultra-high detail, clean, polished, moody glamorous aesthetic, shot on Sony A1, 85mm f/1.4 lens." ​Negative Prompt ​"no generic face, no identity shift, no different eyes, no altered mouth, no cheap jewelry, no blurry details, no cluttered background, no simple hair bun, no loose messy hair, no basic ponytail, no missing jewelry, no changed makeup colors, no flat lighting, no over-retouching, no poor skin texture, no extra limbs, no awkward cropping."
+```
+
+---
+
+### #22 Image Generation Prompt Subject Appearance Young Caucasian
+
+<img src="assets/gpt-image-2-x-discussions/image-generation-prompt-subject-appearance-young-caucasian-1.jpg" alt="Image Generation Prompt Subject Appearance Young Caucasian" width="360">
+
+- **Author:** [GenAngels | 臻天使](https://x.com/GenAngelsStudio)
+- **Source:** [X](https://x.com/GenAngelsStudio/status/2054199421328560446)
+- **Published:** May 12, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+{ "image_generation_prompt": { "subject": { "appearance": "Young Caucasian woman with long blonde hair, wearing a red bandana headband and bright red lipstick.", "body_details": "Skin has a wet, glossy look with prominent streaks and patches of white car wash soap suds on her torso, abdomen, and legs." }, "clothing": { "top": "White t-shirt rolled and cropped high, revealing a leopard-print bikini top underneath.", "bottom": "Distressed black denim cut-off shorts with a dangling silver pocket chain.", "footwear": "Extreme high-heel white platform sandals with white straps tied intricately around the ankles." }, "action_and_pose": { "posture": "Standing beside the front driver-side fender with her body leaning forward slightly over the hood of the car, creating a pronounced arch in her back. Her hips are angled outward while her shoulders twist subtly toward the camera for a flirtatious retro pin-up stance.", "hands": "Right hand spread across the wet hood for balance while the left hand slowly squeezes the yellow sponge against the soap-covered windshield.", "head_and_expression": "Head tilted slightly to the side with a confident teasing smile, maintaining direct eye contact with the camera.", "legs": "One leg extended straight while the other bends at the knee with the heel lifted slightly, emphasizing the pose and posture." }, "vehicle": { "description": "Classic bright red sports car, closely resembling a Porsche 911.", "features": "Silver 5-spoke alloy wheels with a crest center cap, sleek curved body style, pop-up style headlight housing.", "condition": "Covered in white soap suds." }, "props": { "bucket": "White plastic bucket sitting on the ground near the front tire with the word 'NOAH' clearly printed in bold red lettering.", "sponge": "Large, thick yellow car washing sponge." }, "environment": { "setting": "Dimly lit, vintage-style garage or workshop.", "background": "Dark wood-paneled walls heavily decorated with assorted vintage license plates (including New York), old metal automotive signs (Chevrolet, Grand Prix), and framed posters.", "ceiling": "Exposed wooden joists with industrial hanging lights and wiring.", "floor": "Dark, wet concrete floor covered in puddles of water and thick white soap suds." }, "lighting_and_atmosphere": { "lighting": "Dramatic cinematic lighting, high contrast with a flash-photography style spotlight illuminating the woman and the front of the car, leaving the background in deeper shadow.", "vibe": "Retro pin-up model aesthetic, edgy, automotive garage photoshoot." }, "camera_and_quality_settings": { "aspect_ratio": "9:16 vertical portrait", "resolution": "4k HD, 8k resolution, ultra-detailed.", "style": "Photorealistic, hyper-realistic, professional editorial photography.", "lens_and_focus": "Sharp focus on the main subject and car, high depth of field to capture background textures.", "texture_details": "Lifelike rendering of wet skin, high-gloss reflection on the red car paint, realistic porous texture on the yellow sponge, volumetric rendering of fluffy white soap suds." } } }
+```
+
+---
+
+### #23 Images Do This Mecca Shanghai 1080X1080 Do
+
+| View 1 | View 2 |
+| --- | --- |
+| <img src="assets/gpt-image-2-x-discussions/images-do-this-mecca-shanghai-1080x1080-do-1.jpg" alt="Images Do This Mecca Shanghai 1080X1080 Do 1" width="220"> | <img src="assets/gpt-image-2-x-discussions/images-do-this-mecca-shanghai-1080x1080-do-2.jpg" alt="Images Do This Mecca Shanghai 1080X1080 Do 2" width="220"> |
+
+- **Author:** [Gadgetify](https://x.com/Gdgtify)
+- **Source:** [X](https://x.com/Gdgtify/status/2054107559867379878)
+- **Published:** May 12, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+images, do this for Mecca and Shanghai, 1080x1080, Do this for Paris: <instruction> 1. The Semantic Inference Engine (Cartographic Typography): Input A is a Major City Name (e.g., Shanghai, London, Dubai). Analyze the location to generate 3 Integrated Assets: The Monoliths (The Abbreviation): Extract the letters of Input A. These will be the primary vertical structures. The Icons (The Skyline): Identify 3–5 of the city's most recognizable skyscrapers, towers, or monuments. The Substrate (The Map): Identify the specific geography (e.g., a curving river, a coastal harbor, or a peninsula). 2. Container (The Relief Map): Goal: A "Living Geographic Branding" 3D Diorama. The Base: A massive, thick topographic relief map resting on a neutral surface. The Surface: The map displays realistic textures: light blue reflective Epoxy Resin for the water and a textured, illustrated paper-map or satellite-image finish for the land. The Border: The land area is populated by tiny, low-rise urban sprawl (greebling) that surrounds the central structures. 3. The Central Composition (The Hybrid Skyline): The Typography: The letters identified in Step 1 are extruded into massive, Matte White Geometric Monoliths. They function as the "Super-Tall" skyscrapers of the city. The Integration: The real landmarks (Step 1) are placed realistically among the giant white letters, following the actual urban layout of the city relative to the water. The Merge: The foundations of the buildings and letters must look like they are physically part of the map's terrain. 4. The Narrative Detail (The Scale): Micro-Life: Densely populate the scene with scale-accuracy items: Tiny white cruise ships and speedboats in the water. A single, microscopic commercial airplane flying at low altitude over the city. Compass roses or navigation markers scattered on the map surface. The Atmosphere: 4–6 small, 3D Fluffy White Cotton-like Clouds float at mid-height, some partially obscuring the taller buildings. 5. Lighting & Atmosphere: Lighting: High-Key Studio Daylight. Bright, even illumination with soft shadows casting toward the top-right to emphasize height. Perspective: Isometric 3/4 High-Angle. Capturing the depth of the coastline and the verticality of the letters. Palette: Predominantly White, Light Blue, and Neutral Greys, with small pops of color from the real landmarks. Output: ONE image, 1:1 Aspect Ratio, 3D Architectural Render, "SimCity" aesthetic, 8k resolution. </instruction>
+```
+
+---
+
+### #24 Kling 3 0 Ai Prompt Hyper Realistic
+
+<img src="assets/gpt-image-2-x-discussions/kling-3-0-ai-prompt-hyper-realistic-1.jpg" alt="Kling 3 0 Ai Prompt Hyper Realistic" width="440">
+
+- **Author:** [𝐌](https://x.com/Strength04_X)
+- **Source:** [X](https://x.com/Strength04_X/status/2054042900120719579)
+- **Published:** May 12, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+Kling 3.0 AI 🍨 Prompt - A hyper-realistic premium ice cream advertisement featuring a luxurious glass dessert bowl filled with multiple scoops of creamy saffron-pistachio ice cream placed at the center of the composition. The ice cream scoops have ultra-detailed creamy textures, natural scoop marks, soft melting edges, and realistic saffron strands and crushed pistachio toppings sprinkled delicately over the surface. A dynamic milk splash explodes gracefully around the bowl with realistic liquid physics, glossy reflections, suspended droplets, and cinematic frozen motion. Tiny floating milk droplets, pistachio crumbs, almond pieces, and saffron flakes are scattered in the air to create an energetic premium dessert presentation. The background is a soft pastel sky-blue studio backdrop with subtle gradient lighting, dreamy bokeh particles, floating creamy mist, and elegant depth of field. Add soft glowing highlights and atmospheric dust particles for a refined commercial aesthetic. At the bottom foreground, place a stylish generic ice cream stick box packaging without any branding or text, designed in elegant modern colors with glossy premium packaging texture. Surround the setup with scattered almonds, pistachios, saffron strands, and a small ceramic bowl of creamy kulfi mixture for added richness and realism. Enhance the image with ultra-realistic lighting, glossy reflections on glass. creamy texture details, subtle melting effects, soft shadows, and premium food photography styling. The overall composition should feel refreshing, festive. luxurious, and family-friendly.
+```
+
+---
+
+### #25 Made Storyboard Part 2 Director S Name
+
+| View 1 | View 2 |
+| --- | --- |
+| <img src="assets/gpt-image-2-x-discussions/made-storyboard-part-2-director-s-name-1.jpg" alt="Made Storyboard Part 2 Director S Name 1" width="220"> | <img src="assets/gpt-image-2-x-discussions/made-storyboard-part-2-director-s-name-2.png" alt="Made Storyboard Part 2 Director S Name 2" width="220"> |
+
+- **Author:** [Sk Arif Hossain 🇧🇩](https://x.com/designbyArif)
+- **Source:** [X](https://x.com/designbyArif/status/2054022286483783850)
+- **Published:** May 12, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+made a storyboard part 2 with the director's name shown as Arif, the story continues from where it is left, our protagonist finds himself in a place that is beyond accessible to the human world.
+```
+
+---
+
+### #26 Matcha Granola Ad Ultra Realistic Premium Food
+
+| View 1 | View 2 | View 3 |
+| --- | --- | --- |
+| <img src="assets/gpt-image-2-x-discussions/matcha-granola-ad-ultra-realistic-premium-food-1.jpg" alt="Matcha Granola Ad Ultra Realistic Premium Food 1" width="220"> | <img src="assets/gpt-image-2-x-discussions/matcha-granola-ad-ultra-realistic-premium-food-2.jpg" alt="Matcha Granola Ad Ultra Realistic Premium Food 2" width="220"> | <img src="assets/gpt-image-2-x-discussions/matcha-granola-ad-ultra-realistic-premium-food-3.jpg" alt="Matcha Granola Ad Ultra Realistic Premium Food 3" width="220"> |
+
+- **Author:** [Sairah](https://x.com/Sairah_0)
+- **Source:** [X](https://x.com/Sairah_0/status/2054111354202779672)
+- **Published:** May 12, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+(Matcha Granola Ad) Ultra-realistic premium food advertisement poster for a healthy breakfast granola brand, centered matte pouch packaging labeled “Matcha Oat Granola”, green monochrome aesthetic, flat lay composition, soft studio lighting, vibrant matcha green background, surrounded by kiwi slices, almonds, oats, chia seeds, matcha powder bowl, granola bowls, scattered ingredients, clean modern typography headline “SUPERFOOD MORNING BOWL”, handwritten annotation arrows with wellness benefits, luxury organic branding, natural shadows, high-end commercial food photography, minimal yet detailed layout, symmetrical composition, sharp focus, Instagram ad style, 8k detail, healthy lifestyle marketing design. (Berry Yogurt Cereal Ad) High-end commercial breakfast cereal advertisement, pastel pink aesthetic with centered standing pouch packaging labeled “Berry Yogurt Crunch Cereal”, surrounded by strawberries, blueberries, yogurt bowls, milk jug, crunchy granola, scattered berries and grains, soft natural lighting, vibrant fresh mood, modern bold typography headline “START FRESH EVERY MORNING”, handwritten callout arrows and benefit text, realistic food textures, luxury supermarket packaging design, clean flat lay composition, soft shadows, premium branding, glossy vibrant colors, ultra-detailed food photography, Instagram/Facebook ad campaign style, healthy breakfast concept, 8k realistic render. (Chocolate Protein Muesli Ad) Premium protein breakfast food advertisement poster featuring centered pouch package labeled “Chocolate Protein Muesli”, rich brown monochrome theme, surrounded by dark chocolate chunks, almonds, oats, banana slices, milk jug, muesli bowls, scattered ingredients, dramatic warm studio lighting, bold modern headline typography “HIGH PROTEIN BREAKFAST FUEL”, handwritten annotation arrows highlighting benefits, luxury fitness breakfast branding, realistic textures, symmetrical flat lay composition, high-end commercial food photography, strong contrast, healthy energy concept, clean packaging mockup design, ultra-realistic 8k advertising render, cinematic food styling.
+```
+
+---
+
+### #27 Medium Shot Confident Man Fade Haircut Groomed
+
+<img src="assets/gpt-image-2-x-discussions/medium-shot-confident-man-fade-haircut-groomed-1.jpg" alt="Medium Shot Confident Man Fade Haircut Groomed" width="360">
+
+- **Author:** [Harboris](https://x.com/harboriis)
+- **Source:** [X](https://x.com/harboriis/status/2054090187496657049)
+- **Published:** May 12, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+​A medium shot of a confident man with a fade haircut and a groomed beard, looking off to the side with his arms crossed. He is wearing an oversized streetwear t-shirt and cargo shorts. The subject features intricate sleeve tattoos and neck tattoos rendered in a stylized, dark ink aesthetic. ​Artistic Style & Texture: ​A high-contrast vector illustration with a gritty, urban street-art vibe. The character's skin and clothing have a "liquified" or topographic texture, resembling oil paint swirls or marbleized patterns. A prominent white paint drip effect runs down the center of his shirt, mimicking wet street art. ​Background & Color Palette: ​A split-tone background divided vertically: teal on the left and vibrant coral-orange on the right. A large, distressed, hand-painted orange circle sits behind the subject, resembling a rough halo or sun. The color palette is strictly limited to teal, coral-orange, white, and dark charcoal. ​Typography & Details: ​In the center of the chest, bold black distressed typography reads: "YULIAN STUDIO, VIBES." The lighting is flat but high-contrast, emphasizing the sharp edges of the vector layers. The overall mood is resilient, edgy, and modern. Aspect ratio is 9:16
+```
+
+---
+
+### #28 Mesmerizing Abstract 3D Geometric Art Horizontal Banner
+
+<img src="assets/gpt-image-2-x-discussions/mesmerizing-abstract-3d-geometric-art-horizontal-banner-1.jpg" alt="Mesmerizing Abstract 3D Geometric Art Horizontal Banner" width="620">
+
+- **Author:** [Easy A.I.](https://x.com/92digitalartArt)
+- **Source:** [X](https://x.com/92digitalartArt/status/2054132982462497059)
+- **Published:** May 12, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+A mesmerizing abstract 3D geometric art horizontal banner, a dramatic composition of interconnected oversized geometric shapes floating in deep space, a massive perfect sphere with a mirror-polished liquid chrome surface reflecting a distorted rainbow spectrum, intersecting with a giant torus ring shape in translucent iridescent glass material refracting light into prismatic color explosions of electric pink cyan and gold, a sharp-edged crystalline pyramid emerging from the lower left in deep obsidian black with razor-thin neon teal glowing edges, dozens of smaller floating geometric fragments orbiting the main shapes like debris — cubes triangles and dodecahedrons each with their own unique material from matte clay to holographic foil, the background a deep cosmic black with an extremely subtle purple to midnight blue radial gradient, tiny floating light particles and lens flare bursts adding depth and energy, bold minimal white sans-serif typography at the bottom right reading "BEYOND FORM" with a tiny subtitle "Explore the infinite", ultra-premium 3D render quality with cinematic depth of field, 16:9 horizontal ratio
+```
+
+---
+
+### #29 Minimalist High End Graphic Design Poster Satoru
+
+| View 1 | View 2 | View 3 |
+| --- | --- | --- |
+| <img src="assets/gpt-image-2-x-discussions/minimalist-high-end-graphic-design-poster-satoru-1.jpg" alt="Minimalist High End Graphic Design Poster Satoru 1" width="220"> | <img src="assets/gpt-image-2-x-discussions/minimalist-high-end-graphic-design-poster-satoru-2.jpg" alt="Minimalist High End Graphic Design Poster Satoru 2" width="220"> | <img src="assets/gpt-image-2-x-discussions/minimalist-high-end-graphic-design-poster-satoru-3.jpg" alt="Minimalist High End Graphic Design Poster Satoru 3" width="220"> |
+
+- **Author:** [Harboris](https://x.com/harboriis)
+- **Source:** [X](https://x.com/harboriis/status/2054031806094262663)
+- **Published:** May 12, 2026
+- **Languages:** zh, en
+
+**Prompt:**
+
+```text
+A minimalist, high-end graphic design poster of Satoru Gojo in an awakened, god-like state. The background is a crisp, solid stark white, creating strong negative space and a luxury editorial aesthetic. Character: Gojo is floating effortlessly mid-air in a dynamic pose, one hand extended forward as if activating Infinity. His white hair flows upward with subtle glowing energy trails. He wears futuristic monochrome streetwear: an oversized white tactical trench hoodie, loose techwear cargo pants, and sleek high-top sneakers with metallic detailing. Angle: Dramatic low-angle perspective looking up at Gojo, making him feel untouchable, powerful, and larger than life. Typography: The word “GOJO” is written in massive ultra-bold black sans-serif typography stretching across the entire frame. The character partially overlaps the letters for cinematic depth. Below it, “LIMITLESS” is written in a smaller elegant spaced-out font. Vertical Japanese text “無限” (Infinity) appears neatly aligned on one side in deep electric blue. Color Palette: Primarily black and white with sharp accents of electric blue and neon violet only around the eyes, fingertips, and subtle energy outlines. Style: Clean vector-style illustration with razor-sharp linework, minimal effects, polished editorial composition, modern luxury poster design, high contrast, premium fashion-campaign energy, 8k resolution.
+```
+
+---
+
+### #30 Please Transform Entire Image Into Single Decorative
+
+<img src="assets/gpt-image-2-x-discussions/please-transform-entire-image-into-single-decorative-1.jpg" alt="Please Transform Entire Image Into Single Decorative" width="360">
+
+- **Author:** [Sinclair Ta](https://x.com/sinclairdta)
+- **Source:** [X](https://x.com/sinclairdta/status/2054155136377733165)
+- **Published:** May 12, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+Please transform the entire image into a single Decorative Folk Flat Illustration with Doodle elements. Use a bold and playful color palette, completely different from the original image. Simplify all details into clean, flat shapes with a handmade, slightly imperfect feel, as if drawn on a sheet of white paper. The overall style should look cute, childlike, and whimsical.
+```
+
+---
+
+### #31 Premium Mineral Water Advertisement Poster Featuring Fresh
+
+<img src="assets/gpt-image-2-x-discussions/premium-mineral-water-advertisement-poster-featuring-fresh-1.jpg" alt="Premium Mineral Water Advertisement Poster Featuring Fresh" width="360">
+
+- **Author:** [𝐌](https://x.com/Strength04_X)
+- **Source:** [X](https://x.com/Strength04_X/status/2054120646892994896)
+- **Published:** May 12, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+A premium mineral water advertisement poster featuring a fresh-faced young woman in a relaxed white linen outfit standing confidently beside a giant crystal-clear mineral water bottle nearly 3x her height, covered in realistic water droplets with the “AQUA PURE” label clearly visible. The scene is set against a clean arctic-white minimal background filled with floating ice crystals, soft mist, and dynamic water splash effects creating a refreshing luxury commercial atmosphere. Large crisp sans-serif typography reading “AQUA PURE” appears subtly oversized in light blue across the background, while the tagline “Pure as nature intended.” is placed elegantly at the bottom. In the top-right corner, small grey text reads “Designed with GPT Image 2.” Photorealistic lighting, ultra-clean product advertising aesthetic, glossy reflections, premium hydration campaign style, minimal yet cinematic composition.
+```
+
+---
+
+### #32 Prompt Is Going Insanely Viral Right Now
+
+<img src="assets/gpt-image-2-x-discussions/prompt-is-going-insanely-viral-right-now-1.jpg" alt="Prompt Is Going Insanely Viral Right Now" width="440">
+
+- **Author:** [zemoon](https://x.com/zemoon_xbt)
+- **Source:** [X](https://x.com/zemoon_xbt/status/2054118230726447333)
+- **Published:** May 12, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+Create a surreal neo-romantic character artwork inspired by dream photography, cinematic still frames, contemporary poetry books, and experimental luxury magazines. The image should feel emotional, mysterious, and deeply atmospheric — like a forgotten scene from an art-house film rather than a commercial character illustration. Do not build the composition like a poster or fashion campaign. Instead, create the sensation of witnessing a fragile suspended moment inside an unreal environment. The character should appear isolated within a vast poetic space where the environment itself becomes part of the emotion. Introduce an abstract environmental phenomenon interacting with the character: • gravity distortions • suspended particles • drifting fabric structures • floating architectural fragments • artificial rain frozen in midair • fragmented reflections • soft smoke layers • collapsing light beams • blurred motion echoes • stretched shadows • bending perspective lines The scene should feel quiet, melancholic, luxurious, and cinematic. The character must remain visually recognizable, but the world around them should appear partially unstable — like reality subtly dissolving into visual poetry. Avoid obvious fantasy or sci-fi storytelling. Everything should feel elegant, symbolic, and emotionally ambiguous. The artwork should emphasize: • cinematic composition • emotional silence • scale contrast • soft surrealism • refined emptiness • visual tension • spatial loneliness • premium photography aesthetics Materials and surfaces should feel tactile and artistic: • wet concrete • satin fabric • fogged mirrors • soft glass reflections • matte stone • diffused metallic surfaces • translucent curtains • rain-soaked textures • dusty light rays Use a restrained but rich color palette sampled from the uploaded image, with subtle tonal gradients and cinematic contrast. The environment can resemble: • an abandoned luxury hotel • a silent museum hall • a flooded modernist room • a gigantic brutalist corridor • an empty rooftop at dawn • a surreal minimalist cathedral • a contemporary art installation space Lighting should feel natural yet dreamlike: • overcast daylight • soft window glow • diffused fog lighting • cinematic backlighting • dim reflective highlights • subtle atmospheric haze Add minimal editorial elements integrated naturally into the image: • tiny poetic captions • fragmented typography • delicate page numbers • understated publication marks • elegant negative space layouts The text should feel like fragments from an experimental design magazine rather than labels or annotations. Avoid: • collectible presentation layouts • technical breakdowns • material callouts • infographic compositions • sci-fi interfaces • glossy marketing aesthetics • transformation effects • liquid simulations • action poses • dynamic combat energy • symmetrical framing • loud graphic design The final artwork should feel like a fusion of: • a Wong Kar-wai cinematic frame • a contemporary art photography exhibition • a luxury poetry publication • an experimental architecture magazine • a melancholic dream captured on film Quiet. Emotional. Ethereal. Cinematic. Hauntingly beautiful.
+```
+
+---
+
+### #33 Prompt Prompt Photorealistic High Fashion Editorial Portrait
+
+<img src="assets/gpt-image-2-x-discussions/prompt-prompt-photorealistic-high-fashion-editorial-portrait-1.jpg" alt="Prompt Prompt Photorealistic High Fashion Editorial Portrait" width="440">
+
+- **Author:** [BMX](https://x.com/bmx_ai13)
+- **Source:** [X](https://x.com/bmx_ai13/status/2054116116109422706)
+- **Published:** May 12, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+{ "prompt": "Photorealistic high-fashion editorial portrait of a stunning 22-year-old East Asian woman with flawless porcelain skin, sharp almond-shaped eyes, high cheekbones, and full lips. She has long, wavy, light ash-brown hair with subtle blonde highlights, wearing large round pink-tinted sunglasses and oversized silver hoop earrings. Fierce, confident expression as she crouches low in a dramatic low-angle shot, looking directly down at the camera. She wears an oversized glossy bright-red patent leather trench coat with wide belt and silver hardware, layered thick silver chain necklaces, and a black crossbody bag with heavy chain strap. Shiny red vinyl pants that catch the light, paired with massive futuristic chunky platform boots in metallic silver and red with thick laces, buckles, and dangling chains — one boot dramatically extended into the foreground with bright lens flare. Background is a towering glass skyscraper cityscape shot from extreme low angle against a bright blue sky with soft white clouds. Cinematic lighting, strong sunlight, vibrant orange-red color grading, cyberpunk-meets-high-fashion aesthetic, ultra-detailed textures on glossy materials, sharp focus, dramatic composition, 8K photorealistic, Vogue editorial style, powerful female presence", "negative_prompt": "blurry, low quality, deformed hands, extra limbs, cartoon, illustration, painting, overexposed, underexposed, text, watermark, logo, ugly, poorly drawn face, bad anatomy, Asian stereotypes, traditional clothing, casual wear, smiling, looking away, soft lighting, pastel colors", "style": "photorealistic high-fashion photography", "aspect_ratio": "9:16", "quality": "ultra detailed, 8k, masterpiece", "lighting": "bright daylight with strong lens flare and high contrast", "camera_angle": "extreme low angle, Dutch tilt, looking up at subject", "model_ethnicity": "East Asian", "mood": "fierce, futuristic, urban, powerful, confident", "color_palette": "vibrant red, orange, metallic silver, deep blue sky", "fashion_elements": [ "oversized glossy red patent trench coat", "shiny red vinyl pants", "futuristic metallic platform boots with chains", "round pink-tinted sunglasses", "layered silver chains", "large hoop earrings" ], "setting": "futuristic Asian megacity street, towering glass skyscrapers, blue sky", "composition": "subject dominates frame, strong foreground boot, dramatic perspective" } Make the aspect ratio 3:4
+```
+
+---
+
+### #34 Prompt Use Case Photorealistic Natural Asset Type
+
+<img src="assets/gpt-image-2-x-discussions/prompt-use-case-photorealistic-natural-asset-type-1.jpg" alt="Prompt Use Case Photorealistic Natural Asset Type" width="620">
+
+- **Author:** [BubbleBrain](https://x.com/BubbleBrain)
+- **Source:** [X](https://x.com/BubbleBrain/status/2054029294381502779)
+- **Published:** May 12, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+Use case: photorealistic-natural Asset type: editorial portrait variant Primary request: Create a photorealistic adult Korean female idol portrait in the shared Japanese negative film style. Scene/backdrop: empty neighborhood baseball bleachers under a pale summer sky, chain-link fence and dusty field behind. Subject: adult Korean female idol, calm face, hair loose with flyaway strands. Wardrobe: oversized white baseball jersey worn over a muted gray tee, high-waisted navy shorts, low sneakers. Pose/action: sitting sideways on aluminum bleachers, one foot on the bench below, one arm draped over raised knee. Prop: faded baseball cap in one hand and a cold glass ramune bottle beside her. Composition/framing: horizontal 3:2, full-body environmental portrait, lots of empty bleacher space. Lighting/mood: high noon sun softened by haze, mild washed-out highlights, lonely summer-after-practice feeling. Requested size: 1536x1024. Avoid: sporty action shot, team logos, crowds, text, watermark.
+```
+
+---
+
+### #35 Reference Image Instruction Use Uploaded Product Photo
+
+| View 1 | View 2 |
+| --- | --- |
+| <img src="assets/gpt-image-2-x-discussions/reference-image-instruction-use-uploaded-product-photo-1.jpg" alt="Reference Image Instruction Use Uploaded Product Photo 1" width="220"> | <img src="assets/gpt-image-2-x-discussions/reference-image-instruction-use-uploaded-product-photo-2.jpg" alt="Reference Image Instruction Use Uploaded Product Photo 2" width="220"> |
+
+- **Author:** [Zara](https://x.com/ZaraIrahh)
+- **Source:** [X](https://x.com/ZaraIrahh/status/2054139543423492547)
+- **Published:** May 12, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+REFERENCE IMAGE INSTRUCTION: Use the uploaded product photo as the exact source of truth for the product's appearance, color, finish, branding, and form factor. Do not invent or alter any product detail. Reproduce it with photorealistic precision. --- Create a photorealistic premium [PRODUCT CATEGORY] campaign poster in a 4:5 vertical aspect ratio. Design it as a clean global OOH, digital, and social campaign layout with strict grid alignment, premium white space, and precise typography. The campaign idea is "[CAMPAIGN TAGLINE]," but do not render that phrase as visible text. Use a strict 12-column poster grid with 6% outer margins. Keep all text aligned to this grid. The image has four layers: background shape, giant background typography, subject/product photography, and clean graphic text overlays. BACKGROUND: Pure matte white canvas. Place one large rounded-rectangle block behind the subject, occupying roughly 70% of the poster height and 76% of the width, centered slightly above the middle. The block uses a controlled [PRIMARY BRAND COLOR] gradient, glowing gently from top-left to bottom-right. Behind the subject and product, place giant cropped typography reading "[BACKGROUND HERO WORD]" in ultra-bold geometric sans-serif letters. The word is a background layer only: huge, partially cropped by the frame edges, wide letter spacing, darker [PRIMARY BRAND COLOR] than the rectangle, subtle embossed depth, soft shadow, and low enough contrast that it does not fight the product. SUBJECT AND PRODUCT: [DESCRIBE MODEL OR SUBJECT — e.g., "a female model with a clean editorial look, neutral confident expression, natural slightly wind-touched hair, muted off-white outfit, and [ACCENT COLOR] jacket"]. Shoot from a slightly low hero angle. Body angled for depth, face turned toward the viewer with direct eye contact. One hand extends toward the camera holding the product from the uploaded reference image. The product is the dominant foreground object, slightly tilted to reveal [KEY PRODUCT DETAIL — e.g., "the triple camera system, brushed titanium edges, and centered brand logo"]. Keep the product sharp with realistic surface reflections, material texture, faint micro-details, and soft bloom around premium features. Keep the model's face readable behind it. LIGHTING: Soft studio key light from front-left, warm rim light from the right, and subtle [PRIMARY BRAND COLOR] bounce from the background block. Skin remains natural and non-airbrushed with realistic catchlights. Product edges have clean [MATERIAL FINISH — e.g., "metallic / matte / glossy"] highlights. Shadows are soft and controlled. TYPOGRAPHY OVERLAY: All text must be flat, crisp, perfectly aligned graphic typography — not painted onto the scene. Render exactly these text elements once, with no extra text: Top left, small black logo: [BRAND LOGO NAME/MARK] Top right, thin sans-serif: "[BRAND SUB-TAGLINE — e.g., 'Built for Apple Intelligence.']" Mid left, glassmorphism pill: "[PRODUCT NAME — e.g., 'iPhone 17 Pro']" Large background type: "[BACKGROUND HERO WORD]" Bottom right body copy, small clean sans-serif: "[PRODUCT NAME]. [POWER STATEMENT — one sentence.] [FEATURE 1]. [FEATURE 2]. [CLOSING LINE — e.g., 'Designed for what's next.']" BOTTOM FEATURE STRIP: Place four equal-width glass-white rounded cards along the bottom, aligned to the grid, same height, same spacing, same baseline alignment. Each card has one minimal line icon above the heading. Render exactly: Card 1: "[FEATURE HEADING 1]" / "[FEATURE SUBLINE 1]" Card 2: "[FEATURE HEADING 2]" / "[FEATURE SUBLINE 2]" Card 3: "[FEATURE HEADING 3]" / "[FEATURE SUBLINE 3]" Card 4: "[FEATURE HEADING 4]" / "[FEATURE SUBLINE 4]" GRAPHIC DETAILS: Two or three small sparkle icons only, subtle grain, soft glassmorphism, controlled [PRIMARY BRAND COLOR]-white-[ACCENT COLOR] palette, no neon, no oversaturation.
+```
+
+---
+
+### #36 Socialsight Prompt Vibrant Childrens Shoe Advertisement Poster
+
+<img src="assets/gpt-image-2-x-discussions/socialsight-prompt-vibrant-childrens-shoe-advertisement-poster-1.jpg" alt="Socialsight Prompt Vibrant Childrens Shoe Advertisement Poster" width="540">
+
+- **Author:** [Al-Shamus](https://x.com/im_shahid7)
+- **Source:** [X](https://x.com/im_shahid7/status/2054044553720877279)
+- **Published:** May 12, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+A vibrant children’s shoe advertisement poster featuring a joyful 7-year-old boy leaning energetically on top of a giant rose design- clog shoe that is four times his size, while wearing matching mini rose design clogs. The scene is set against a bright sunny blue and yellow studio background filled with colorful confetti falling everywhere, creating a playful and energetic atmosphere. At the top, large 3D bubble letters spell “WALKY” in bright BLACK AND WHITE colors, adding a bold and fun visual impact. On the left side, a catchy tagline in a bold playful font reads “WALK WITH COMFORT .” while in the top-right corner, small grey text reads “Designed by Shamus.” The overall style is photorealistic with a cheerful, lively mood that captures excitement, fun, and childlike energy.
+```
+
+---
+
+### #37 Stylish Asian Young Woman Mid 20S Short
+
+| View 1 | View 2 | View 3 |
+| --- | --- | --- |
+| <img src="assets/gpt-image-2-x-discussions/stylish-asian-young-woman-mid-20s-short-1.jpg" alt="Stylish Asian Young Woman Mid 20S Short 1" width="220"> | <img src="assets/gpt-image-2-x-discussions/stylish-asian-young-woman-mid-20s-short-2.jpg" alt="Stylish Asian Young Woman Mid 20S Short 2" width="220"> | <img src="assets/gpt-image-2-x-discussions/stylish-asian-young-woman-mid-20s-short-3.jpg" alt="Stylish Asian Young Woman Mid 20S Short 3" width="220"> |
+
+- **Author:** [Shore Lyn](https://x.com/Shorelyn_)
+- **Source:** [X](https://x.com/Shorelyn_/status/2054029127397892256)
+- **Published:** May 12, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+A stylish Asian young woman, mid-20s, short wavy dark brown bob hair, wearing round reflective sunglasses, a white oversized graphic t-shirt with bold comic-style print, heavily distressed wide-leg baggy denim jeans with frayed hems, and chunky printed platform slide sandals in blue and red. She is seated casually on a wooden bench outdoors, legs crossed, biting into a burger with one hand and holding a large red branded soda cup with the other. Expression is fun, carefree, and confident. Surrounded by floating comic-book style illustrated stickers — crying burger, cartoon fries box labeled 'FRIES!', sparkle stars, heart doodles, and 'YUM!' burst graphic. Bright daylight, urban street background with glass storefronts and trees, slight sky with clouds. Shot on Sony Alpha A1, 35mm f/1.8, vibrant color grading, sharp foreground subject, softly blurred street background. Vertical 4:6 portrait, Instagram editorial fashion style, pop-art mixed-media aesthetic."
+```
+
+---
+
+### #38 Turn This Photo Into Funny Ugly Doodle
+
+| View 1 | View 2 |
+| --- | --- |
+| <img src="assets/gpt-image-2-x-discussions/turn-this-photo-into-funny-ugly-doodle-1.jpg" alt="Turn This Photo Into Funny Ugly Doodle 1" width="220"> | <img src="assets/gpt-image-2-x-discussions/turn-this-photo-into-funny-ugly-doodle-2.jpg" alt="Turn This Photo Into Funny Ugly Doodle 2" width="220"> |
+
+- **Author:** [Oogie](https://x.com/oggii_0)
+- **Source:** [X](https://x.com/oggii_0/status/2054059099864887415)
+- **Published:** May 12, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+Turn this photo into a funny ugly doodle drawing. Make it look like: a quick sketch using a cheap marker or crayon messy, rough, childlike style bad perspective and awkward proportions slightly exaggerated facial features Add: simple cartoon background (like buildings, trees, street) random sketchy lines and details uneven coloring and visible strokes Style: looks like a lazy drawing, not polished humorous and a bit stupid-looking meme-like, casual, internet style Do NOT: make it realistic.
+```
+
+---
+
+### #39 Ultra Detailed Anime Character Poster Futuristic Streetwear
+
+| View 1 | View 2 | View 3 |
+| --- | --- | --- |
+| <img src="assets/gpt-image-2-x-discussions/ultra-detailed-anime-character-poster-futuristic-streetwear-1.jpg" alt="Ultra Detailed Anime Character Poster Futuristic Streetwear 1" width="220"> | <img src="assets/gpt-image-2-x-discussions/ultra-detailed-anime-character-poster-futuristic-streetwear-2.jpg" alt="Ultra Detailed Anime Character Poster Futuristic Streetwear 2" width="220"> | <img src="assets/gpt-image-2-x-discussions/ultra-detailed-anime-character-poster-futuristic-streetwear-3.jpg" alt="Ultra Detailed Anime Character Poster Futuristic Streetwear 3" width="220"> |
+| <img src="assets/gpt-image-2-x-discussions/ultra-detailed-anime-character-poster-futuristic-streetwear-4.jpg" alt="Ultra Detailed Anime Character Poster Futuristic Streetwear 4" width="220"> |   |   |
+
+- **Author:** [Taaruk](https://x.com/Taaruk_)
+- **Source:** [X](https://x.com/Taaruk_/status/2054116876591272081)
+- **Published:** May 12, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+Ultra-detailed anime character poster in futuristic streetwear style, inspired by One Piece characters, dynamic low-angle action pose, full body composition, oversized typography in background with character name in bold modern font, clean white minimal background, vibrant signature color theme, glowing elemental energy effects surrounding character (blue flames, green aura, white smoke, orange fire), stylish sneakers with detailed soles, tactical straps and accessories, cyberpunk fashion aesthetic, sharp cel-shading, high contrast lighting, dramatic perspective, manga-inspired composition, luxury anime street fashion, crisp line art, highly detailed textures, modern poster design, energetic motion effects, iconic anime expression, studio-quality illustration, vertical wallpaper format, 4k, ultra clean, trendy anime drip aesthetic.
+```
+
+---
+
+### #40 Ultra Luxury Perfume Advertisement Noirva Paris Lme
+
+| View 1 | View 2 | View 3 |
+| --- | --- | --- |
+| <img src="assets/gpt-image-2-x-discussions/ultra-luxury-perfume-advertisement-noirva-paris-lme-1.jpg" alt="Ultra Luxury Perfume Advertisement Noirva Paris Lme 1" width="220"> | <img src="assets/gpt-image-2-x-discussions/ultra-luxury-perfume-advertisement-noirva-paris-lme-2.jpg" alt="Ultra Luxury Perfume Advertisement Noirva Paris Lme 2" width="220"> | <img src="assets/gpt-image-2-x-discussions/ultra-luxury-perfume-advertisement-noirva-paris-lme-3.jpg" alt="Ultra Luxury Perfume Advertisement Noirva Paris Lme 3" width="220"> |
+| <img src="assets/gpt-image-2-x-discussions/ultra-luxury-perfume-advertisement-noirva-paris-lme-4.jpg" alt="Ultra Luxury Perfume Advertisement Noirva Paris Lme 4" width="220"> |   |   |
+
+- **Author:** [Mira](https://x.com/miratechtool)
+- **Source:** [X](https://x.com/miratechtool/status/2054199356853457180)
+- **Published:** May 12, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+Ultra-luxury perfume advertisement for NOIRÉVA PARIS — L’ÂME NOIRE Eau De Parfum. A breathtaking young woman with the exact same face and identity as the reference image, no glasses, modern elegant updo hairstyle with soft loose strands, wearing a sophisticated black satin dress with tasteful coverage and no visible cleavage. Dark Paris night background with a small glowing Eiffel Tower, cinematic city bokeh, black roses, and luxury noir atmosphere. Premium black-and-gold perfume bottle on dark marble surface. Style inspired by Vogue, Dior, YSL Beauty campaigns. Deep black, gold, bronze, and warm amber color palette. Soft cinematic beauty lighting, glossy realistic skin, ultra-detailed 8K photorealism, Hasselblad medium format, 85mm lens, shallow depth of field, luxury serif typography, premium editorial fragrance campaign aesthetic.
+```
+
+---
+
+### #41 Ultra Realistic Cozy Japanese Korean Caf Photography
+
+| View 1 | View 2 | View 3 |
+| --- | --- | --- |
+| <img src="assets/gpt-image-2-x-discussions/ultra-realistic-cozy-japanese-korean-caf-photography-1.jpg" alt="Ultra Realistic Cozy Japanese Korean Caf Photography 1" width="220"> | <img src="assets/gpt-image-2-x-discussions/ultra-realistic-cozy-japanese-korean-caf-photography-2.jpg" alt="Ultra Realistic Cozy Japanese Korean Caf Photography 2" width="220"> | <img src="assets/gpt-image-2-x-discussions/ultra-realistic-cozy-japanese-korean-caf-photography-3.jpg" alt="Ultra Realistic Cozy Japanese Korean Caf Photography 3" width="220"> |
+| <img src="assets/gpt-image-2-x-discussions/ultra-realistic-cozy-japanese-korean-caf-photography-4.jpg" alt="Ultra Realistic Cozy Japanese Korean Caf Photography 4" width="220"> |   |   |
+
+- **Author:** [shah_zadii](https://x.com/sha_zdiii)
+- **Source:** [X](https://x.com/sha_zdiii/status/2054047328420634927)
+- **Published:** May 12, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+. Ultra-realistic cozy Japanese-Korean café photography featuring a cute young [Japanese/Korean] couple sitting together naturally in a trendy aesthetic café. The young couple should look stylish and youthful, wearing [fashion style/outfit colors], smiling softly and enjoying desserts together. The table is beautifully filled with [desserts/foods] such as pancakes, strawberry cakes, macarons, croissants, pastries, iced coffees, matcha lattes, fruit desserts, and aesthetic drinks arranged in a visually satisfying composition. Add small aesthetic café props like [flowers/ribbons/books/candles/pearls/notebooks] on the table for a premium Pinterest moodboard feel. Soft [lighting style] lighting enters through the café windows creating dreamy highlights, creamy shadows, glossy reflections on drinks, and realistic dessert textures. Background should contain softly blurred [Japanese/Korean] signs, glowing café boards, handwritten Japanese text, neon typography, and aesthetic city café elements for an authentic Tokyo/Seoul vibe. Add cute scrapbook-style doodles and handwritten notes around the image in [doodle color] ink — tiny hearts, stars, sparkles, ribbons, arrows, smiley sketches, bows, diary stickers, and handwritten café notes. Color palette should focus on [color theme] tones. Style inspired by viral Pinterest café photography, Korean lifestyle aesthetics, Japanese cozy café culture, dreamy Gen-Z romance mood, shallow depth of field, cinematic composition, ultra realistic food textures, soft blurry background, ultra detailed realistic photography, clean aesthetic layout, 8k.
+```
+
+---
+
+### #42 Ultra Realistic High Fashion Editorial Portrait Beautiful
+
+| View 1 | View 2 |
+| --- | --- |
+| <img src="assets/gpt-image-2-x-discussions/ultra-realistic-high-fashion-editorial-portrait-beautiful-1.jpg" alt="Ultra Realistic High Fashion Editorial Portrait Beautiful 1" width="220"> | <img src="assets/gpt-image-2-x-discussions/ultra-realistic-high-fashion-editorial-portrait-beautiful-2.jpg" alt="Ultra Realistic High Fashion Editorial Portrait Beautiful 2" width="220"> |
+
+- **Author:** [Harboris](https://x.com/harboriis)
+- **Source:** [X](https://x.com/harboriis/status/2054183369215537645)
+- **Published:** May 12, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+Ultra-realistic high-fashion editorial portrait of a beautiful young woman standing confidently in a monochromatic red urban environment, wearing modern luxury white streetwear fashion. Oversized white bomber jacket, fitted white crop top, layered white cargo pants with metallic chains, white tactical sneakers, silver jewelry, subtle glossy makeup, soft matte skin texture, long voluminous ash-brown wavy hair with wispy bangs flowing naturally in the wind. A massive realistic albino python emerges behind and around her body, partially concealed within thick swirling white smoke and atmospheric fog. The snake appears lifelike with detailed scales, realistic muscle tension, natural reflections, visible texture, sharp eyes, and subtle movement. The environment is almost entirely white — white architecture, white smoke, white clothing, white textures, white lighting — creating a clean monochromatic aesthetic. Large distressed black “1998” typography dominates the background in bold industrial font, the only dark element in the entire composition. Strong contrast between the black numbers and the all-white scene. Shot like a luxury fashion campaign, realistic photography, cinematic urban atmosphere, natural skin texture, highly detailed eyes, realistic hair strands, authentic fabric folds, realistic smoke physics, dramatic directional lighting, shallow depth of field, crisp focus, realistic proportions, modern editorial photography, Vogue magazine aesthetic, street luxury styling, high dynamic range, photorealistic, ultra detailed, 85mm lens, soft cinematic shadows, studio-quality color grading, real-world textures, professional fashion photography, no fantasy elements, no CGI appearance, no cartoon style, no anime aesthetic.
+```
+
+---
+
+### #43 Ultra Realistic Selfie Photo Three Teenage Young
+
+| View 1 | View 2 |
+| --- | --- |
+| <img src="assets/gpt-image-2-x-discussions/ultra-realistic-selfie-photo-three-teenage-young-1.jpg" alt="Ultra Realistic Selfie Photo Three Teenage Young 1" width="220"> | <img src="assets/gpt-image-2-x-discussions/ultra-realistic-selfie-photo-three-teenage-young-2.jpg" alt="Ultra Realistic Selfie Photo Three Teenage Young 2" width="220"> |
+
+- **Author:** [Sairah](https://x.com/Sairah_0)
+- **Source:** [X](https://x.com/Sairah_0/status/2054039805990998231)
+- **Published:** May 12, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+“Ultra-realistic selfie photo of three teenage/young adult best friends posing closely together in a cozy pastel pink bedroom, soft natural daylight, playful expressions, one girl blowing a kiss, one smiling with eyes closed, one winking with tongue out, trendy casual outfits in pink, lavender, and light blue, warm skin tones, glossy lips, messy effortless hairstyles, cute feminine Gen Z aesthetic, doodled pink and black hearts, stars, lipstick kiss marks drawn over the image, handwritten text saying ‘my girls’, soft dreamy lighting, candid Instagram aesthetic, shallow depth of field, high detail, clean composition, cozy girly room decor with framed wall art in background, photorealistic, vibrant but soft pastel tones.” “Ultra-realistic close-up selfie portrait of a beautiful young brunette woman wearing an oversized white knit sweater, soft natural sunlight streaming from the side, warm neutral background, relaxed messy bun with loose face-framing strands, glowing skin, minimal makeup, soft smile, cozy clean-girl aesthetic, pink hand-drawn doodle hearts surrounding her, handwritten pink text saying ‘love’, dreamy feminine vibe, warm soft lighting, shallow depth of field, photorealistic Instagram selfie style, soft beige and cream color palette, high detail, delicate freckles, glossy lips, calm cozy atmosphere.”
+```
+
+---
+
+### #44 Ultra Stylized Y2K Inspired Fashion Editorial Poster
+
+<img src="assets/gpt-image-2-x-discussions/ultra-stylized-y2k-inspired-fashion-editorial-poster-1.jpg" alt="Ultra Stylized Y2K Inspired Fashion Editorial Poster" width="360">
+
+- **Author:** [Meem](https://x.com/mehvishs25)
+- **Source:** [X](https://x.com/mehvishs25/status/2054103534854168964)
+- **Published:** May 12, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+Ultra-stylized Y2K-inspired fashion editorial poster featuring the same girl from the reference image, keeping her identical facial features, hairstyle, expression, and overall identity. She stands confidently in the center frame with glossy skin, soft dewy makeup, and long black hair with airy wispy bangs. Styled in trendy Korean street-fashion with layered accessories, oversized jacket, mini skirt, and modern teen-magazine aesthetics. Background packed with vibrant graphic typography, retro pop-art layouts, playful stickers, chrome textures, stars, hearts, barcode graphics, handwritten doodles, speech bubbles, and layered UI-inspired design elements. Subtle Japanese and Korean typography accents integrated across the composition. Shot with crisp studio flash lighting and high-contrast editorial photography style, blending premium fashion campaign visuals with nostalgic early-2000s magazine design. Hyper-detailed textures, sharp focus, colorful commercial poster composition, modern K-fashion campaign energy, premium print aesthetic, ultra realistic, 8k.
+```
+
+---
+
+### #45 Use Uploaded Reference Image As Strongest Identity
+
+<img src="assets/gpt-image-2-x-discussions/use-uploaded-reference-image-as-strongest-identity-1.jpg" alt="Use Uploaded Reference Image As Strongest Identity" width="540">
+
+- **Author:** [Smiling Khan](https://x.com/AIwithkhan)
+- **Source:** [X](https://x.com/AIwithkhan/status/2054055909912084962)
+- **Published:** May 12, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+Use the uploaded reference image as the strongest identity anchor. The woman must look like the exact same adult woman from the reference image, not a similar person. Preserve her exact facial identity with high priority: same soft oval face, same delicate jawline, same large expressive eyes, same eyelid shape, same glossy natural lips, same small refined nose, same pale smooth skin, and the same long dark wavy hair with soft layered framing around the face. Keep her appearance natural and realistic like a real Korean baseball broadcast capture. Create an ultra-realistic candid KBO baseball broadcast video scene during a lively night game. She is seated in the crowd beside her boyfriend, both wearing matching red-and-white baseball jerseys surrounded by energetic cheering fans. She casually watches the game while softly smiling and laughing with him in a completely natural way. No dialogue, no posing, no cinematic acting. The moment should feel accidental and authentic, like a real live TV broadcast camera briefly focusing on them. She lightly holds yellow cheering sticks and taps them together while reacting to the game. The boyfriend leans in naturally and they share a very short soft kiss lasting about one second, subtle and spontaneous, not overly romantic or dramatic. Immediately after the kiss, she notices the live stadium camera showing them on the giant screen. She becomes shy and slightly embarrassed for a brief moment, then gives a soft cute smile toward the camera while trying not to laugh. Her expression should feel genuine, candid, and unscripted, like a real fan unexpectedly caught on live television. Use realistic Korean baseball TV broadcast cinematography: long telephoto lens compression, slight handheld camera shake, subtle motion blur from cheering fans, realistic stadium lighting, shallow depth of field, authentic skin texture, soft live-broadcast sharpness, imperfect framing, natural crowd movement, true sports broadcast atmosphere, and realistic 16:9 live game composition.
+```
+
+---
+
+### #46 Visualize 4 Famous Ballet Dancers 2X2 Grid
+
+<img src="assets/gpt-image-2-x-discussions/visualize-4-famous-ballet-dancers-2x2-grid-1.jpg" alt="Visualize 4 Famous Ballet Dancers 2X2 Grid" width="620">
+
+- **Author:** [Gadgetify](https://x.com/Gdgtify)
+- **Source:** [X](https://x.com/Gdgtify/status/2054129705637536017)
+- **Published:** May 12, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+to visualize 4 famous ballet dancers. 2x2 grid, do this for 4 famous ballet dancers in AI inferred famous pose: ƒ(x) = [VARIABLE_SUBJECT] lim (x → [VARIABLE_STATE]) ƒ(x) Variables: [VARIABLE_SUBJECT] = "famous world class ballet dancer frozen in their iconic move in mid air" [VARIABLE_STATE] = "AI inferred color ink blooming in clear water" [CALCULUS_EXECUTION] Render the exact threshold of the asymptote. The left side is 100% [VARIABLE_SUBJECT] — body, fabric, pointe shoes, tension, anatomy. The right side approaches [VARIABLE_STATE] — suspended ink tendrils, fluid turbulence, soft branching forms. The transition must not be a blur. It must be a mathematical transformation of motion into fluid calligraphy. The dancer’s tutu becomes expanding ink clouds. Arms dissolve into branching black filaments. The legs remain partially anatomical before turning into liquid vectors. The asymptote should feel like a precise invisible plane slicing the leap into matter and motion. Minimal background, elegant contrast, slow-motion energy, museum-quality surrealism, 16:9.
+```
+
+---
+
+### #47 Visualize History Our Universe Single Calendar Year
+
+<img src="assets/gpt-image-2-x-discussions/visualize-history-our-universe-single-calendar-year-1.jpg" alt="Visualize History Our Universe Single Calendar Year" width="620">
+
+- **Author:** [Gadgetify](https://x.com/Gdgtify)
+- **Source:** [X](https://x.com/Gdgtify/status/2054001359649906715)
+- **Published:** May 12, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+to visualize the history of our universe in a single calendar year. A circular timeline on black cardstock, drawn with opaque white ink pens and neon accents. The prompt condenses the 13.8 billion year history of the universe into a single calendar year. The circle is divided into months and days. The Big Bang is at the top. Hand-drawn icons represent key events (formation of stars, rise of dinosaurs, human civilization). The neon accents highlight how little time humans have occupied. The aesthetic is like a vinyl record label or a mystic's wheel, blending hard science with a cyclical, almost spiritual design. The stark black and white contrast makes the data stand out sharply.
+```
+
+---
+
+### #48 Vs Midjourney V8 1 Chatting Prompt Gpt
+
+| View 1 | View 2 |
+| --- | --- |
+| <img src="assets/gpt-image-2-x-discussions/vs-midjourney-v8-1-chatting-prompt-gpt-1.jpg" alt="Vs Midjourney V8 1 Chatting Prompt Gpt 1" width="220"> | <img src="assets/gpt-image-2-x-discussions/vs-midjourney-v8-1-chatting-prompt-gpt-2.jpg" alt="Vs Midjourney V8 1 Chatting Prompt Gpt 2" width="220"> |
+
+- **Author:** [ToroJushiAi](https://x.com/ToroJushiAi)
+- **Source:** [X](https://x.com/ToroJushiAi/status/2054012568650309959)
+- **Published:** May 12, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+A medium shot of two young people standing at a nightclub bar counter facing each other, authentic daily life photography, natural candid moment. They are mid-conversation — holding eye contact a beat longer than necessary, both with a slight almost-smile that hasn't fully decided what it is yet. East Asian young woman in her early 20s. Almond-shaped eyes with natural double eyelids, slightly elongated eye corners — the eye contact direct and aware. Straight refined nose with a delicate bridge. Skin tone fair to light beige (NC10–NC20). Skin subsurface scattering visible under warm overhead bar light, specular micro-highlights on her nose ridge and the top of her cheekbones, fine foundation powder grain perceptible. She wears a sheer black mesh long-sleeve top over a black bralette — the transparency subtle in some lights, obvious in others. He stands opposite her, one elbow on the counter, a drink in hand, dark fitted jacket. Two or three stray hairs cross her cheek, displaced by faint air movement, natural unplanned imperfection, not geometrically symmetrical. Mixed artificial light sources — warm amber pendant light hangs directly above the counter casting a concentrated glow between them. A deep red neon sign glow bleeds in from the left edge of frame, painting a thin line across her shoulder. Backlit spirit bottles line the shelves behind the bar. The mood is self-possessed and cool — a steady charged look, urban edge. Subtle ISO 400 film grain in shadow areas, photographic noise texture not CG render smoothness. Aspect ratio 3:2. No watermark, no text overlay, not cartoon, not digitally painted, not illustration, not anime.
+```
+
+---
+
+### #49 Vs Midjourney V8 1 Whisper Prompt Gpt
+
+| View 1 | View 2 |
+| --- | --- |
+| <img src="assets/gpt-image-2-x-discussions/vs-midjourney-v8-1-whisper-prompt-gpt-1.jpg" alt="Vs Midjourney V8 1 Whisper Prompt Gpt 1" width="220"> | <img src="assets/gpt-image-2-x-discussions/vs-midjourney-v8-1-whisper-prompt-gpt-2.jpg" alt="Vs Midjourney V8 1 Whisper Prompt Gpt 2" width="220"> |
+
+- **Author:** [ToroJushiAi](https://x.com/ToroJushiAi)
+- **Source:** [X](https://x.com/ToroJushiAi/status/2054151000181674281)
+- **Published:** May 12, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+A three-quarter shot of two young people seated side by side on a low velvet sofa in a club's VIP lounge section, authentic daily life photography, natural candid moment. She is turned slightly toward him, lips close to his ear — saying something only he can hear over the music. East Asian young woman in her early 20s. Almond-shaped eyes with natural double eyelids, slightly elongated eye corners, a quiet confident expression. Straight refined nose with a delicate bridge. Skin tone fair to light beige (NC10–NC20). Skin subsurface scattering visible under warm amber lounge light, specular micro-highlights on her bare shoulder and jawline, fine foundation powder grain perceptible. She wears a silver metallic bandeau top — fitted, strapless, catching every light shift. He sits beside her in a relaxed posture, dark trousers and a black tee, one arm draped along the sofa back behind her shoulder. Two or three stray hairs fall softly across the side of her neck, displaced by faint air movement, natural unplanned imperfection, not geometrically symmetrical. Warm low amber lounge lighting creates a private golden pool around the sofa. A dim purple accent light glows from a low table lamp nearby. Tall cocktail glasses with ice and garnish sit on the table in front of them. The mood is relaxed and unhurried — intimate closeness, bodies angled inward, a sense of shared quiet within the noise. Subtle ISO 400 film grain in shadow areas, photographic noise texture not CG render smoothness. Aspect ratio 3:2. No watermark, no text overlay, not cartoon, not digitally painted, not illustration, not anime.
+```
+
+---
+
+### #50 Yapper So Just Upload Photo Your Product
+
+| View 1 | View 2 | View 3 |
+| --- | --- | --- |
+| <img src="assets/gpt-image-2-x-discussions/yapper-so-just-upload-photo-your-product-1.jpg" alt="Yapper So Just Upload Photo Your Product 1" width="220"> | <img src="assets/gpt-image-2-x-discussions/yapper-so-just-upload-photo-your-product-2.jpg" alt="Yapper So Just Upload Photo Your Product 2" width="220"> | <img src="assets/gpt-image-2-x-discussions/yapper-so-just-upload-photo-your-product-3.jpg" alt="Yapper So Just Upload Photo Your Product 3" width="220"> |
+| <img src="assets/gpt-image-2-x-discussions/yapper-so-just-upload-photo-your-product-4.jpg" alt="Yapper So Just Upload Photo Your Product 4" width="220"> |   |   |
+
+- **Author:** [Nuel](https://x.com/FavorW12)
+- **Source:** [X](https://x.com/FavorW12/status/2054207098968252633)
+- **Published:** May 12, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+Create a vibrant and eye-catching advertisement showcasing a product in a highly energetic and modern style. The product, such as a beverage, snack, or cosmetic item, should be the focal point, displayed clearly in the foreground with a close-up shot. Add a person holding the product in their hand, emphasizing the label and product features. Surround the product with dynamic illustrations or graphic elements, such as splashes, bubbles, or abstract shapes, to highlight the freshness and appeal of the product. Use bold, contrasting colors for the background to create a sense of energy and excitement. The product label should be clear and legible, with playful typography and text such as "100% Fresh" or "Premium Quality." Apply a glossy, high-quality rendering to emphasize product texture, such as droplets on a beverage can. Include minimal but effective text in a fun and modern font that adds personality to the image. Make the overall aesthetic feel fresh, inviting, and perfect for an advertising campaign.
+```
+
+---
+
+### #51 Year 2098 Neo Dhaka Became Most Advanced
+
+<img src="assets/gpt-image-2-x-discussions/year-2098-neo-dhaka-became-most-advanced-1.jpg" alt="Year 2098 Neo Dhaka Became Most Advanced" width="620">
+
+- **Author:** [Zulkar Naim](https://x.com/zulkarnaimx)
+- **Source:** [X](https://x.com/zulkarnaimx/status/2054096193245032658)
+- **Published:** May 12, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+In the year 2098, Neo Dhaka became the most advanced city on Earth — powered by a mysterious quantum energy core known as The Pulse. The city promised peace, limitless power, and a perfect future. But everything changed when the creator of The Pulse, Grover Leo , disappeared. Years later, strange system failures begin spreading across the city. Flying vehicles crash. Security drones turn hostile. Entire districts lose power overnight. Hidden transmissions reveal a terrifying truth: Grover Leo never disappeared. He went underground to reclaim control of The Pulse. The only person capable of stopping him is Zulkar Naim , a former cyber-defense commander who once worked beside Grover as a close friend and partner. Zulkar Naim discovers Grover believes humanity has become weak and dependent on technology. To “save the future,” Grover Leo plans to overload The Pulse and reset civilization completely. As chaos spreads through Neo Dhaka, Zulkar Naim races across neon-lit rooftops, abandoned subway tunnels, and holographic war zones to reach the Pulse Core Tower before midnight. The final confrontation happens on a rain-soaked rooftop above the city skyline. Lightning flashes. Drones circle overhead. The skyline glows blue beneath the storm. Grover Leo activates a massive energy blade powered by The Pulse. Zulkar Naim refuses to kill his former friend, trying one last time to stop him peacefully. But Grover Leo attacks. An intense battle erupts across the rooftop — hand-to-hand combat mixed with futuristic weapons, gravity jumps, shattered glass, and exploding holograms. During the fight, Zulkar Naim realizes Grover Leo isn’t fully evil. The Pulse has been corrupting his mind for years. With seconds remaining before total system collapse, Zulkar Naim destroys the Pulse amplifier instead of Grover Leo himself. The energy storm consumes the skyline. Silence. When the sun rises, the city survives — but the futuristic systems are gone. The people of Neo Dhaka must rebuild the world without depending on artificial power. Grover Leo disappears into the ruins. And Zulkar Naim walks away alone into the fog-covered streets, becoming a legend known only as: “The Guardian of the Last Signal.”
+```
+
+---
+
+### #52 Young Male Anime Warrior Standing Vast Golden
+
+| View 1 | View 2 |
+| --- | --- |
+| <img src="assets/gpt-image-2-x-discussions/young-male-anime-warrior-standing-vast-golden-1.jpg" alt="Young Male Anime Warrior Standing Vast Golden 1" width="220"> | <img src="assets/gpt-image-2-x-discussions/young-male-anime-warrior-standing-vast-golden-2.jpg" alt="Young Male Anime Warrior Standing Vast Golden 2" width="220"> |
+
+- **Author:** [ShaHid WaNii](https://x.com/meng_dagg695)
+- **Source:** [X](https://x.com/meng_dagg695/status/2054082300347052162)
+- **Published:** May 12, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+A young male anime warrior standing in a vast golden field of tall wild grass, viewed from a low-angle side profile shot. He wears a dark black-and-grey checkered haori/kimono with a katana tucked at his waist. His short spiky black hair flows slightly, and he wears small dangling rectangular earrings. His gaze is directed upward toward the sky with a calm, determined expression. Behind him rises an enormous deep crimson-red full moon dominating the background sky. The sky is painted in vivid sunset tones — blazing orange, coral red, and deep indigo blue — with dramatic painterly clouds scattered across the horizon. A flock of sharp-winged red and black birds (swallows/swifts) soar dynamically across the sky in various directions, adding motion and energy to the composition. The foreground features wild grass and wheat stalks bathed in warm red-orange backlight, creating a cinematic silhouette effect. Art style: cinematic anime illustration, ultra-detailed 2D digital painting, cel-shaded with soft painterly textures, moody atmospheric lighting, backlit golden hour with deep shadow contrast, vivid saturated color palette of crimson, amber, indigo and charcoal. Aspect ratio: 9:16 portrait. Mood: epic, contemplative, melancholic.
+```
+
+---
+
+### #53 16 Panel Story Illustration Cute Rounded Picture
+
+<img src="assets/gpt-image-2-x-discussions/16-panel-story-illustration-cute-rounded-picture-1.jpg" alt="16 Panel Story Illustration Cute Rounded Picture" width="620">
+
+- **Author:** [NoteGPT](https://x.com/NoteGPT_AINote)
+- **Source:** [X](https://x.com/NoteGPT_AINote/status/2053799783899566126)
+- **Published:** May 11, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+A 16-panel story illustration in a cute, rounded picture-book art style, featuring warm and soft color tones. The main characters are a clever multicolored tabby cat with a clear white heart-shaped marking centered on its forehead, and an adorable round-faced blue cat. The storyboard unfolds as follows: at first, the tabby cat is curled up asleep with its eyes closed, while the blue cat keeps changing poses in an attempt to wake it up. The blue cat lightly taps the tabby’s ears with its paw, rolls around beside it to create a disturbance, and leans in close to meow loudly. After being mischievously interrupted three times in a row, the tabby cat finally opens its eyes sleepily. The two kittens then happily chase each other around a cozy room, creating a lively sense of movement and warmth throughout the scene. Try it on
+```
+
+---
+
+### #54 2X2 Grid 1080X1080 Do This 4 Everyday
+
+<img src="assets/gpt-image-2-x-discussions/2x2-grid-1080x1080-do-this-4-everyday-1.jpg" alt="2X2 Grid 1080X1080 Do This 4 Everyday" width="540">
+
+- **Author:** [Gadgetify](https://x.com/Gdgtify)
+- **Source:** [X](https://x.com/Gdgtify/status/2053765556051050723)
+- **Published:** May 11, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+2x2 grid, 1080x1080, do this for 4 everyday objects: object_evolution_content = ( chrono_isometric_frieze_of_[everyday_object]_from_ancient_to_modern_with_patent_years * 1.7 ) + ( material_innovation_stepping_stones_that_changed_[everyday_object]_forever * 1.5 ) + ( cross_section_of_a_classic_version_of_[everyday_object]_with_mechanism_reveal * 1.4 ) + ( user_need_map_what_problem_[everyday_object]_solved_in_each_era * 1.3 ) + ( future_concept_renders_of_[everyday_object]_based_on_nanotech_sustainability_ai * 1.1 ) + ( manufacturing_process_then_vs_now_split_screen_for_[everyday_object] * 1.2 ) + ( collectible_variants_and_cultural_design_icons_of_[everyday_object]_museum_style_layout * 1.0 ) + ( disposal_and_recycling_challenge_diagram_closing_the_loop_on_[everyday_object] * 0.9 ) - ( dull_antique_photos_without_visual_flow / 3.0 ) - ( ignoring_non_western_invention_of_[everyday_object]_if_applicable / 3.4 ) - ( overly_academic_timelines_without_human_stories / 2.7 )
+```
+
+---
+
+### #55 2X2 Grid 16 9 Do This
+
+<img src="assets/gpt-image-2-x-discussions/2x2-grid-16-9-do-this-4-1.jpg" alt="2X2 Grid 16 9 Do This" width="620">
+
+- **Author:** [Gadgetify](https://x.com/Gdgtify)
+- **Source:** [X](https://x.com/Gdgtify/status/2053670680873648460)
+- **Published:** May 11, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+2x2 grid, 16:9, do this for 4 famous complex machines in our history: { "@ context": " https: //schema.org/ ScientificInfographic", " @ type": "VisualRepresentation", "name": "The Multiscale Landscape of [$SUBJECT]", "artDirection": "Hyper-realistic 3D, nanoscopic macro-lighting, editorial layout", "subjectOf": { "@ type": "ComplexSystem", "name": "[$SUBJECT]", "hasPart": [ { "@ type": "MacroStructure", "description": "Semantic inference of the outermost boundary/envelope", "renderStyle": "Ultra-realistic surface photography", "uiAnnotation": "Floating tag with material/surface properties" }, { "@ type": "MesoStructure", "description": "Semantic inference of internal mechanics/capsid", "renderStyle": "Exploded CAD cutaway", "uiAnnotation": "Floating tag with structural symmetry/engineering tolerances" }, { "@ type": "MicroStructure", "description": "Semantic inference of raw code/genome/atomic lattice", "renderStyle": "Glowing abstract data vectors", "uiAnnotation": "Floating tag with mathematical/genetic sequences" } ] }, "visualConnectors": "Energetic transitions and dotted assembly pathways linking the layers", "background": "Dark studio void with atmospheric fog" }
+```
+
+---
+
+### #56 Again Generate Detailed 25Ct Coin Inspired By
+
+<img src="assets/gpt-image-2-x-discussions/again-generate-detailed-25ct-coin-inspired-by-1.jpg" alt="Again Generate Detailed 25Ct Coin Inspired By" width="620">
+
+- **Author:** [Pierrick Chevallier | IA](https://x.com/CharaspowerAI)
+- **Source:** [X](https://x.com/CharaspowerAI/status/2053898511880683648)
+- **Published:** May 11, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+again to generate a detailed 25ct coin inspired by the game universe. Here’s the prompt I used 👇 Create a collectible Street Fighter-themed 25 cent coin shown from both sides, with detailed engravings, arcade-inspired design, and realistic metallic textures.
+```
+
+---
+
+### #57 Age Young Adult Shot Style Amateur Iphone
+
+<img src="assets/gpt-image-2-x-discussions/age-young-adult-shot-style-amateur-iphone-1.jpg" alt="Age Young Adult Shot Style Amateur Iphone" width="440">
+
+- **Author:** [Harboris](https://x.com/harboriis)
+- **Source:** [X](https://x.com/harboriis/status/2053660716721401954)
+- **Published:** May 11, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+{"age": "young adult", "shot_style": "amateur iPhone photography, tight medium close up, natural handheld feel, cinematic night atmosphere, slight motion blur, eye level framing", "framing": "tight medium close up, centered composition, upper torso and face in frame", "background": "urban rooftop café at night, warm hanging lights, city skyline glowing in the distance, soft bokeh", "skin_tone": "medium warm brown skin with natural texture, subtle highlights", "hair_style": "short textured hair, slightly messy", "hair_color": "black", "eyes": "deep brown eyes, looking slightly off camera", "brows": "thick natural brows", "nose": "well defined nose", "lips": "relaxed neutral lips", "makeup": "none", "top": "black oversized t-shirt", "headwear": "none", "accessories": "silver chain necklace, watch", "props": "iced coffee in a plastic cup with straw", "pose": "leaning slightly forward, holding drink casually", "expression": "calm, confident", "lighting": "warm rooftop ambient lighting with soft shadows", "environment": "casual rooftop hangout at night"}
+```
+
+---
+
+### #58 Analyze Outfit This Image Detailed Nuanced Way
+
+| View 1 | View 2 |
+| --- | --- |
+| <img src="assets/gpt-image-2-x-discussions/analyze-outfit-this-image-detailed-nuanced-way-1.jpg" alt="Analyze Outfit This Image Detailed Nuanced Way 1" width="220"> | <img src="assets/gpt-image-2-x-discussions/analyze-outfit-this-image-detailed-nuanced-way-2.jpg" alt="Analyze Outfit This Image Detailed Nuanced Way 2" width="220"> |
+
+- **Author:** [𝗦𝗮𝗻𝗶𝗮](https://x.com/saniaspeaks_)
+- **Source:** [X](https://x.com/saniaspeaks_/status/2053674432191988194)
+- **Published:** May 11, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+Analyze the outfit in this image in a detailed and nuanced way. Describe observable features such as overall silhouette, fit, proportions, color palette, texture, pattern mixing, accessories, and how well the pieces work together. Focus on what you can clearly see in the image and avoid guessing about brands or prices. Structure your response with clear sections and short subheadings. Start with an overall outfit rating out of 10 and a one‑sentence verdict that captures the general vibe (e.g., 'chic and polished,' 'casual and playful,' 'edgy streetwear'). Then, break down the outfit in depth, commenting on: Overall impression and style vibe (e.g., preppy, minimalist, sporty, feminine, classic, streetwear). Color harmony: how well the colors complement each other and the wearer, contrast levels, and whether the palette feels cohesive or busy. Silhouette and proportions: balance between top and bottom, how the lengths and cuts work with the body shape, and whether the outfit feels structured or relaxed. Fit and tailoring: whether items appear too tight, too loose, or well‑fitted, and how this affects polish, comfort, and confidence. Textures and fabrics: any interesting texture combinations, how they read on camera (cozy, crisp, luxurious, casual), and whether they support the outfit’s mood. Accessories and details: impact of shoes, bags, jewelry, belts, and other accents; how much they elevate or distract from the look. Occasion suitability: which settings this outfit would work best for (e.g., coffee date, office, class, night out, brunch, casual errands) and why. Within each section, highlight: What works especially well and why (specific strengths, flattering choices, cohesive touches). What could be even better, phrased as constructive, kind suggestions (e.g., small tweaks to fit, alternate shoe options, different accessory choices, layering ideas). Include a brief 'Style Breakdown' with 1–2 sentence comments for each major category (Top, Bottom, Shoes, Outerwear if visible, Accessories, Bag), and optionally give each a score out of 10 based on style, fit, and how well it matches the overall look. Maintain a supportive, fashion‑stylist tone: honest, specific, and helpful, but never harsh or judgmental. Avoid commenting on the person’s body, face, weight, or physical features; focus only on the clothes, styling, and aesthetic choices. End with a short 'Final Verdict' paragraph that summarizes the outfit’s key strengths, offers 2–3 concise upgrade ideas, and encourages the wearer with one positive takeaway they can feel confident about.
+```
+
+---
+
+### #59 Assume First 4 Images Are Sequence Related
+
+| View 1 | View 2 | View 3 |
+| --- | --- | --- |
+| <img src="assets/gpt-image-2-x-discussions/assume-first-4-images-are-sequence-related-1.jpg" alt="Assume First 4 Images Are Sequence Related 1" width="220"> | <img src="assets/gpt-image-2-x-discussions/assume-first-4-images-are-sequence-related-2.jpg" alt="Assume First 4 Images Are Sequence Related 2" width="220"> | <img src="assets/gpt-image-2-x-discussions/assume-first-4-images-are-sequence-related-3.jpg" alt="Assume First 4 Images Are Sequence Related 3" width="220"> |
+| <img src="assets/gpt-image-2-x-discussions/assume-first-4-images-are-sequence-related-4.jpg" alt="Assume First 4 Images Are Sequence Related 4" width="220"> |   |   |
+
+- **Author:** [Ray (movie arc)](https://x.com/rayisdoingfilm)
+- **Source:** [X](https://x.com/rayisdoingfilm/status/2053811009039614412)
+- **Published:** May 11, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+assume the first 4 images are a sequence of related images with common properties and aesthetics. create a completely new version of the 5th logo that fits the sequence. return as if it were displayed as a 16:9 still frame (include your logo as the 5th image for the prompt)
+```
+
+---
+
+### #60 Chatgpt Prompt Create Premium High Fashion Editorial
+
+| View 1 | View 2 |
+| --- | --- |
+| <img src="assets/gpt-image-2-x-discussions/chatgpt-prompt-create-premium-high-fashion-editorial-1.jpg" alt="Chatgpt Prompt Create Premium High Fashion Editorial 1" width="220"> | <img src="assets/gpt-image-2-x-discussions/chatgpt-prompt-create-premium-high-fashion-editorial-2.jpg" alt="Chatgpt Prompt Create Premium High Fashion Editorial 2" width="220"> |
+
+- **Author:** [Anissa](https://x.com/SimplyAnnisa)
+- **Source:** [X](https://x.com/SimplyAnnisa/status/2053814655655543119)
+- **Published:** May 11, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+Create a premium high-fashion editorial poster for [BRAND NAME]. TOPIC: [STREETWEAR / FASHION COLLECTION / EDITORIAL CAMPAIGN] STYLE & ART DIRECTION: Oversized typography editorial aesthetic Minimal futuristic fashion design Korean high-fashion poster influence Luxury streetwear branding Avant-garde magazine-cover atmosphere Soft monochromatic composition Pinterest fashion-editorial aesthetic High-end commercial styling Modern runway campaign design Minimal but bold visual hierarchy Vogue-meets-streetwear atmosphere MAIN SUBJECT: A full-body fashion model prominently centered in the composition Oversized luxury streetwear outfit Fashion-forward silhouette and styling Minimal expressive pose Elegant emotional neutrality Realistic luxury-fashion photography Premium editorial lighting Modern runway attitude Soft futuristic mood Clean symmetrical body positioning LAYOUT & COMPOSITION: Same exact editorial composition and hierarchy as the reference design Massive oversized typography placed behind the model Typography integrated into the composition as a graphic element Strong centered symmetry Minimal clean background Spacious luxury editorial layout Magazine-cover inspired balance Minimal distractions Strong visual focus on the fashion styling TEXT & TYPOGRAPHY: Huge bold geometric typography Editorial fashion font style Oversized lettering occupying most of the background Minimal secondary micro typography Luxury magazine hierarchy Main title: "[MAIN FASHION WORD]" Supporting text: "[COLLECTION / EDITORIAL SUBTITLE]" DEPTH & LIGHTING: Soft editorial studio lighting Luxury fashion shadows Smooth pastel reflections Minimal contrast Premium commercial skin rendering High-end fashion atmosphere EXTRA DESIGN DETAILS: Tiny editorial text blocks Magazine micro-details Fashion-brand symbols Minimal graphic accents Soft texture overlays Luxury typography interaction Editorial spacing COLOR PALETTE: [PRIMARY MONOCHROMATIC COLOR] Soft pastel tones White / cream highlights Minimal luxury contrast QUALITY: Ultra realistic fashion photography Premium editorial poster design Behance-quality fashion campaign Vogue-style streetwear composition Same exact visual identity and layout as the reference Ultra high resolution
+```
+
+---
+
+### #61 Chatgpt Prompt Create Premium Square Reference Style
+
+<img src="assets/gpt-image-2-x-discussions/chatgpt-prompt-create-premium-square-reference-style-1.jpg" alt="Chatgpt Prompt Create Premium Square Reference Style" width="540">
+
+- **Author:** [Meem](https://x.com/mehvishs25)
+- **Source:** [X](https://x.com/mehvishs25/status/2053871488298831962)
+- **Published:** May 11, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+Create a premium square “reference-style aviation infographic” centered around a modern commercial airplane such as the {AIRCRAFT_NAME}, designed as a beautifully curated aerospace handbook page rather than an airline advertisement. The composition should feel like a modern visual encyclopedia mixed with an elite aircraft field guide and high-end editorial infographic system. Visual Direction: • 1:1 square composition • Soft light-toned aerospace background with subtle blueprint textures, airport schematics, and technical aviation overlays • Elegant muted palette using white, titanium gray, deep navy, steel blue, and soft sky tones • Refined editorial typography hierarchy • Rounded modular information cards with clean spacing • Gentle realistic shadows and premium UI-style dividers • Minimal aviation-style technical iconography • Extremely detailed central aircraft render viewed in dramatic three-quarter perspective on an airport runway during golden-hour lighting • Thin precision annotation lines pointing toward engineering systems and aircraft features • Clean, organized “knowledge-first” layout with high information density but breathable spacing Main Subject Presentation: A stunning ultra-detailed realistic render of the {AIRCRAFT_NAME} placed at the center, featuring realistic fuselage reflections, turbine engine detailing, aerodynamic wing design, landing gear systems, cockpit glazing, airport atmosphere, and premium aviation photography realism. Surround the aircraft with scientific callouts and magnified detail circles explaining: • next-generation engines • aerodynamic wing systems • cockpit avionics • lightweight composite structures • landing gear engineering • cabin comfort systems • fuel-efficiency innovations • fly-by-wire technology • noise reduction engineering • sustainability systems Include modular infographic sections such as: • Aircraft Overview • Technical Specifications • Dimensions & Cabin Layout • Engine & Propulsion System • Aerodynamic Engineering • Passenger Comfort Features • Flight Performance Statistics • Environmental Efficiency • Operating Range & Route Map • Materials & Structural Composition • Configuration & Seating Options • Sustainable Aviation Fuel Compatibility • Advantages vs Previous Generation Aircraft • Maintenance & Reliability Systems • “Top 5 Incredible Facts” section • Future of Commercial Aviation Add small premium visualization modules like: • cabin blueprint diagrams • wing airflow graphics • engine cutaway illustrations • flight range maps • fuel-efficiency charts • aircraft dimension schematics • passenger seating layouts • performance gauges • sound/noise reduction graphs • miniature side-profile blueprint views Style Keywords: “premium aerospace encyclopedia” “editorial commercial aviation handbook” “high-end aircraft infographic” “scientific aviation poster” “museum-quality aircraft reference page” “modular aerospace knowledge system” “clean aviation editorial design” “ultra-detailed aviation visualization” Avoid: • airline advertisement aesthetics • action movie poster styling • combat or military themes • cluttered infographic layouts • excessive futuristic sci-fi styling • dramatic crash/disaster imagery The final result should resemble a professionally published aerospace reference-book page created for aviation enthusiasts, aerospace engineers, collectors, pilots, airlines, and educational aviation archives.
+```
+
+---
+
+### #62 Chatgpt Prompt Create Vertical Retro Archival City
+
+| View 1 | View 2 | View 3 |
+| --- | --- | --- |
+| <img src="assets/gpt-image-2-x-discussions/chatgpt-prompt-create-vertical-retro-archival-city-1.jpg" alt="Chatgpt Prompt Create Vertical Retro Archival City 1" width="220"> | <img src="assets/gpt-image-2-x-discussions/chatgpt-prompt-create-vertical-retro-archival-city-2.jpg" alt="Chatgpt Prompt Create Vertical Retro Archival City 2" width="220"> | <img src="assets/gpt-image-2-x-discussions/chatgpt-prompt-create-vertical-retro-archival-city-3.jpg" alt="Chatgpt Prompt Create Vertical Retro Archival City 3" width="220"> |
+| <img src="assets/gpt-image-2-x-discussions/chatgpt-prompt-create-vertical-retro-archival-city-4.jpg" alt="Chatgpt Prompt Create Vertical Retro Archival City 4" width="220"> |   |   |
+
+- **Author:** [shah_zadii](https://x.com/sha_zdiii)
+- **Source:** [X](https://x.com/sha_zdiii/status/2053681053769105632)
+- **Published:** May 11, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+Create a vertical retro archival city poster for [CITY NAME], [COUNTRY] featuring [LANDMARK]. Style should combine vintage 1950s–1960s travel posters, old geography-book illustrations, and hand-drawn architectural ink sketches. Scene must show a cinematic elevated bird’s-eye city view with dense historic buildings, narrow streets, detailed rooftops, tiny vehicles, people, and realistic urban depth. Use ultra-fine pen linework, cross-hatching, faded print textures, distressed paper grain, subtle ink bleed, worn edges, and authentic retro printing imperfections. The overall artwork should feel like a rare collectible museum-quality travel poster from another era. Color palette must remain limited to: - warm cream / aged paper base - dark charcoal or black ink linework - one single muted accent color: [COLOR] The sky should be entirely filled with a flat textured [COLOR] tone with no gradients. Small accents of [COLOR] may appear on rooftops, signs, windows, streets, water, or architectural highlights. Architecture and environment must match the real cultural identity of [CITY NAME] and [COUNTRY]. The illustration should feel historically rich, cinematic, nostalgic, intellectual, timeless, and highly detailed. Typography: Place large bold vintage serif text “[CITY NAME]” at the top. Below it place the local-language city name in smaller classic typography. Optional small subtitle: “Historic City Series” or “Travel Archive Edition” Style keywords: retro print aesthetic, archival illustration, antique atlas artwork, vintage travel advertisement, old-world atmosphere, hand-drawn architectural etching, screen-print texture, cinematic composition, timeless poster design, ultra detailed.
+```
+
+---
+
+### #63 Chatgptapp Prompt Create Premium Cinematic Infographic Poster
+
+| View 1 | View 2 | View 3 |
+| --- | --- | --- |
+| <img src="assets/gpt-image-2-x-discussions/chatgptapp-prompt-create-premium-cinematic-infographic-poster-1.jpg" alt="Chatgptapp Prompt Create Premium Cinematic Infographic Poster 1" width="220"> | <img src="assets/gpt-image-2-x-discussions/chatgptapp-prompt-create-premium-cinematic-infographic-poster-2.jpg" alt="Chatgptapp Prompt Create Premium Cinematic Infographic Poster 2" width="220"> | <img src="assets/gpt-image-2-x-discussions/chatgptapp-prompt-create-premium-cinematic-infographic-poster-3.jpg" alt="Chatgptapp Prompt Create Premium Cinematic Infographic Poster 3" width="220"> |
+| <img src="assets/gpt-image-2-x-discussions/chatgptapp-prompt-create-premium-cinematic-infographic-poster-4.jpg" alt="Chatgptapp Prompt Create Premium Cinematic Infographic Poster 4" width="220"> |   |   |
+
+- **Author:** [Noor 🌸](https://x.com/Noor_ul_ain43)
+- **Source:** [X](https://x.com/Noor_ul_ain43/status/2053881758555476282)
+- **Published:** May 11, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+Create a premium cinematic infographic poster collage featuring 4 legendary web series in a 2x2 grid layout: Money Heist, Narcos, The Crown, and Dark. Design style inspired by modern movie infographic posters with dramatic lighting, textured backgrounds, ultra-detailed graphics, statistics panels, timelines, quotes, character breakdowns, awards, streaming info, and cinematic typography. Top-left panel: Money Heist — dark red and black theme, masked robbers standing behind The Professor, sparks, smoke, intense shadows, rebellion vibe, neon red highlights, heist graphics, crime-thriller atmosphere. Top-right panel: Narcos with dark gritty aesthetics, Pablo Escobar in center, Colombia cartel background, sepia color grading, crime-thriller atmosphere, Netflix-style typography, character breakdown, timeline, awards, quotes, stats panels, smoke effects, dramatic lighting, ultra detailed, premium movie poster design, realistic textures, 8k. Bottom-left panel: The Crown — royal purple and gold palette, elegant queen portrait, palace background, luxurious royal atmosphere, crown graphics, regal typography, cinematic historical drama styling. Bottom-right panel: Dark — mysterious blue-grey color grading, foggy forest, cave portal, time-travel atmosphere, eerie cinematic lighting, rain and mist effects, sci-fi mystery vibe. Each panel should include: • Series title in huge cinematic typography • Iconic quote • Awards & ratings section • Seasons and episodes info • Character breakdown with portraits • Production timeline • Behind-the-scenes facts • Streaming platform details • Premium infographic layout • High-detail textures and realistic lighting Ultra HD, hyper-detailed, cinematic poster design, professional infographic aesthetics, modern magazine-style composition, dramatic contrast, visually rich graphics, realistic movie-poster quality, perfect for social media and wallpapers.
+```
+
+---
+
+### #64 Chatgptapp Prompt Ultra Hd Cinematic Infographic Poster
+
+<img src="assets/gpt-image-2-x-discussions/chatgptapp-prompt-ultra-hd-cinematic-infographic-poster-1.jpg" alt="Chatgptapp Prompt Ultra Hd Cinematic Infographic Poster" width="540">
+
+- **Author:** [Noor 🌸](https://x.com/Noor_ul_ain43)
+- **Source:** [X](https://x.com/Noor_ul_ain43/status/2053752582515122358)
+- **Published:** May 11, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+Ultra HD cinematic infographic poster collage featuring four famous world monuments in a 2x2 grid layout — Leaning Tower of Pisa (Italy), Mount Rushmore (USA), Christ the Redeemer (Brazil), and Big Ben (United Kingdom). Premium travel magazine aesthetic, dramatic golden-hour lighting, ultra realistic architecture, detailed textures, bold giant typography titles, luxury editorial design, cinematic clouds, warm orange and blue color grading, glowing highlights, realistic shadows, infographic elements, history facts panels, vintage maps, icons, quotes, statistics, tourism poster style, highly detailed environment, depth and atmosphere, modern creative graphics, symmetrical composition, sharp focus, ultra detailed, 8K, photorealistic, high contrast, visually appealing, clean premium layout, same aspect ratio and size as professional monument infographic reference posters.
+```
+
+---
+
+### #65 Cinematic Luxury Fashion Campaign Portrait Young Male
+
+<img src="assets/gpt-image-2-x-discussions/cinematic-luxury-fashion-campaign-portrait-young-male-1.jpg" alt="Cinematic Luxury Fashion Campaign Portrait Young Male" width="360">
+
+- **Author:** [Zar⭕on](https://x.com/Xaroon_x)
+- **Source:** [X](https://x.com/Xaroon_x/status/2053686020202483826)
+- **Published:** May 11, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+A cinematic luxury fashion campaign portrait of a young male model standing in a dimly lit modern interior with multiple mirror reflections around him. He wears a fitted black button-up dress shirt with sleeves rolled slightly above the wrists, top buttons open subtly, paired with tailored cream/beige high-waisted trousers. A premium wristwatch with a dark dial and metallic strap is visible on his wrist. The model has thick textured black hair, light stubble, sharp jawline, confident relaxed expression, and warm medium skin tone. Composition is editorial magazine style, shot vertically in 4:5 ratio. The central subject is in sharp focus while several reflections and motion-blurred duplicates appear in mirrors behind and beside him, creating a moody luxury aesthetic. He leans casually against a glossy black counter with one hand in pocket and the other relaxed in foreground. Lighting is soft, warm, cinematic tungsten ambience with deep shadows and subtle highlights on the face and clothing. Background includes elegant dark interiors, bookshelves, framed wall art, reflective mirrors, and a small warm candle lamp on the counter. Color palette consists of black, beige, bronze, warm brown, and muted gold tones. Typography style resembles a premium fashion campaign poster with large serif title text at the top reading “TOXIC”, minimal luxury branding, clean spacing, and modern editorial layout. Mood is mysterious, sophisticated, masculine, confident, elite, and slightly melancholic. Photography & Style Details Editorial fashion photography Luxury menswear campaign Cinematic color grading Shallow depth of field Soft contrast with rich blacks Mirror reflection composition Subtle motion blur on background reflections High-end magazine aesthetic Realistic skin texture Sharp facial focus Warm ambient lighting Premium lifestyle atmosphere Camera Settings Style Shot on 85mm lens f/1.8 aperture ISO 400 Soft bokeh background Medium close-up framing Eye-level camera angle Negative Prompt low quality overexposed skin cartoon look distorted hands extra limbs bad anatomy unrealistic face oversaturated colors blurry main subject cheap clothing texture flat lighting cluttered background duplicate facial distortion AI artifacts plastic skin harsh flash lightin
+```
+
+---
+
+### #66 Cinematic Survival Thriller Storyboard Prompt Create Premium
+
+<img src="assets/gpt-image-2-x-discussions/cinematic-survival-thriller-storyboard-prompt-create-premium-1.jpg" alt="Cinematic Survival Thriller Storyboard Prompt Create Premium" width="620">
+
+- **Author:** [Zulkar Naim](https://x.com/zulkarnaimx)
+- **Source:** [X](https://x.com/zulkarnaimx/status/2053723774680535538)
+- **Published:** May 11, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+Cinematic Survival Thriller Storyboard Prompt Create a premium cinematic storyboard presentation sheet for a prestige winter survival thriller. Ultra-detailed professional film pre-production layout, clean editorial design, grayscale blueprint background with labeled sections and technical annotations. Aspect ratio 16:9 horizontal master board. SHARED CHOICES HEADER * Cut Count: 10 * Color Palette: icy blue + steel gray + pine green + ember amber * Environment Fingerprint: snow-covered pine clearing, overturned horse carcass, torn campsite debris, looming conifer forest, drifting winter fog --- 1. CHARACTER REFERENCE A realistic South Asian man in his early 30s wearing a dark charcoal business suit, white dress shirt, black tie, polished black shoes. Snow dusted across shoulders and hair. Calm but haunted expression. Show: * front view * side profile * back view * facial close-up * side close-up * costume fabric detail * damaged sleeve detail * shoes in snow Character notes: “An intelligent city professional trapped in a brutal wilderness. Outer composure slowly cracks under primal fear. Suit = identity, burden, and last thread of control.” Palette swatches: * icy blue * steel gray * pine green * ember amber --- 2. ENVIRONMENT / SET DESIGN Top-down aerial map of a snowy forest clearing at dusk. Dead horses partially buried in snow. Destroyed campsite tents. Blood trails across frozen ground. Dense dark pine trees forming a claustrophobic wall around the clearing. Heavy winter fog drifting through the forest. Add cinematic camera movement markers: 1. Crane-down 2. Track 3. Push-in 4. Handheld 5. Steadicam 6. Pan-right 7. Dolly-in 8. Rack-focus 9. Arc shot 10. Pull-out Include arrows and overhead cinematic blocking diagram. Side elevation panel: * descending crane shot * fog layers * silhouette scale reference * conifer enclosure composition Location elements legend: * tree line * torn campsite * horse carcass debris * blood-stained snow * main character * wolf approach zones --- 3. STORYBOARD (10 CUTS) CUT 1 Wide aerial crane-down shot over frozen clearing. Tiny suited man surrounded by devastation. Moody blue dusk lighting. CUT 2 Tracking medium shot beside the man walking cautiously through snow and ripped tents. Wind moving fabric debris. CUT 3 75mm close-up push-in on face. Cold breath visible. Fear slowly emerging in his eyes. CUT 4 Extreme close-up handheld shot of trembling hand gripping torn frozen fabric near blood-covered snow. CUT 5 Steadicam medium shot revealing wolves emerging between trees behind him. CUT 6 Pan-right wide shot sweeping across forest edge. Multiple wolf silhouettes visible in fog. CUT 7 Over-the-shoulder dolly-in toward alpha wolf approaching slowly through snow. CUT 8 Rack-focus insert shot shifting focus from frozen hand to wolf tracks in snow. CUT 9 Arc shot circling around the man as wolves tighten formation. Snow and pine branches moving in icy wind. CUT 10 Close-up pull-out shot from his exhausted face revealing the full massacre behind him in fading ember dusk light. --- 4. LIGHTING / MOOD / STYLE NOTES * icy dusk ambience * cold blue backlight * ember sunset glow fading through fog * wet fabric specular highlights * cinematic volumetric fog * snow particles drifting through frame * high-contrast prestige thriller realism Mood keywords: * isolation * winter dread * survival instinct * prestige thriller realism * primal tension * psychological fear Cinematography notes: * anamorphic lenses (40mm / 50mm / 75mm / 100mm) * shallow depth of field * compressed forest layers * natural handheld movement * realistic snow atmosphere * cinematic Hollywood survival thriller aesthetic * ultra detailed * photorealistic * film grain * 8k production design board * premium movie pitch deck style
+```
+
+---
+
+### #67 Create 8K Ultra Detailed Minimalist Line Art
+
+<img src="assets/gpt-image-2-x-discussions/create-8k-ultra-detailed-minimalist-line-art-1.jpg" alt="Create 8K Ultra Detailed Minimalist Line Art" width="360">
+
+- **Author:** [PromptLab](https://x.com/iamaiistudio)
+- **Source:** [X](https://x.com/iamaiistudio/status/2053645842016547277)
+- **Published:** May 11, 2026
+- **Languages:** ko, zh, en
+
+**Prompt:**
+
+```text
+Create an 8K ultra-detailed minimalist line-art travel poster for [DESTINATION], shown as a stylish everyday urban scene rather than the usual tourist postcard. COMPOSITION: - Anchor the scene on the city's most iconic street, crossing, alley, tram lane, or pedestrian stretch - Foreground packed with locals living their day: commuters, cyclists, shoppers, students, travelers, cafe-goers - Their outfits and behavior should authentically reflect the city's fashion and daily lifestyle - Background dense with realistic local signage, shopfronts, cafes, restaurants, transit signs, and architectural detail - Famous landmarks blend naturally into the scene, never exaggerated - Include authentic local-language typography and culturally distinctive visual elements - Top center bold large headline reading: "[DESTINATION]" - Subtitle directly below it: local-language city name + country examples: 東京 JAPAN 서울 KOREA ΚΟΛΩΝΙΑ GERMANY VISUAL STYLE: ultra-clean vector illustration, Swiss modernist travel poster, minimal line art, monoline drawing, mid-century editorial feel, architectural illustration, Japanese graphic poster sensibility, precise geometric perspective, generous clean negative space, premium travel-brand aesthetic. LINE WORK: - monochromatic line-only illustration - thin, very precise strokes - minimal solid fills - dense map-like level of detail - layered rhythm of signs, windows, buildings, street objects - visually rich while staying highly organized COLOR (IMPORTANT): - exactly ONE primary color paired with ONE background color - pick the color that best captures the city's atmosphere - monochrome silkscreen-poster feel - no rainbow palettes, no heavy neon - color should echo the city's architecture, climate, nightlife, and cultural identity Reference palettes: Tokyo: vivid red on warm ivory Paris: deep navy on cream New York: charcoal black on light gray Kyoto: muted burgundy on warm cream Hong Kong: teal blue on pale ivory Santorini: Mediterranean blue on white Cairo: desert sepia on sand beige LAYOUT: - vertical poster format - frontal street-level perspective - pedestrians crossing or moving naturally - balanced urban rhythm and visual flow - should read as a premium city-brand campaign poster MOOD: stylish urban living, calm yet lively, editorial travel-magazine cover, timeless city identity, premium tourism campaign, minimal yet richly detailed. TYPOGRAPHY (CRITICAL): - all text must be legible and accurate - no garbled or random characters - no warped or broken letterforms - local signage should feel authentic and natural - professional editorial typographic alignment
+```
+
+---
+
+### #68 Create Artistic 16 9 Character Identity Board
+
+| View 1 | View 2 |
+| --- | --- |
+| <img src="assets/gpt-image-2-x-discussions/create-artistic-16-9-character-identity-board-1.jpg" alt="Create Artistic 16 9 Character Identity Board 1" width="220"> | <img src="assets/gpt-image-2-x-discussions/create-artistic-16-9-character-identity-board-2.jpg" alt="Create Artistic 16 9 Character Identity Board 2" width="220"> |
+
+- **Author:** [Kōda](https://x.com/aimikoda)
+- **Source:** [X](https://x.com/aimikoda/status/2053860384218444076)
+- **Published:** May 11, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+Create an artistic 16:9 CHARACTER IDENTITY BOARD. [SUBJECT]: use reference image Pure white / soft off-white background. No environment, no props, no logo, no watermark. DESIGN DIRECTION: Do not create a standard character reference sheet. Create a cinematic identity board that feels like a high-end animation studio character study mixed with an artbook layout. The layout should be asymmetrical, elegant and visually memorable. Use large empty space, varied image scale and intentional imbalance. Avoid grids, blueprint design, catalog layout and repetitive turnaround presentation. IMPORTANT LAYOUT RULE: Do not overlap any character images. Every view must have clear separation and breathing room. Keep all bodies, portraits, silhouettes and detail studies visually distinct. No cropped faces, no hidden limbs, no stacked figures, no merged poses. MAIN COMPOSITION: Place one large hero full-body view slightly off-center as the visual anchor. Around it, arrange smaller supporting studies with clean spacing: neutral full-body view, back view, profile view, seated pose, leaning pose, crouching pose, top-down body angle, low-angle body angle, expressive portrait studies. Each view should feel like a separate clean character study, not a frame from one scene. IDENTITY LOCK: Preserve strict identity consistency across all views: same face, same facial proportions, same hairstyle, same outfit, same body proportions, same posture language, same visual personality. USEFUL REFERENCE DETAILS: Make the character readable for future image and video generation: clear face shape, clear hair silhouette, clear outfit silhouette, clear body shape, clear hands, clear posture, clear expression range. ARTISTIC SECTIONS: Include a small silhouette study area with 2-3 simplified black character silhouettes. Include a small expression study area with subtle emotional variations. Include a small detail study area showing key visual features of the face, hair and outfit. TEXT DESIGN: Add one stylish CHARACTER ID block. Keep it minimal, bold and art-directed. Use only: NAME ROLE CORE MOOD VISUAL SIGNATURE Use small handwritten-style labels only where helpful. Subtle editorial arrows and annotation marks are allowed, but keep them minimal and elegant. STYLE: minimal, cinematic, premium, artbook-like, clean, expressive, useful for production. The final image should feel like an artistic character identity board designed to help an AI model understand the character’s face, silhouette, outfit, posture and emotional range.
+```
+
+---
+
+### #69 Create Cinematic Surreal Scale Portrait Young Woman
+
+<img src="assets/gpt-image-2-x-discussions/create-cinematic-surreal-scale-portrait-young-woman-1.jpg" alt="Create Cinematic Surreal Scale Portrait Young Woman" width="440">
+
+- **Author:** [Shinning](https://x.com/Shinning1010)
+- **Source:** [X](https://x.com/Shinning1010/status/2053751594601033757)
+- **Published:** May 11, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+Create a cinematic surreal scale portrait of a young woman as a graceful giant reclining across a nighttime neon amusement park. Use the uploaded portrait photo as the appearance reference for the person. Preserve her recognizable facial features, soft youthful expression, dark braided hair, and natural skin texture. Dress her in deep indigo ethnic-inspired embroidered clothing with ornate silver headpiece, layered silver necklaces, arm cuffs, tassel earrings, pearl-like ornaments, and fine metallic details. Compose the scene from a low ground-level viewpoint with tiny visitors in the foreground for dramatic scale, glowing carousel and tower rides around her, a faint oversized translucent portrait silhouette rising behind her, shallow depth of field, cinematic blue-magenta-orange neon lighting, realistic skin, polished editorial detail, high realism, no text or watermark. Negative Prompt： watermark, logo, text, caption, signature, blurry face, low detail, distorted facial features, plastic skin, deformed hands, extra fingers, asymmetrical eyes, bad anatomy, flat lighting, over-smoothed skin
+```
+
+---
+
+### #70 Create Competition Level 3 4 Vertical Architectural
+
+<img src="assets/gpt-image-2-x-discussions/create-competition-level-3-4-vertical-architectural-1.jpg" alt="Create Competition Level 3 4 Vertical Architectural" width="440">
+
+- **Author:** [𝐌](https://x.com/Strength04_X)
+- **Source:** [X](https://x.com/Strength04_X/status/2053804243820368205)
+- **Published:** May 11, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+— Create a competition-level 3:4 vertical architectural presentation board that transforms a landscape design into a hybrid environmental visualization combining photorealistic aerial rendering, ecological section drawings, and analytical architectural diagrams. → Composition layout Top zone: analytical diagrams and ecological mapping overlays Middle zone: large aerial landscape rendering as the primary visual focus Bottom zone: continuous sectional cut through the ecological landscape system → Overall style Hybrid of photorealistic landscape rendering and refined architectural diagram language. Calm, atmospheric, regenerative, and environmentally focused. Presentation should feel like a high-end international landscape architecture competition board. → Top analytical layer → Include simplified ecological maps with soft transparent color overlays → Ultra-thin white and pale gray linework → Diagrams showing water flow, circulation systems, ecological networks, habitat zones, and landscape connectivity → Dashed lines for movement and flow systems → Minimal annotations and soft ecological icons → Floating overlay effect above the rendering → Very light pastel tones with high transparency → Clean spacing and minimal composition → Avoid dense technical clutter → Middle aerial rendering → Bird’s-eye perspective ecological restoration landscape → Wetlands, ponds, flowing water systems, vegetation patches, bioswales, and regenerative terrain → Soft natural color palette with slightly desaturated greens, browns, and muted water blues → Atmospheric depth with subtle haze in the distance → Include gentle human and ecological activity such as walking paths, birds, and small environmental interactions → Wide landscape depth and smooth terrain transitions → Calm cinematic environmental lighting → Soft paper-texture finish integrated into the rendering → Bottom sectional cut → Continuous sectional landscape cut through terrain and ecological systems → Show soil layers, hydrology, groundwater movement, vegetation roots, ecological restoration processes, and water filtration systems → Thin white or pale linework → Muted tones with minimal color usage → Include arrows indicating water movement and ecological flow → Maintain elegant architectural drafting quality → Seamlessly integrated into the board composition → Diagram language → Extremely thin and precise linework → Slightly softened edges, avoiding sharp vector aesthetics → Minimal labels and clean scientific notation → Soft ecological symbols and analytical overlays → Balanced between scientific clarity and poetic visualization → Color system → Base palette: desaturated greens, earthy browns, muted blue water tones → Overlay palette: pale green, soft cyan, light beige, translucent pastel layers → Avoid saturated accents and harsh contrast → No bright reds or overly graphic colors → Texture and atmosphere → Soft atmospheric rendering quality → Slight environmental haze and diffused lighting → Subtle paper-grain or printed board texture → Refined competition-board aesthetic → Mood Calm, ecological, regenerative, scientific yet poetic. The board should communicate environmental intelligence, landscape restoration, and harmonious coexistence between water systems, ecology, and human movement. → Format 3:4 vertical architectural competition board composition.
+```
+
+---
+
+### #71 Create Cozy Japanese Inspired Whimsical Folk Art
+
+| View 1 | View 2 | View 3 |
+| --- | --- | --- |
+| <img src="assets/gpt-image-2-x-discussions/create-cozy-japanese-inspired-whimsical-folk-art-1.jpg" alt="Create Cozy Japanese Inspired Whimsical Folk Art 1" width="220"> | <img src="assets/gpt-image-2-x-discussions/create-cozy-japanese-inspired-whimsical-folk-art-2.jpg" alt="Create Cozy Japanese Inspired Whimsical Folk Art 2" width="220"> | <img src="assets/gpt-image-2-x-discussions/create-cozy-japanese-inspired-whimsical-folk-art-3.jpg" alt="Create Cozy Japanese Inspired Whimsical Folk Art 3" width="220"> |
+| <img src="assets/gpt-image-2-x-discussions/create-cozy-japanese-inspired-whimsical-folk-art-4.jpg" alt="Create Cozy Japanese Inspired Whimsical Folk Art 4" width="220"> |   |   |
+
+- **Author:** [shah_zadii](https://x.com/sha_zdiii)
+- **Source:** [X](https://x.com/sha_zdiii/status/2053810777786835445)
+- **Published:** May 11, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+Create a cozy Japanese-inspired whimsical folk-art illustration of a cute stylish [girl/boy/couple] in a dreamy handmade storybook aesthetic. The character should look youthful, soft-featured, adorable, and aesthetically fashionable with gentle glossy eyes, rosy cheeks, and elegant proportions. Keep the overall vibe warm, calming, artistic, and premium like a trendy Japanese café poster mixed with modern Pinterest folk-art. Scene theme: [Japanese café / cozy street / bookstore / tea shop / flower market / convenience store / rainy Tokyo alley / picnic / classroom / bicycle street] Character details: [Girl/Boy/Couple] Outfit color: [sage green / muted coral / dusty blue / cream / terracotta / pastel yellow] Hairstyle: [soft bangs / wavy hair / short fluffy hair / tied bun / long silky hair] Expression: [gentle smile / shy look / cozy happy vibe / soft eye contact] Pose: [walking / holding coffee / sitting / looking at camera / talking together] Background elements: Japanese lanterns Cute café boards Japanese handwritten typography Small Japanese posters and stickers Tiny flowers and leaves Decorative hearts and stars Bicycle / vending machine / tea cups / books / plants Soft doodle borders around the composition Add aesthetic Japanese text naturally in the background: [Japanese café signs] [Japanese handwritten quotes] [vertical Japanese typography] [small Japanese labels and stamps] Color palette: [(sage green), (muted coral), (butter yellow), (warm cream), (dusty turquoise), (soft peach), (deep teal accents)] Art style: Hand-painted marker texture Gouache-style brush strokes Soft uneven outlines Visible paper grain Handmade imperfect beauty Simplified flat illustration shapes Cozy Japanese stationery aesthetic Premium editorial composition Balanced clean layout with negative space Rendering style: ultra detailed handcrafted illustration, Japanese folk-art fusion, whimsical doodle aesthetic, cozy lifestyle artwork, painterly flat design, trendy viral Pinterest illustration style, premium storybook poster, cute Japanese café vibe Negative prompt: avoid exact copy of Pinterest styles, avoid messy composition, avoid neon oversaturated colors, avoid anime exaggeration, avoid cluttered background, avoid generic AI look, avoid repetitive flowers everywhere, avoid low detail faces.
+```
+
+---
+
+### #72 Create Crisp Clean Infographic Storyboard Poster Pasta
+
+<img src="assets/gpt-image-2-x-discussions/create-crisp-clean-infographic-storyboard-poster-pasta-1.jpg" alt="Create Crisp Clean Infographic Storyboard Poster Pasta" width="620">
+
+- **Author:** [TechieSA](https://x.com/TechieBySA)
+- **Source:** [X](https://x.com/TechieBySA/status/2053900272431419812)
+- **Published:** May 11, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+Create a crisp, clean infographic storyboard poster for THE PASTA MAKER. Wide 16:9 layout, white background, black borders, bold black typography, premium Pixar 3D stylized rendering, bright warm colors — golden egg yolks, creamy pasta dough, vivid red tomato sauce, rich brown meatballs, fresh bright green basil, butter gold, warm Italian kitchen light. Top header: •THE PASTA MAKER •TOTAL VIDEO TIME: 12 SECONDS •8 SHOTS · GOLDEN · HANDMADE · TIMELESS •Legend icons: ACTION, HEAT, TIME HINT, INGREDIENT Same Pixar-style young Italian male chef throughout — dark hair, warm smile, flour-dusted white apron, rustic Italian kitchen, wooden table, terracotta tiles, morning light streaming through the window. Warm, skilled, unhurried. 8 panels: 1.THE OPENER — Wide shot. Chef stands at his wooden kitchen table, morning light flooding in behind him, sleeves rolled up, apron on, flour already on his hands. He looks up with a warm confident smile. His world established. Warm and inviting — the barista equivalent opening. 2.THE CRACK — Extreme close-up. Chef’s hand cracks a fresh egg over the flour mound — shell splits cleanly, vivid golden yolk drops in slow motion into the center well, a second yolk already sitting there. The moment everything begins. Golden yellow against ivory white. 3.THE KNEAD — Both hands pressing and folding the dough rhythmically on the table, the ball smooth and elastic, flour dust catching the morning light, medium shot with chef’s focused expression visible. Effort and craft in every push. 4.THE ROLL — Rolling pin pressed across the dough sheet, getting thinner and wider with each pass, overhead locked shot, dough almost translucent at the edges, warm morning light passing through it like gold leaf. 5.THE MACHINE — Chef feeds the thin pasta sheet into a hand-cranked pasta machine, turning the handle with one hand, golden tagliatelle strands emerging from the other side and falling onto the floured board below. Side angle, the strands catching warm morning light. The most iconic fresh pasta visual. 6.THE MEATBALLS — Close-up on chef’s hands rolling perfect meatballs, rich brown and glistening, placed into vivid red bubbling tomato sauce in a wide pan, steam rising. Bright red and deep brown tones. The color injection — completely different palette from every other panel. 7.THE PLATE — Beauty shot overhead. Pasta twirled into a perfect nest on a white ceramic plate, meatballs placed on top, vivid red sauce spooned over, fresh bright green basil leaves placed last. Red, green, gold, white all together. The most colorful panel in the series. 8.THE TASTE — Tight on chef’s face. Fork twirled, pasta lifted, first bite taken, eyes close slowly. Flour still on his cheek. Warm golden light. Pure quiet satisfaction. Done. Footer: •VIDEO FLOW: 8 shots × ~1.5s = 12 seconds. Flour to fork. •CAMERA TIPS: wide on the opener, extreme close-up on the egg crack, medium on the knead with character visible, overhead locked for the roll, side angle on the pasta machine, close-up on meatballs, overhead beauty for the plate, tight on face for the taste •LIGHT & STYLE: warm Italian morning light, golden egg yellows, vivid red tomato sauce, fresh green basil, creamy dough whites, Pixar vivid warm colors throughout •PASTA NOTES: one chef, one wooden table, meatballs and basil. Golden, handmade, and impossible not to want.​​​​​​​​​​​​​​​​
+```
+
+---
+
+### #73 Create Crisp Clean Infographic Storyboard Poster Storm
+
+<img src="assets/gpt-image-2-x-discussions/create-crisp-clean-infographic-storyboard-poster-storm-1.jpg" alt="Create Crisp Clean Infographic Storyboard Poster Storm" width="620">
+
+- **Author:** [pol](https://x.com/polbesana_)
+- **Source:** [X](https://x.com/polbesana_/status/2053928373706174556)
+- **Published:** May 11, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+Create a crisp, clean infographic storyboard poster for THE STORM BREWER. Wide 16:9 layout, white background, black borders, bold black typography, premium Pixar 3D stylized rendering, bright vivid colors — stormy slate blues, silver mist, deep navy, copper accents, electric purple-white lightning, warm amber oil-lantern glow. Top header: THE STORM BREWER TOTAL VIDEO TIME: 12 SECONDS 8 SHOTS · ELECTRIC · MOODY · ENCHANTING Legend icons: ACTION, WEATHER, TIME HINT, INGREDIENT Thin electric-blue accent line running full width beneath header Same Pixar-style young weather-wizard throughout: slate-blue long coat, leather apron, brass goggles pushed up on his forehead, lightning-streaked silver hair, sleeves rolled to the elbows. Cliffside observatory workshop with tall arched windows, copper kettles and tools on a worktable, wall of glowing weather-bottles, warm oil-lantern light inside while a stormy sky rolls past the windows. Bright, magical, electric. Every panel a completely different composition and color. 8 panels: THE OPENER — Wide establishing shot of the cliffside observatory at the edge of an approaching storm, wizard arriving at his worktable, pulling goggles down over his eyes, copper instruments and the wall of empty bottles visible, oil lanterns glowing warm against the cool grey-blue storm light coming through tall arched windows — the world fully established. THE CLOUD CATCH — Wizard leans out the tall window holding a long copper net and scoops a swirling rain-cloud directly out of the stormy sky, dramatic close-up on the net and the captured cloud spiraling inside, raindrops trailing off the rim — this is the bones moment, the cloud itself is the core ingredient. THE POUR — Wizard tips the copper net over a massive copper mixing bowl on the worktable and pours the swirling captured cloud inside, side angle, gorgeous swirling vapor cascading down, tiny raindrops bouncing out and catching the lantern light. THE STIR — Wizard leans into the bowl with both hands on a long copper rod, stirring the cloud-storm into a vortex, full body shot, sleeves to the elbows, brow furrowed in concentration, the first small sparks beginning to flicker up out of the bowl. THE LIGHTNING SUMMON — Wizard pinches a tiny crackling bolt of lightning between his thumb and forefinger and drops it into the bowl, extreme close-up on his hands, his goggles flashing bright electric blue with the reflection, thunder-light freezing the moment. THE BOTTLING — Overhead shot of a row of empty glass jars on the bench while the wizard pours from a copper funnel: one jar fills with swirling clouds, one fills with falling rain, one crackles with caged lightning, each with a paper tag tied to the neck, beautiful symmetrical composition. THE SHELVING — Wide reveal of the workshop's tall back wall, hundreds of corked weather-jars glowing softly on long shelves — pinks for sunset storms, blues for rain, whites for snow, golds for fair days, the wizard sliding the freshly corked new jars into place, magical inventory fully visible. THE LIGHTNING JAR — Extreme close-up hero shot: wizard holds up the lightning jar, pops the cork with his thumb, and a tiny crackling bolt arcs out the top with a satisfying thunderclap, illuminating his face in pure electric blue light, his grin half-lit by the flash — this is the irresistible moment. Footer: VIDEO FLOW: 8 shots × 1.5s = 12 seconds. Storm catch to the lightning crackle. CAMERA TIPS: wide on the opener and the shelving, close-up on the cloud catch and lightning summon, side angle on the pour, full body on the stir, overhead on the bottling, extreme close-up on the final lightning jar LIGHT & STYLE: cool grey-blue storm light through tall windows, warm amber oil-lantern glow inside, electric purple-white flashes during the summon, mist and rain wisps swirling through the air, bright vivid Pixar colors, shallow depth of field on close-ups
+```
+
+---
+
+### #74 Create Crisp Clean Infographic Storyboard Poster Sushi
+
+<img src="assets/gpt-image-2-x-discussions/create-crisp-clean-infographic-storyboard-poster-sushi-1.jpg" alt="Create Crisp Clean Infographic Storyboard Poster Sushi" width="620">
+
+- **Author:** [TechieSA](https://x.com/TechieBySA)
+- **Source:** [X](https://x.com/TechieBySA/status/2053844062495514693)
+- **Published:** May 11, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+Create a crisp, clean infographic storyboard poster for THE SUSHI CHEF. Wide 16:9 layout, white background, black borders, bold black typography, premium Pixar 3D stylized rendering, bright vivid colors — coral salmon, pure whites, jade green avocado, glossy black nori, warm hinoki wood, ivory steam. Top header: •THE SUSHI CHEF •TOTAL VIDEO TIME: 12 SECONDS •8 SHOTS · SHARP · PRECISE · HYPNOTIC •Legend icons: ACTION, HEAT, TIME HINT, INGREDIENT Same Pixar-style sushi chef throughout: young Japanese male, short black hair, pristine white chef jacket, calm focused expression, clean omakase counter, bamboo mat, warm overhead lighting throughout. 8 panels: 1.Rice folded in wooden bowl — bamboo paddle mid-fold, steam rising, warm ivory tones, calm and meditative opening 2.Nori sheet held up to the light — jet black sheet slightly translucent, glossy, graphic and striking against the bright kitchen 3.Rice spread across nori — overhead locked shot, paddle dragging rice in one motion across black sheet, white on black, steam rising 4.Fillings placed in a line — salmon strips, avocado slices, cucumber batons lined up precisely, coral and jade green, the most colorful panel 5.The roll — bamboo mat pressed and rolled forward, hands applying even pressure, compression shot, mat texture visible, satisfying and tight 6.The cut — knife blade coming down through the roll, perfect spiral cross-section revealed mid-cut, salmon coral, avocado jade, rice white, nori black. The hero frame 7.The lineup — eight identical pieces standing upright in a perfect row on hinoki board, overhead beauty shot, each cross-section jewel-like and glistening 8.The eat — chef lifts one piece with chopsticks, places it in his mouth, eyes close slowly, quiet satisfaction, steam rising softly behind him Footer: •VIDEO FLOW: 8 shots × ~1.5s = 12 seconds. Rice to roll to silence. •CAMERA TIPS: overhead locked for rice spread and lineup, dramatic low angle for the cut, side angle for the roll compression, tight on chef face for the final eat •LIGHT & STYLE: bright warm overhead lighting, coral salmon, jade green, pure white, jet black nori, pale hinoki wood, Pixar vivid colors throughout •CHEF NOTES: one chef, one roll, eight perfect pieces. Sharp, calm, and deeply satisfying to watch.​​​​​​​​​​​​​​​​
+```
+
+---
+
+### #75 Create High Converting Carousel Image This Brand
+
+| View 1 | View 2 | View 3 |
+| --- | --- | --- |
+| <img src="assets/gpt-image-2-x-discussions/create-high-converting-carousel-image-this-brand-1.jpg" alt="Create High Converting Carousel Image This Brand 1" width="220"> | <img src="assets/gpt-image-2-x-discussions/create-high-converting-carousel-image-this-brand-2.jpg" alt="Create High Converting Carousel Image This Brand 2" width="220"> | <img src="assets/gpt-image-2-x-discussions/create-high-converting-carousel-image-this-brand-3.jpg" alt="Create High Converting Carousel Image This Brand 3" width="220"> |
+| <img src="assets/gpt-image-2-x-discussions/create-high-converting-carousel-image-this-brand-4.jpg" alt="Create High Converting Carousel Image This Brand 4" width="220"> |   |   |
+
+- **Author:** [HaitiBrand](https://x.com/HaitiBrand)
+- **Source:** [X](https://x.com/HaitiBrand/status/2053933882622316792)
+- **Published:** May 11, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+Create a high-converting carousel image for this brand [PRODUCT] Ultra-clean, Apple-style design. extreme macro shot to see the text "MADE FOR THE CARIBBEAN SUN", at the exact position it's currently is in the label. don't change the label or anything else. lots of negative space. Hyper-realistic 3D renders. Soft gradient background, premium lighting, subtle shadows. Focus on simplicity, clarity, and elegance. No text. Mobile-first, 4:5, high-end DTC aesthetic. -- Editorial top-down close-up shot looking straight down at a young Black Latina woman in her late 20s sunbathing, warm caramel-brown skin glowing with a faint sheen of sun and sea, soft full features, long wavy dark hair sun-kissed at the ends and damp at the tips, draped to the side across her shoulder. She wears a simple cream cotton bikini top, the strap visible across her chest, soft canvas tote straps tied loosely beside her like a beach blanket. Her body fills the frame in soft warm skin tones from collarbone to ribcage. In the center of the composition, resting on her chest just above the sternum, [PRODUCT] lit warmly by direct golden sunlight, casting a soft natural shadow onto her body. Faint goosebumps and skin texture visible, water droplets catching light, soft strands of hair drifting into frame at the upper edge. Direct overhead late-afternoon sunlight, hard warm shadows, dappled highlights. Editorial product photography, shot on Kodak Portra 400 film, natural neutral grade, soft contrast, rolled highlights, organic film grain, intimate skin-toned palette. Vertical 9:16 composition. -- Editorial top-down close-up cinematic shot looking straight down at a handwoven cream cotton mesh beach bag suspended just above the surface of a sparkling turquoise pool. The mesh bag fills most of the frame with its rich cream knotted texture, gently sagging in the center under the weight of its contents. Cradled in the deepest part of the mesh, [PRODUCT] resting in the netting, the cream cotton mesh visibly cradling and supporting it from beneath, lit warmly by direct overhead sunlight casting a soft natural shadow through the mesh onto the water below, [PRODUCT]. The shimmering turquoise pool water visible through the open weave of the mesh, gentle ripples and dappled sunlight reflections moving on the surface beneath. Direct overhead late-morning sunlight, hard warm highlights on the cotton fibers, sharp clean shadows. Editorial product photography, shot on Kodak Portra 400 film, natural neutral grade, soft contrast, rolled highlights, organic film grain, vivid clean palette of cream and turquoise. Vertical 4:5 composition.
+```
+
+---
+
+### #76 Create High Detail 16 Frame Sequence Sheet
+
+<img src="assets/gpt-image-2-x-discussions/create-high-detail-16-frame-sequence-sheet-1.jpg" alt="Create High Detail 16 Frame Sequence Sheet" width="540">
+
+- **Author:** [Johnn](https://x.com/john_my07)
+- **Source:** [X](https://x.com/john_my07/status/2053876219570176396)
+- **Published:** May 11, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+Create a high-detail 16-frame sequence sheet featuring a beautiful young Korean girl performing stylish K-pop-inspired dance choreography across all sixteen panels. The layout should look like a professional motion-study contact sheet or animation reference board, with each frame capturing a different dance pose and movement progression smoothly flowing into the next. The girl wears fashionable modern Korean streetwear: fitted blue jeans, trendy crop top, subtle layered accessories, sneakers, soft natural makeup, and long flowing dark hair with movement visible during the dance. Her expressions are confident, elegant, charismatic, and slightly cinematic. The setting is an aesthetic empty night street in Seoul, glowing with neon signs, warm street lamps, reflections on wet pavement, convenience store lighting, cinematic haze, and soft bokeh. She dances alone in a quiet corner street or alleyway with the entire focus and lighting directed toward her like a music video performance stage. Background should feel atmospheric yet not distracting. Each of the 16 panels should show unique K-pop dance movements: Intro pose Hand wave motion Hip sway Side step Hair flip Arm extension Spin transition Mid-dance jump Sharp choreography pose Body roll Footwork move Dynamic lean Turning pose Confident close stance Ending flourish Final cinematic pose facing camera Style: ultra-cinematic, Korean music video aesthetic, realistic photography mixed with editorial fashion energy, dramatic rim lighting, motion blur details, glossy reflections, cool blue and magenta neon tones, highly detailed clothing folds and hair movement, smooth pose continuity between frames. Composition: clean evenly spaced 4x4 grid sequence sheet, all frames connected naturally like a dance progression study, full body visible in every frame, consistent character design throughout, professional choreography reference layout. Ultra realistic, cinematic lighting, shallow depth of field, premium K-drama + K-pop MV atmosphere, high detail, photorealistic, dynamic motion capture feeling, stylish urban night aesthetic.
+```
+
+---
+
+### #77 Create High Detail Portrait Poster Bold Japanese
+
+<img src="assets/gpt-image-2-x-discussions/create-high-detail-portrait-poster-bold-japanese-1.jpg" alt="Create High Detail Portrait Poster Bold Japanese" width="360">
+
+- **Author:** [Amy G](https://x.com/amynys)
+- **Source:** [X](https://x.com/amynys/status/2053973426403225776)
+- **Published:** May 11, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+Create a high-detail portrait poster in a bold Japanese lifestyle-inspired art style, combining modern everyday Japanese urban living with expressive traditional and contemporary Japanese visual culture. The poster should feature dynamic typography inspired by Japanese street signs and lifestyle branding, layered cultural and modern textures, hand-drawn symbols like cherry blossoms, torii gates, and maneki-neko, abstract elements representing daily routines, soft neon brush strokes from city nights, urban sticker elements, Japanese calligraphy accents, and decorative ornaments that strongly reinforce the harmonious, vibrant, and balanced atmosphere of Japanese daily life. The overall composition should feel artistic, elegant, sophisticated, fashionable, and visually striking, while still maintaining a premium editorial poster quality instead of looking cluttered or overdone. Humanity somehow turned everyday routines into luxurious cultural wall art. Impressive species. The subject must not replicate the exact pose or expression from the reference photo. Instead, create a completely new pose that feels natural, confident, and full of life. The expression should appear emotionally expressive, charismatic, and engaging, avoiding stiff, awkward, flat, or emotionless body language. The pose should reflect the elegance and sophistication commonly seen in international fashion models, with stylish posture, natural movement, and subtle attitude that enhances the overall cinematic fashion aesthetic. The outfit should feature contemporary stylish casual fashion with strong visual appeal. Avoid plain or repetitive clothing designs. Use fashionable layering, modern streetwear inspiration blended with subtle Japanese influences, premium casual styling, and a balanced combination of colors, patterns, textures, and fabric types that create a rich and non-monotonous appearance. The clothing should feel trendy, fashionable, youthful, and visually premium while still fitting naturally into the Japanese lifestyle poster concept. The background and poster decorations should be filled with thematic Japanese lifestyle-inspired visual elements such as cozy modern Tokyo apartments with tatami mats and shoji screens, bustling city streets at dusk, serene zen gardens, cherry blossom-lined paths, traditional onsen scenes blended with contemporary life, high-speed shinkansen trains, vibrant street food markets, cultural festival details, layered everyday Japanese motifs, abstract shapes, soft cultural patterns, and stylish decorative compositions that enhance depth and artistic intensity without distracting from the subject. Lighting should feel cinematic and fashionable, with strong contrast, clean highlights, realistic skin texture, and high-end editorial poster quality. The final result must look like a premium modern Japanese lifestyle campaign poster with highly detailed textures, balanced composition, vibrant yet harmonious color palette, realistic proportions, ultra-sharp focus, and immersive visual storytelling.Ultra-detailed, highly aesthetic, premium composition, realistic texture rendering, fashionable Japanese lifestyle atmosphere, cinematic quality, poster-ready design, 8K ultra high resolution.
+```
+
+---
+
+### #78 Create High End Cinematic Character Design Sheet
+
+<img src="assets/gpt-image-2-x-discussions/create-high-end-cinematic-character-design-sheet-1.jpg" alt="Create High End Cinematic Character Design Sheet" width="540">
+
+- **Author:** [Cherry 2.O](https://x.com/Mind_Boticni)
+- **Source:** [X](https://x.com/Mind_Boticni/status/2053843881553502219)
+- **Published:** May 11, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+Create a high-end cinematic character design sheet intended for a premium film production. The layout should feel like a curated art direction board rather than a rigid template. Avoid symmetrical grids, uniform spacing, or overly structured presentation. Instead, the composition should feel organic, slightly asymmetrical, and thoughtfully arranged like a real Hollywood concept pitch. Design a grounded, realistic human character with believable body proportions, natural imperfections, and expressive performance-driven presence—like a professional actor captured during emotional and physical performance moments rather than a posed mannequin. Use a bright, clean, and well-lit background that enhances clarity and gives the sheet a fresh, modern studio feel. Include: • Full-body turnaround views (front, 3/4 front, side, back, 3/4 back) • Multiple expressive facial studies from different angles showing emotional range • A cinematic hero portrait with strong character focus • Detailed breakdown of costume, accessories, and key props • Close-up studies of materials such as fabric texture, skin detail, and surface realism • Handwritten-style annotation notes, production markings, and design insights •A clear height reference scale integrated naturally into the composition The character should feel like a real person existing in a film world—authentic, grounded, and emotionally alive rather than stylized or overly idealized. Art direction style: Semi-realistic cinematic design, high-budget film production quality, soft natural studio lighting with a bright tone, subtle depth of field, realistic material rendering, and emotionally readable expressions. Presentation should feel like a professional concept art portfolio used in major film pre-production. Consistency requirement: Maintain perfect continuity in facial identity, body proportions, hairstyle, outfit design, and material details across all angles and studies.
+```
+
+---
+
+### #79 Create High End Fashion Product Advertisement Poster
+
+<img src="assets/gpt-image-2-x-discussions/create-high-end-fashion-product-advertisement-poster-1.jpg" alt="Create High End Fashion Product Advertisement Poster" width="360">
+
+- **Author:** [Harboris](https://x.com/harboriis)
+- **Source:** [X](https://x.com/harboriis/status/2053813021592506439)
+- **Published:** May 11, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+Create a high-end fashion product advertisement poster in portrait 4:5 ratio, clean minimal editorial style using a reference product image. Background is a warm off-white to light khaki gradient studio setup, very minimal, soft, airy, with subtle warm tones. Main product: an olive army green oversized waffle-knit long sleeve crewneck shirt, ghost-hung on a silver metal clothing rack stand with a visible clamp at the top-right. The shirt hangs naturally with slight drape, front-facing. On the center chest, include white puff embroidery text: “SVG” (first line with 3 small 4-point star inside the V), “STUDIOS W.I.P” (second line), “MOVEMENT THROUGH UNITY” (third line, slightly smaller), “SS26 - 29213” (fourth line, smallest). Add a small dark navy woven label patch on the right hem side seam and a visible dark navy neck tag at the collar. Typography: top center minimal brand logo “SVG STUDIOS” in olive green clean sans-serif, top-left italic cursive “Field” with a small dark olive rectangle badge below reading “edition” in white, behind the shirt place massive ultra-condensed olive green text “WAFFLE TEE” partially hidden and cut by the product, bleeding off edges. lower-left include handwritten “SVG” and large cursive “Studios” in olive tone. Bottom section features three diagonal detail strips: macro waffle-knit texture, closeup puff embroidery stitching, and closeup dark navy neck label, all with warm studio lighting. Between strips include small text “Built for movement, designed for unity. The SVG Studios WIP Waffle Longsleeve — SS26 Collection” Footer includes 4 small barcode at bottom-left, centered text “• WWW. SVGSTUDIOS. COM • • •” in spaced caps olive tone, and small text “MADE IN MALAYSIA • SS26 COLLECTION”. Color palette is olive army green, warm cream, and dark navy only. Overall style is clean editorial fashion lookbook, military-inspired streetwear campaign, soft diffused lighting, high contrast product focus, photorealistic, ultra detailed, 8K quality.
+```
+
+---
+
+### #80 Create High Impact 9 16 Vertical E
+
+<img src="assets/gpt-image-2-x-discussions/create-high-impact-9-16-vertical-e-1.jpg" alt="Create High Impact 9 16 Vertical E" width="360">
+
+- **Author:** [Kuria | AI](https://x.com/I_amShiti)
+- **Source:** [X](https://x.com/I_amShiti/status/2053763632258068899)
+- **Published:** May 11, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+Create a high-impact 9:16 vertical e-commerce infographic for the Samsung Galaxy S26 Ultra with a premium, futuristic Samsung-style advertising aesthetic. Foreground: An extreme close-up of a young Black man’s hand (matching the provided reference face and identity) holding the Galaxy S26 Ultra toward the camera. The phone is slightly tilted to prominently showcase its quad-camera system, periscope zoom lens, and refined metal/glass finish. Emphasize the individual lens rings and premium matte texture. Add subtle reflections across the surface for realism. Include slight macro depth-of-field blur on the fingers and edges. The Samsung logo is softly visible with clean reflections. Avoid fully separated floating camera rings. Use a refined grouped camera layout where lenses are partially integrated into a subtle camera island or structured cluster. Include a modern periscope zoom lens with a clean circular design (not square cutout). The camera module should appear slightly thicker and more unified, with a futuristic engineered look rather than minimalist floating lenses. Central Subject (Mid-ground): A confident, stylish young Black man (same as reference image, maintain accurate facial structure, deep brown skin tone, hairstyle, and expression) smiling naturally while looking toward the camera. He is casually presenting or holding the phone. Outfit: modern streetwear (neutral tones, techwear or minimalist luxury style). Accessories: subtle (watch, chain, or ring). Expression: relaxed, confident, premium. Background & Lighting: Clean studio background with a cool gradient (silver to graphite with a soft blue tint). Add subtle neon edge lighting in blue/violet tones. Include floating blurred Galaxy S26 Ultra units in the background for depth and product emphasis. Add faint light streaks and soft lens flares (sleek and futuristic). Lighting should be soft, diffused, and high-end, highlighting the metallic edges and camera rings while accurately illuminating and complementing dark skin tones. Typography & Layout (Minimal Samsung-style sans serif, white or light gray): Top Center (behind subject): Massive bold text “GALAXY” (large and partially obscured behind the subject). Top Right: “Galaxy S26 Ultra”. Mid-Left: “Next-gen AI. Ultra performance. Pro-grade imaging.” Mid-Right: Large bold “200MP” with subtext “Ultra Camera System”. Lower Mid-Right: Large bold “5000mAh” with subtext “All-day battery”. Bottom Right: Large bold “120Hz” with subtext “Dynamic AMOLED Display”. Style & Quality: 8K resolution, ultra-realistic commercial product photography, shallow depth of field, sharp focus on the camera module, premium Samsung-style color grading with cool tones and high contrast, clean futuristic minimalist aesthetic.
+```
+
+---
+
+### #81 Create High Quality Vertical Encyclopedia Style Educational
+
+<img src="assets/gpt-image-2-x-discussions/create-high-quality-vertical-encyclopedia-style-educational-1.jpg" alt="Create High Quality Vertical Encyclopedia Style Educational" width="360">
+
+- **Author:** [Sinclair Ta](https://x.com/sinclairdta)
+- **Source:** [X](https://x.com/sinclairdta/status/2053816398434955321)
+- **Published:** May 11, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+Create a high-quality vertical encyclopedia-style educational infographic titled: "THE MANTIS SHRIMP — Nature's Most Dangerous Fist" Subject: Peacock Mantis Shrimp (Odontodactylus scyllarus) Overall style: Premium natural history field guide crossed with a modern editorial science magazine. Clean cream/off-white background. Soft teal, coral, and gold accent palette. Gentle drop shadows on all panels. Small refined line icons. Rounded corner information boxes. High information density without feeling crowded. Feels like a collectible reference card from a scientific journal series. —— LAYOUT STRUCTURE (top to bottom) —— [HEADER BLOCK] Large elegant serif title: "MANTIS SHRIMP" Subtitle: "Odontodactylus scyllarus · Stomatopoda" Small tagline badge: "The Ocean's Most Extraordinary Hunter" Classification strip: Kingdom → Animalia | Phylum → Arthropoda | Class → Malacostraca | Order → Stomatopoda [MAIN HERO IMAGE] One hyper-detailed full-color illustration of a Peacock Mantis Shrimp in dramatic three-quarter profile view, raptorial claws extended. Iridescent full-spectrum coloring. Scientifically accurate, illustration style similar to a Smithsonian field guide plate. [ANATOMY ZOOM PANELS — 3 circular close-up detail sections] ① Raptorial Dactyl Club — cross-section showing helicoidal fiber impact-absorbing structure, labeled: "Hits with the force of a .22 caliber bullet" ② Compound Eye — showing 16 photoreceptor types illustrated in spectrum bands, labeled: "Sees UV, infrared, and polarized light simultaneously" ③ Telson Shield — the armored tail plate used to block rival strikes, labeled: "Natural ballistic shield" [QUICK STATS CARD — horizontal strip] Icons + numbers in small rounded tiles: • Strike Speed: 23 m/s (0.002 seconds) • Strike Force: 1,500 Newtons • Color Vision: 16 color channels (humans: 3) • Lifespan: 20+ years • Size: 2–7 inches • Habitat Depth: 1–30 meters [SUPERPOWER INDEX — visual scoring module] Vertical bar or radial chart rating 6 abilities out of 10: Strike Power ████████████ 10/10 Vision Range ████████████ 10/10 Armor Defense ████████░░░░ 8/10 Camouflage ████████░░░░ 7/10 Intelligence ██████░░░░░░ 6/10 Speed █████████░░░ 9/10 [DUAL PANEL ROW] Left panel — "HOW THE PUNCH WORKS" Small sequential diagram: Load → Latch → Release → Cavitation Bubble Collapse → Impact. Note: "The cavitation bubble hits the target a second time even if the first strike misses." Right panel — "VISION vs. HUMAN" Simple comparison diagram: Human eye = 3 cones (RGB) Mantis Shrimp eye = 16 photoreceptors + UV + infrared + 6 polarization channels Label: "Does NOT see more colors — processes light FASTER than any known animal." [HABITAT & RANGE PANEL] Warm Indo-Pacific map with range shading. Depth profile bar: Surface → 30m zone highlighted. Notes: Rocky rubble, coral reef crevices. Solitary, highly territorial. [BEHAVIOR CARD] Rounded box with 4 short bullet points: • Monogamous — mates for life (up to 20 years together) • Maintains and defends a permanent burrow • Can recognize individual humans by face • Communicates using fluorescent signals invisible to most predators [WARNING / RISK PANEL — subtle red accent] ⚠ "Never house with other marine life. Will destroy aquarium glass over time. Has split human thumbnails during handling. Treat as a Level 3 biohazard during tank maintenance." [FUN FACTS STRIP — "5 THINGS THAT SEEM FAKE"] ① Their clubs are stronger than bullet-proof ceramics — engineers are studying them for body armor ② They can see cancer cells in tissue that human eyes cannot ③ Some species glow under UV to communicate privately ④ Their strike creates a flash of light, heat, and shockwave — simultaneously ⑤ They have been known to break aquarium glass from the inside [FOOTER BADGE ROW] Three small rounded category tags: [🌊 Marine Biology] [⚡ Biomechanics] [👁 Vision Science] Small series label bottom right: "NATURAL WONDERS · Vol. 07" Typography: Large bold condensed sans-serif for titles. Clean readable serif for body text. Monospaced for data/numbers. Final feel: The image should look like it was pulled from a $90 collector's edition nature encyclopedia. Print-ready quality. NOT a poster. NOT an ad. A knowledge artifact.
+```
+
+---
+
+### #82 Create Hyper Realistic Live Sports Broadcast Screenshot
+
+<img src="assets/gpt-image-2-x-discussions/create-hyper-realistic-live-sports-broadcast-screenshot-1.jpg" alt="Create Hyper Realistic Live Sports Broadcast Screenshot" width="620">
+
+- **Author:** [Heisenberg](https://x.com/rovvmut_)
+- **Source:** [X](https://x.com/rovvmut_/status/2053787997276123386)
+- **Published:** May 11, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+Create a hyper-realistic live sports broadcast screenshot-style image based on the attached reference broadcast frame. First, analyze the attached face image and use it as the exact identity reference for the main character. Then analyze the attached stadium broadcast reference image and closely match its visual language, framing style, lens behavior, crowd composition, focus falloff, and live-TV realism. Scene: a Morocco vs Brazil football match in a packed stadium. The main character is a young woman seated in the spectator stands, captured by a professional long-zoom stadium broadcast camera, exactly like those live crowd-reaction shots shown on the giant stadium screen and on TV. She is the clear focus.
+```
+
+---
+
+### #83 Create Luxury Magazine Cover Portrait Titled Sight
+
+| View 1 | View 2 |
+| --- | --- |
+| <img src="assets/gpt-image-2-x-discussions/create-luxury-magazine-cover-portrait-titled-sight-1.jpg" alt="Create Luxury Magazine Cover Portrait Titled Sight 1" width="220"> | <img src="assets/gpt-image-2-x-discussions/create-luxury-magazine-cover-portrait-titled-sight-2.jpg" alt="Create Luxury Magazine Cover Portrait Titled Sight 2" width="220"> |
+
+- **Author:** [PromptLab](https://x.com/iamaiistudio)
+- **Source:** [X](https://x.com/iamaiistudio/status/2053886134128898373)
+- **Published:** May 11, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+Create a luxury magazine cover portrait titled "SIGHT". Show an elegant Asian woman with a calm, powerful gaze in an extreme close-up, with her face filling almost the entire frame and a slightly cropped composition that adds tension. Prioritize razor-sharp eyes, visible pores, natural skin texture, a soft glow, and subtly glossy lips. Use cinematic beauty lighting with a diffused soft key light, controlled highlights, and gentle shadows. Keep the background dark with a black-and-gold luxury mood. Styling should stay minimal with clean high-fashion makeup. Integrate elegant serif cover typography and a modern magazine-style layout. Macro-lens detail, shallow depth of field, photorealistic finish, glossy premium editorial feel, vertical 9:16.
+```
+
+---
+
+### #84 Create Photorealistic Premium Product Campaign Poster
+
+| View 1 | View 2 | View 3 |
+| --- | --- | --- |
+| <img src="assets/gpt-image-2-x-discussions/create-photorealistic-premium-product-campaign-poster-4-1.jpg" alt="Create Photorealistic Premium Product Campaign Poster 1" width="220"> | <img src="assets/gpt-image-2-x-discussions/create-photorealistic-premium-product-campaign-poster-4-2.jpg" alt="Create Photorealistic Premium Product Campaign Poster 2" width="220"> | <img src="assets/gpt-image-2-x-discussions/create-photorealistic-premium-product-campaign-poster-4-3.jpg" alt="Create Photorealistic Premium Product Campaign Poster 3" width="220"> |
+| <img src="assets/gpt-image-2-x-discussions/create-photorealistic-premium-product-campaign-poster-4-4.jpg" alt="Create Photorealistic Premium Product Campaign Poster 4" width="220"> |   |   |
+
+- **Author:** [Kashberg](https://x.com/Kashberg_0)
+- **Source:** [X](https://x.com/Kashberg_0/status/2053667545371361587)
+- **Published:** May 11, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+Create a photorealistic premium product campaign poster in a 4:5 vertical aspect ratio. Product: [PRODUCT NAME] Brand style: [BRAND / PREMIUM / LUXURY / TECH / BEAUTY / FOOD / DRINK] Main subject: A confident model holding or presenting the product close to the camera, with the product in sharp focus and the model slightly behind it. Use a strong perspective angle so the product feels powerful, premium, and hero-like. Background: Use a clean studio background with a large rounded rectangle panel behind the subject. The panel color should match the product theme: [COLOR THEME]. Add subtle oversized typography or abstract product-related shapes in the background, softly blended and partially hidden behind the subject. Lighting: Cinematic softbox lighting, realistic shadows, premium commercial photography, glossy highlights on the product, clean reflections, sharp details, high-end advertising look. Composition: Top-left: small minimalist brand logo placeholder. Top-right: short tagline: “[TAGLINE]” Middle-left: small glassmorphism label with product name: “[PRODUCT NAME]” Bottom-right: short product description: “[ONE-LINE BENEFIT 1] [ONE-LINE BENEFIT 2] [ONE-LINE BENEFIT 3]” Bottom section: Add four clean feature cards with minimal black icons and short labels: 1. [FEATURE 1] 2. [FEATURE 2] 3. [FEATURE 3] 4. [FEATURE 4] Style: Premium campaign poster, realistic product photography, minimalistic layout, modern typography, clean negative space, luxury branding, high detail, cinematic advertising, professional commercial poster, ultra-realistic, sharp focus, elegant shadows. Avoid: messy text, extra logos, distorted product, wrong spelling, low-quality graphics, cartoon style, over-saturated colors.
+```
+
+---
+
+### #85 Create Premium Anime Style Commercial Poster Inspired
+
+| View 1 | View 2 | View 3 |
+| --- | --- | --- |
+| <img src="assets/gpt-image-2-x-discussions/create-premium-anime-style-commercial-poster-inspired-1.jpg" alt="Create Premium Anime Style Commercial Poster Inspired 1" width="220"> | <img src="assets/gpt-image-2-x-discussions/create-premium-anime-style-commercial-poster-inspired-2.jpg" alt="Create Premium Anime Style Commercial Poster Inspired 2" width="220"> | <img src="assets/gpt-image-2-x-discussions/create-premium-anime-style-commercial-poster-inspired-3.jpg" alt="Create Premium Anime Style Commercial Poster Inspired 3" width="220"> |
+| <img src="assets/gpt-image-2-x-discussions/create-premium-anime-style-commercial-poster-inspired-4.jpg" alt="Create Premium Anime Style Commercial Poster Inspired 4" width="220"> |   |   |
+
+- **Author:** [Kashberg](https://x.com/Kashberg_0)
+- **Source:** [X](https://x.com/Kashberg_0/status/2053763810423664652)
+- **Published:** May 11, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+Create a premium anime-style commercial poster inspired by a real Taiwanese COSMED beauty store collaboration campaign. Vertical layout with a strong split composition: bold typography panel on the left and cinematic anime character scene on the right. Feature a stylish anime girl with short brown hair and expressive eyes wearing a white COSMED-branded windbreaker jacket with orange accents, holding a skincare serum bottle inside a modern beauty store filled with cosmetics and glowing shelves. Include transparent shopping bag with beauty products, realistic packaging details, soft cinematic lighting, glossy reflections, luxury skincare advertising aesthetic, warm orange and cream color palette, highly detailed anime rendering, Makoto Shinkai + modern commercial anime style, ultra-clean typography, realistic folds and textures, lifestyle branding atmosphere, elegant Japanese/Taiwanese retail design, depth of field, premium magazine advertisement look. Large bold text on left side: “BEAUTY IN LIFE. CARE IN EVERY CHOICE.” Include subtle molecular graphics and beauty icons. Ultra detailed, 8K, cinematic anime illustration, poster design, professional advertising composition, high-end retail campaign aesthetic --ar 2:3 FamilyMart × AnimePoster Prompt: Create a cinematic anime-style convenience store collaboration poster inspired by FamilyMart Taiwan. Vertical commercial poster layout with bold typography section on the left and anime character portrait on the right. Feature a cool blond anime boy wearing a navy-blue FamilyMart jacket with green and white accents, standing inside a neon-lit FamilyMart at night while holding a hot coffee cup. Background filled with convenience store shelves, glowing signs, vending machines, and cyberpunk-inspired blue lighting reflections. Add subtle chain accessories and urban street atmosphere. Typography should feel bold and modern with giant white slogan text: “EVERY DAY, MORE FOR YOU.” Premium anime illustration style with realistic lighting, glossy textures, cinematic shadows, detailed eyes, modern Japanese advertising design, blue-green color palette, retail branding aesthetic, ultra-detailed convenience store environment, lifestyle commercial vibe, anime x corporate collaboration campaign, 8K quality, dramatic depth of field, polished poster composition --ar 2:3 POYA × Yu Yu Hakusho Poster Prompt: Create a high-end anime commercial poster inspired by a POYA beauty store collaboration with Yusuke Urameshi from Yu Yu Hakusho. Vertical split-layout advertisement with bright pink branding panel on the left and detailed anime character scene on the right. Feature Yusuke Urameshi wearing a stylish pink-and-white POYA varsity jacket while holding a cosmetic skincare bottle inside a glowing pink beauty store filled with premium products and neon signage. Include branded shopping bags, cosmetic displays, reflective surfaces, luxury beauty campaign atmosphere, feminine yet edgy fashion aesthetic. Large bold white typography on left side saying: “BEAUTY IS MY POWER. POYA IS MY CHOICE.” Use vibrant pink neon lighting, glossy magazine-quality rendering, cinematic anime shading, detailed hair highlights, dramatic retail lighting, premium product advertisement composition, Japanese commercial poster design, elegant beauty branding, ultra detailed 8K anime artwork, modern lifestyle campaign aesthetic --ar 2:3 McDonald’s × One Piece Poster Prompt: Create a bold anime crossover advertisement poster featuring Monkey D. Luffy working at McDonald’s in an official collaboration campaign style. Vertical commercial poster with iconic McDonald’s red-and-yellow branding. Split composition with oversized slogan typography on the left and cinematic anime scene on the right. Feature Luffy wearing a McDonald’s employee uniform inspired by One Piece aesthetics,smiling confidently inside a warmly lit McDonald’s restaurant. Include french fries, glowing menu boards.
+```
+
+---
+
+### #86 Create Premium Magazine Cover Portrait As Ultra
+
+| View 1 | View 2 |
+| --- | --- |
+| <img src="assets/gpt-image-2-x-discussions/create-premium-magazine-cover-portrait-as-ultra-1.jpg" alt="Create Premium Magazine Cover Portrait As Ultra 1" width="220"> | <img src="assets/gpt-image-2-x-discussions/create-premium-magazine-cover-portrait-as-ultra-2.jpg" alt="Create Premium Magazine Cover Portrait As Ultra 2" width="220"> |
+
+- **Author:** [PromptLab](https://x.com/iamaiistudio)
+- **Source:** [X](https://x.com/iamaiistudio/status/2053916651729662183)
+- **Published:** May 11, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+Create a premium magazine-cover portrait as an ultra-tight beauty close-up of an elegant Asian woman with a calm yet commanding gaze. Let her face fill nearly the entire frame, with a slightly tension-filled crop that draws attention straight to the eyes, skin texture, and subtle facial detail. Keep the skin highly realistic with visible pores, soft natural luminosity, crisp catchlights in the eyes, and understated glossy lips. Use cinematic beauty lighting with a diffused key light, carefully controlled highlights, and gentle shadow transitions. Keep the setting dark and minimal, built around a black-and-gold luxury mood. Styling should stay refined and restrained, with polished high-fashion makeup, macro-lens intimacy, shallow depth of field, a glossy editorial finish, ultra high resolution, and a vertical 9:16 composition.
+```
+
+---
+
+### #87 Create Premium Modern Editorial Branding Poster Zaroon
+
+<img src="assets/gpt-image-2-x-discussions/create-premium-modern-editorial-branding-poster-zaroon-1.jpg" alt="Create Premium Modern Editorial Branding Poster Zaroon" width="360">
+
+- **Author:** [Zar⭕on](https://x.com/Xaroon_x)
+- **Source:** [X](https://x.com/Xaroon_x/status/2053846249233924381)
+- **Published:** May 11, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+Create a premium modern editorial branding poster for [ZarOon]. TOPIC: [EDITORIAL / FASHION / LIFESTYLE THEME] STYLE & ART DIRECTION: Contemporary minimalist editorial design Monochromatic branding aesthetic Clean luxury composition Modern creative-agency visual identity Soft studio photography style Oversized abstract typography integration Minimal geometric branding High-end lifestyle campaign aesthetic Scandinavian-inspired visual simplicity Modern art-direction poster design MAIN SUBJECT: A stylish realistic young man seated prominently in a designer chair Fashion-forward outfit matching the monochromatic palette Relaxed confident pose Contemporary editorial styling Premium realistic studio photography Modern expressive fashion aesthetic Strong personality and visual identity Soft realistic shadows beneath the subject and furniture Large designer furniture piece integrated as part of the composition LAYOUT & COMPOSITION: Same exact minimalist composition and visual structure as the reference design Large oversized abstract letter "Z" or typography shape dominating the background Subject placed asymmetrically in the foreground Spacious negative space Minimal branding details in the corners Strong visual balance between typography and subject Editorial magazine-inspired hierarchy Clean modern alignment Minimal clutter and highly refined spacing TEXT & TYPOGRAPHY: Oversized geometric typography Minimal branding text Thin modern sans-serif fonts Abstract letterform integration Small editorial metadata text Luxury contemporary typography hierarchy DEPTH & LIGHTING: Soft cinematic studio lighting Gentle monochromatic shadows Smooth gradient lighting Premium editorial depth Soft realistic reflections Contemporary luxury atmosphere EXTRA DESIGN DETAILS: Minimal grain texture Clean modern gradients Abstract geometric branding Soft monochromatic transitions Designer furniture aesthetic Minimal art-poster mood COLOR PALETTE: Green color Tonal monochromatic variations Soft neutral highlights Clean editorial contrast QUALITY: Ultra realistic editorial photography Premium branding poster Behance-quality modern composition Contemporary fashion campaign quality Same exact visual identity and layout as the reference Ultra high resolution
+```
+
+---
+
+### #88 Create Premium Playful Kids Fashion Editorial Poster
+
+| View 1 | View 2 | View 3 |
+| --- | --- | --- |
+| <img src="assets/gpt-image-2-x-discussions/create-premium-playful-kids-fashion-editorial-poster-1.jpg" alt="Create Premium Playful Kids Fashion Editorial Poster 1" width="220"> | <img src="assets/gpt-image-2-x-discussions/create-premium-playful-kids-fashion-editorial-poster-2.jpg" alt="Create Premium Playful Kids Fashion Editorial Poster 2" width="220"> | <img src="assets/gpt-image-2-x-discussions/create-premium-playful-kids-fashion-editorial-poster-3.jpg" alt="Create Premium Playful Kids Fashion Editorial Poster 3" width="220"> |
+
+- **Author:** [K](https://x.com/ChillaiKalan__)
+- **Source:** [X](https://x.com/ChillaiKalan__/status/2053761999583297716)
+- **Published:** May 11, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+Create a premium playful kids-fashion editorial poster for [BRAND NAME]. TOPIC: [KIDS FASHION / CHILDHOOD CAMPAIGN] STYLE & ART DIRECTION: Cute playful studio aesthetic Korean kids-fashion photography style Monochromatic color-coordinated composition Minimal lifestyle editorial branding Bright cheerful atmosphere Pinterest-inspired kids campaign Soft studio photography Fun doodle typography design Modern children-brand commercial aesthetic Clean playful composition MAIN SUBJECT: A realistic happy child prominently seated or posed in the center Coordinated fashion outfit matching the props and background Cute expressive smile and playful emotion Fashionable kids styling A large playful prop integrated into the composition (telephone / toy / chair / object) Premium realistic children photography Bright emotional atmosphere Soft realistic shadows beneath all objects Strong color harmony across all elements LAYOUT & COMPOSITION: Same exact playful editorial composition and structure as the reference design Child centered prominently Single-color studio background Large playful typography integrated into the composition Hand-drawn doodles and sketch graphics around the subject Spacious clean layout Minimal visual clutter Pinterest-style commercial hierarchy Soft balanced composition TEXT & TYPOGRAPHY: Playful handwritten typography Rounded children-brand fonts Fun doodle text style Cute lifestyle-brand hierarchy Main playful text: "[MAIN PLAYFUL TEXT]" Small supporting text: "[KIDS CAMPAIGN TAGLINE]" DEPTH & LIGHTING: Soft studio lighting Bright cheerful shadows Smooth realistic skin tones High-key photography atmosphere Soft editorial depth Premium commercial reflections EXTRA DESIGN DETAILS: Hand-drawn doodles Speech bubbles Cute sketch lines Minimal playful icons Scribble graphics Fun childlike visual accents Lifestyle decorative typography COLOR PALETTE: [PRIMARY MONOCHROMATIC COLOR] Soft pastel accents White playful typography Coordinated fashion tones QUALITY: Ultra realistic kids photography Premium children-brand campaign Pinterest-quality editorial design Behance-level playful composition Same exact visual identity and layout as the reference Ultra high resolution
+```
+
+---
+
+### #89 Create Premium Square Reference Style Wildlife Infographic
+
+<img src="assets/gpt-image-2-x-discussions/create-premium-square-reference-style-wildlife-infographic-1.jpg" alt="Create Premium Square Reference Style Wildlife Infographic" width="540">
+
+- **Author:** [Meem](https://x.com/mehvishs25)
+- **Source:** [X](https://x.com/mehvishs25/status/2053668225582575831)
+- **Published:** May 11, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+Create a premium square “reference-style wildlife infographic” centered around a rare and mysterious wild animal called the {ANIMAL_NAME}, designed as a beautifully curated natural-history handbook page rather than a children’s educational poster. The composition should feel like a modern visual encyclopedia mixed with an elite zoology field guide and high-end editorial infographic system. Visual Direction: • 1:1 square composition • Soft earthy-toned natural-history background with subtle botanical sketches, scientific textures, faded field-journal notes, and wildlife documentation aesthetics • Elegant muted palette using moss green, ivory, earthy brown, charcoal black, muted olive, and warm beige accents • Refined editorial typography hierarchy • Rounded modular information cards with clean spacing • Gentle realistic shadows and premium UI-style dividers • Minimal scientific iconography • Extremely detailed central animal render viewed in dramatic natural pose inside its authentic habitat • Thin precision annotation lines pointing toward biological adaptations and survival features • Clean, organized “knowledge-first” layout with high information density but breathable spacing Main Subject Presentation: A stunning ultra-detailed realistic render of the {ANIMAL_NAME} placed at the center, featuring hyper-detailed fur/skin/scales textures, realistic eyes, natural environmental lighting, accurate anatomy, authentic posture, and premium wildlife photography realism. Surround the animal with scientific callouts and magnified detail circles explaining: • anatomical adaptations • camouflage traits • sensory abilities • locomotion systems • feeding mechanisms • evolutionary features • skeletal structure • environmental survival traits • behavioral adaptations • reproductive or social patterns Include modular infographic sections such as: • Species Overview • Scientific Classification • Geographic Range • Habitat & Ecology • Diet & Feeding Behavior • Size & Physical Statistics • Activity Pattern Timeline • Conservation Status • Threats & Protection Efforts • Evolutionary History • Similar Species Comparison • Skeletal / Anatomical Breakdown • “Top 5 Incredible Facts” section • Why This Species Is So Rare • Human Interaction & Conservation Awareness Add small premium visualization modules like: • habitat distribution maps • ecosystem interaction diagrams • skeletal anatomy illustrations • behavioral workflow charts • size comparison graphics • conservation meter visuals • activity cycle timelines • field observation sketches • adaptation comparison charts • miniature scientific blueprint-style drawings Style Keywords: “premium zoology encyclopedia” “editorial wildlife handbook” “museum-quality animal reference page” “scientific wildlife infographic” “high-end biology poster” “natural-history editorial design” “modular wildlife knowledge system” “ultra-detailed animal visualization” Avoid: • cartoon aesthetics • fantasy creature styling • overly colorful children’s poster looks • cluttered infographic layouts • unrealistic anatomy • exaggerated cinematic action scenes The final result should resemble a professionally published natural-history reference-book page created for wildlife enthusiasts, zoologists, biologists, conservationists, museums, and educational archives.
+```
+
+---
+
+### #90 Create Stylized Travel Poster Graphic Collage Dubai
+
+<img src="assets/gpt-image-2-x-discussions/create-stylized-travel-poster-graphic-collage-dubai-1.jpg" alt="Create Stylized Travel Poster Graphic Collage Dubai" width="360">
+
+- **Author:** [Amy G](https://x.com/amynys)
+- **Source:** [X](https://x.com/amynys/status/2053822435062141367)
+- **Published:** May 11, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+Create a stylized travel poster / graphic collage for Dubai. The main subject should be a stylish international tourist visiting Dubai, clearly presented as a traveler and not a local resident—use the exact woman from the reference photo as the central figure, faithfully preserving her facial features, skin tone, dark hair styled in an updo with loose strands, makeup, and overall appearance. Show her wearing modern travel fashion suitable for a tourist (e.g., a chic lightweight blouse or travel-appropriate top with comfortable yet stylish bottoms, perhaps layered with a light scarf or jacket), with details such as a camera around her neck, a small backpack or crossbody bag, sunglasses on her head, a map or phone in hand, and a small suitcase nearby. Place her in a dynamic composition surrounded by iconic Dubai elements: Burj Khalifa, Burj Al Arab, Dubai Marina skyline, golden desert dunes, traditional souks with spices and gold, luxury cars or Abra boats, palm trees, modern architecture, and cultural motifs like falcons or Arabic patterns. Blend realistic character detail with a graphic collage background made of layered paper textures, torn poster edges, sticker elements, halftone dots, editorial typography, and bold geometric shapes. Include authentic visual motifs from Dubai/UAE but keep the tourist’s appearance and styling globally fashionable and clearly foreign to the setting. Add a large readable headline: “LOST IN DUBAI”. Modern, artistic, premium editorial travel poster aesthetic, balanced layout, print-worthy composition, high detail, vibrant yet sophisticated color palette.
+```
+
+---
+
+### #91 Create Vertical Mid Century Travel Poster City
+
+| View 1 | View 2 |
+| --- | --- |
+| <img src="assets/gpt-image-2-x-discussions/create-vertical-mid-century-travel-poster-city-1.jpg" alt="Create Vertical Mid Century Travel Poster City 1" width="220"> | <img src="assets/gpt-image-2-x-discussions/create-vertical-mid-century-travel-poster-city-2.jpg" alt="Create Vertical Mid Century Travel Poster City 2" width="220"> |
+
+- **Author:** [simeon-sanai](https://x.com/Naiknelofar788)
+- **Source:** [X](https://x.com/Naiknelofar788/status/2053667981423784023)
+- **Published:** May 11, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+Create a vertical mid-century travel poster for [CITY NAME] featuring [LANDMARK]. Use a strict 3-color palette: cream paper, black technical linework, and [COLOR]. Style: Minimalist isometric bird's-eye view with ultra-fine hatching and screen-print texture. Color usage: Solid flat [COLOR] for the entire sky and small accents on roofs or streets. No gradients. Text: Bold sans-serif "[CITY NAME]" at top in cream, with the local language name in smaller cream text below.￼
+```
+
+---
+
+### #92 Cute Kawaii Style Food Photography Collage Cozy
+
+| View 1 | View 2 | View 3 |
+| --- | --- | --- |
+| <img src="assets/gpt-image-2-x-discussions/cute-kawaii-style-food-photography-collage-cozy-1.jpg" alt="Cute Kawaii Style Food Photography Collage Cozy 1" width="220"> | <img src="assets/gpt-image-2-x-discussions/cute-kawaii-style-food-photography-collage-cozy-2.jpg" alt="Cute Kawaii Style Food Photography Collage Cozy 2" width="220"> | <img src="assets/gpt-image-2-x-discussions/cute-kawaii-style-food-photography-collage-cozy-3.jpg" alt="Cute Kawaii Style Food Photography Collage Cozy 3" width="220"> |
+| <img src="assets/gpt-image-2-x-discussions/cute-kawaii-style-food-photography-collage-cozy-4.jpg" alt="Cute Kawaii Style Food Photography Collage Cozy 4" width="220"> |   |   |
+
+- **Author:** [Taaruk](https://x.com/Taaruk_)
+- **Source:** [X](https://x.com/Taaruk_/status/2053811659484139961)
+- **Published:** May 11, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+Cute kawaii-style food photography collage, cozy warm aesthetic, top-down flat lay of comfort food and drinks on a café table, burgers, fries, iced coffee, soda, desserts, snacks, and cute packaging, soft golden lighting, vibrant warm tones, glossy food textures, creamy bokeh, playful scrapbook composition, white doodle outlines around every object, hand-drawn stars, hearts, sparkles, smiley faces, clouds, arrows, tiny cartoon food mascots, handwritten typography quotes scattered across image, Instagram aesthetic, cozy “little things big happiness” vibe, Korean/Japanese-inspired cute editing style, high contrast, soft shadows, dreamy atmosphere, realistic food details mixed with whimsical doodle art, sticker-like cutout effect, aesthetic journal layout, trendy Gen Z café photography, ultra detailed, adorable moodboard composition, cinematic warm color grading, nostalgic comfort-core aesthetic, 4k high quality.
+```
+
+---
+
+### #93 Design High End Editorial Travel Poster Illustration
+
+| View 1 | View 2 | View 3 |
+| --- | --- | --- |
+| <img src="assets/gpt-image-2-x-discussions/design-high-end-editorial-travel-poster-illustration-1.jpg" alt="Design High End Editorial Travel Poster Illustration 1" width="220"> | <img src="assets/gpt-image-2-x-discussions/design-high-end-editorial-travel-poster-illustration-2.jpg" alt="Design High End Editorial Travel Poster Illustration 2" width="220"> | <img src="assets/gpt-image-2-x-discussions/design-high-end-editorial-travel-poster-illustration-3.jpg" alt="Design High End Editorial Travel Poster Illustration 3" width="220"> |
+| <img src="assets/gpt-image-2-x-discussions/design-high-end-editorial-travel-poster-illustration-4.jpg" alt="Design High End Editorial Travel Poster Illustration 4" width="220"> |   |   |
+
+- **Author:** [PromptLab](https://x.com/iamaiistudio)
+- **Source:** [X](https://x.com/iamaiistudio/status/2053719156210774269)
+- **Published:** May 11, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+Design a high-end editorial travel poster illustration featuring [DESTINATION]. Visual style: flat vector artwork, sharply minimal, mid-century modern feel, Scandinavian-inspired editorial poster look, avoid any photorealism, surface texture, grain, or gradient blends Layout: portrait 4:5 poster framing, front layer: tranquil shoreline / pathway / natural boundary middle layer: vibrant local cottages or buildings rendered as crisp geometric forms back layer: signature mountain or landscape silhouette of [DESTINATION] quietly integrate 1 or 2 landmark structures (a church, tower, or bridge work well) Buildings: reduced geometric volumes, crisp outlines, flat fills, roof hues that vary gently within one harmonious family (never random) Palette: soft, unified colors drawn from the location, pastel base with restrained contrast, luminous yet desaturated tones (think: sky blue, coral, mustard, navy, soft green) Light: bright daytime light, gentle shadows, crisp, airy atmosphere Text: place at the lower center: "[DESTINATION]" set large in a modern sans-serif with widened letter spacing "[COUNTRY]" as a smaller line beneath Feeling: serene, tidy, upscale, lightly dreamy, travel-magazine cover energy Finish: razor-clean edges, precise alignment, zero distortion, high resolution, print ready
+```
+
+---
+
+### #94 Design Premium Modern Infographic Illustration About Place
+
+| View 1 | View 2 | View 3 |
+| --- | --- | --- |
+| <img src="assets/gpt-image-2-x-discussions/design-premium-modern-infographic-illustration-about-place-1.jpg" alt="Design Premium Modern Infographic Illustration About Place 1" width="220"> | <img src="assets/gpt-image-2-x-discussions/design-premium-modern-infographic-illustration-about-place-2.jpg" alt="Design Premium Modern Infographic Illustration About Place 2" width="220"> | <img src="assets/gpt-image-2-x-discussions/design-premium-modern-infographic-illustration-about-place-3.jpg" alt="Design Premium Modern Infographic Illustration About Place 3" width="220"> |
+| <img src="assets/gpt-image-2-x-discussions/design-premium-modern-infographic-illustration-about-place-4.jpg" alt="Design Premium Modern Infographic Illustration About Place 4" width="220"> |   |   |
+
+- **Author:** [Mr Das](https://x.com/MrDasOnX)
+- **Source:** [X](https://x.com/MrDasOnX/status/2053876799193628937)
+- **Published:** May 11, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+Design a premium, modern infographic illustration about [PLACE NAME] in a clean, elegant editorial style. Place a large, hyper-realistic central photograph of [PLACE NAME] as the hero visual, captured in dramatic golden-hour light with rich depth and atmosphere. Arrange surrounding information in a balanced, grid-based layout using sleek white and teal accent boxes with subtle drop shadows. Use these exact categories with accurate, up-to-date facts: • Geographic Profile: location, size, elevation or key coordinates • Historical Timeline: major events and cultural importance in 3-4 bullet points • Signature Elements: what makes this place visually and experientially unique • Environment & Seasons: typical weather, biodiversity highlights, best visiting periods • Impressive Stats: 4–5 standout numbers or records • Present-Day Reality: visitor numbers, local population, ongoing challenges • Preservation Efforts: key initiatives protecting or restoring the site Use sophisticated sans-serif fonts, thin dividing lines, small decorative icons, and a luxurious dark navy + warm beige color palette. Ultra-high detail, cinematic composition, 8K resolution, professional travel-magazine aesthetic, highly informative yet visually stunning.
+```
+
+---
+
+### #95 Design Ultra High Resolution Minimalist Line Art
+
+| View 1 | View 2 |
+| --- | --- |
+| <img src="assets/gpt-image-2-x-discussions/design-ultra-high-resolution-minimalist-line-art-1.jpg" alt="Design Ultra High Resolution Minimalist Line Art 1" width="220"> | <img src="assets/gpt-image-2-x-discussions/design-ultra-high-resolution-minimalist-line-art-2.jpg" alt="Design Ultra High Resolution Minimalist Line Art 2" width="220"> |
+
+- **Author:** [PromptLab](https://x.com/iamaiistudio)
+- **Source:** [X](https://x.com/iamaiistudio/status/2053765932967997578)
+- **Published:** May 11, 2026
+- **Languages:** ko, zh, en
+
+**Prompt:**
+
+```text
+Design an ultra-high-resolution minimalist line-art travel poster for [DESTINATION], presenting the city as a stylish slice of everyday urban life instead of a tourist postcard. CORE SCENE - Build the composition around one iconic street, intersection, alley, tram corridor, or pedestrian avenue from the city. - Populate the foreground with locals, commuters, cyclists, travelers, shoppers, students, and cafe visitors. - Let people's clothing, movement, and behavior reflect the destination's actual street culture. - Fill the background with believable local signage, cafes, restaurants, transit markers, storefronts, and architecture. - Any landmark elements should feel naturally embedded in daily life, never oversized or spectacle-driven. - Include authentic local-language typography and culturally recognizable visual details. - Set a large bold title at the top center: "[DESTINATION]" - Add a subtitle underneath with local language plus country name, for example: 東京 JAPAN 서울 KOREA ΚΟΛΩΝΙΑ GERMANY STYLE DIRECTION ultra clean vector illustration, Swiss modernist travel poster, minimal monoline drawing, mid-century editorial aesthetic, architectural illustration, Japanese graphic poster influence, precise geometric perspective, very clean negative space, premium travel-brand poster feel LINEWORK - monochrome line-based illustration only - extremely thin, precise linework - minimal filled areas - dense but organized city-detail layering - rhythmic arrangement of signs, facades, windows, and street objects COLOR SYSTEM - use exactly one primary color and one background color - choose the pair based on the destination's atmosphere - keep it in a monochrome silkscreen poster aesthetic - avoid rainbow palettes - avoid excessive neon - the color choice should feel tied to the city's architecture, climate, nightlife, and cultural identity Examples: Tokyo: vivid red on warm ivory Paris: deep navy on cream New York: charcoal black on light gray Kyoto: muted burgundy on warm cream Hong Kong: teal blue on pale ivory Santorini: Mediterranean blue on white Cairo: desert sepia on sand beige COMPOSITION - vertical poster layout - frontal street-level perspective - pedestrians crossing or moving naturally through the frame - balanced urban rhythm and strong visual flow - premium city-brand campaign energy MOOD stylish urban life, calm but lively, editorial travel magazine cover, timeless city identity, premium tourism campaign visual, minimal yet highly detailed TEXT QUALITY - all typography must be readable and accurate - no random characters - no broken or warped letters - local signage should feel authentic - editorial type alignment should look professional OUTPUT - vertical poster composition - ultra-detailed, print-ready finish - very sharp vector-like clarity
+```
+
+---
+
+### #96 Full Shot Highly Detailed Luxury 3D Render
+
+| View 1 | View 2 |
+| --- | --- |
+| <img src="assets/gpt-image-2-x-discussions/full-shot-highly-detailed-luxury-3d-render-1.jpg" alt="Full Shot Highly Detailed Luxury 3D Render 1" width="220"> | <img src="assets/gpt-image-2-x-discussions/full-shot-highly-detailed-luxury-3d-render-2.jpg" alt="Full Shot Highly Detailed Luxury 3D Render 2" width="220"> |
+
+- **Author:** [Amy G](https://x.com/amynys)
+- **Source:** [X](https://x.com/amynys/status/2053882828455342556)
+- **Published:** May 11, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+A full shot, highly detailed luxury 3D render of the woman with the reference face and body from the image, posing confidently beside a monumental glowing X logo crafted from translucent spectral black titanium, polished chrome with phantom engravings, and animated electric-blue energy lines intertwined with swirling ghostly mists and faint apparitions. She wears her signature navy blue long-sleeve button-up blouse with subtle ethereal transparency and glowing edges, tucked into a sleek form-fitting black pencil skirt with a thin black belt and gold buckle, paired with black pointed heels and delicate gold jewelry, giving her a professional yet haunting ghost-trendsetter presence. Her posture is elegant and powerful, one hand holding a smartphone displaying a viral “Below Minimum Earning (BME)” trend post while the other rests casually against the illuminated X logo. The environment is a futuristic rooftop media studio overlooking a neon-lit smart city at night infused with strong ghost vibes, with holographic engagement graphs flickering like spirits, floating repost icons appearing as apparitions, AI trend dashboards with spectral data streams, and dynamic ethereal energy swirls surrounding the platform. She stands on a glossy black reflective floor with integrated LED accents and dense volumetric ghostly fog effects for cinematic depth and mystery. At the front of the platform, a premium glowing metal nameplate reads: “AMY GHOST — Trendsetter of Below Minimum Earning BME.” The lighting is sleek and dramatic with cool blue highlights, silver reflections, luxurious cyber-modern aesthetics blended with haunting ghostly glows and soft phantom particles, creating a bold, influential, and mysteriously powerful social media presence on X. The atmosphere feels ethereal, trendy, cinematic, and unmistakably ghost-vibed — the ultimate trendsetter of Below Minimum Earning dominating the platform.
+```
+
+---
+
+### #97 Generate High Detail Historical Figure Breakout Statue
+
+| View 1 | View 2 | View 3 |
+| --- | --- | --- |
+| <img src="assets/gpt-image-2-x-discussions/generate-high-detail-historical-figure-breakout-statue-1.jpg" alt="Generate High Detail Historical Figure Breakout Statue 1" width="220"> | <img src="assets/gpt-image-2-x-discussions/generate-high-detail-historical-figure-breakout-statue-2.jpg" alt="Generate High Detail Historical Figure Breakout Statue 2" width="220"> | <img src="assets/gpt-image-2-x-discussions/generate-high-detail-historical-figure-breakout-statue-3.jpg" alt="Generate High Detail Historical Figure Breakout Statue 3" width="220"> |
+| <img src="assets/gpt-image-2-x-discussions/generate-high-detail-historical-figure-breakout-statue-4.jpg" alt="Generate High Detail Historical Figure Breakout Statue 4" width="220"> |   |   |
+
+- **Author:** [PromptLab](https://x.com/iamaiistudio)
+- **Source:** [X](https://x.com/iamaiistudio/status/2053688263282749847)
+- **Published:** May 11, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+Generate a high-detail "Historical Figure Breakout Statue Archive / 3D Historical Breakout Biography Poster". [Inputs] Subject: [PERSON NAME] Role: [Emperor / General / Statesman / Thinker / Writer / Reformer / Military strategist, etc.] Period: [Dynasty / historical era] Themes: [Unification / Reform / Loyalty / Unity of knowledge and action / Northern Expedition / Institution / Mind School / Golden Age, etc.] Color tone: [Black-gold-red / cyan-blue-gray-gold / dark red and ink gold / iron armor deep blue, etc.] Ratio: [3:4 vertical] This is not a generic history poster. It is a high-completion biographical hero poster organized around: one central full-body 3D historical figure + a forward-breaking gesture + lightweight floating event clusters surrounding them + a slim chronological ribbon along the bottom. The center must hold a complete, standing, full-body 3D rendering of the historical figure, the primary subject of the whole image, sculpted with strong volume, monumental presence, and historical gravitas. Costume, headwear, armor, motifs, sash, footwear, and accessories must reflect the figure's era and station. The render should feel weighty, photoreal, and cinematic. Beneath the figure, place a slim yet stable monument-style pedestal that supports them without dragging the composition down. The figure cannot simply stand still. There must be a clear "forward-breaking gesture". A hand, arm, or signature object (jade seal, imperial edict, scroll, spear, longsword, military tally, court tablet, map, book scroll, etc.) thrusts toward the viewer, producing strong foreshortening, depth, perspective compression, and a 3D punch that breaks the picture plane. Critical: the forward-thrusting prop must be fully visible and unmistakably recognizable, never clipped down to a fragment. Around the figure, distribute 6 to 10 key historical event nodes. Do not draw them as heavy, grid-aligned cards. Render them as "lightweight, floating, multi-angled, semi-transparent" event clusters. Each node may combine 2 to 4 sub-fragments: number, year, event title, short caption, a small historical scene illustration, plus fine gold lines, open-ended frames, node dots, annotation leaders, etc. The overall sensation should be an archive dissected into airy temporal slices drifting around the figure, not a normal info-card layout. These event clusters must vary in orientation and spatial perspective: some tilted left, some tilted right, some swung inward, some flipped outward, some elevated, some lowered, with front-to-back depth layers, and some lightly occluded by the figure's arms, robe, or weapon to reinforce volumetric space. They should feel like glass or acrylic plates, with faintly glowing edges, incomplete frames, and slight stacking offsets, informationally dense yet visually light, never overpowering the central figure. On the left side of the composition, anchor a large title with [PERSON NAME], using a font carrying oriental historical character: calligraphic, stele-engraved, or ink-brushed. Around it, layer birth-death years, identity tags, theme keywords, and a single sweeping subtitle. Keep the title block stable, simple, and restrained, never crowded. The bottom must carry a light, refined horizontal timeline that strings together the key years of the figure's life and corresponds to the surrounding event clusters. Treat the timeline more like a curatorial guideline, museum time ruler, or historical index line: thin gold strokes, small dots, clean year numbers, small text annotations, a few decorative nodes. Do not turn it into a heavy black bar or a bulky bottom info block. Use a cream-white rice paper, antique paper, archival paper, or soft museum-wall surface as the background base, overall low-saturation, clean, and restrained. Optionally layer faint map textures, ancient architecture silhouettes, document scraps, seals, gold connector lines, annotation leaders, nodes, and territorial outlines to evoke an airy, rational, archival exhibition feel. The whole image must establish a clear contrast: Central figure: heavy, photoreal, three-dimensional, with strong light/shadow and volume. Surrounding nodes: thin, transparent, floating, faintly glowing, refined, rational. Figure's action: forward-breaking, frame-piercing, full of spatial force. Bottom timeline: light, restrained, only there to organize information. If any directives conflict, prioritize in this order: 1. The central figure must be a complete full-body view. 2. The forward-thrusting prop must be fully visible with a strong 3D punch. 3. The surrounding event clusters must be light and floating, never heavy cards. 4. The figure stays "heavy", the information system stays "light". 5. The bottom timeline stays lightweight and clear, never weighing down the composition. If the model struggles to control large amounts of small text, prioritize legibility for the person's name, years, numbers, and event titles. Short captions can be simplified or left as placeholders for later typesetting.
+```
+
+---
+
+### #98 Generate Ultra High Resolution Minimalist Line Art
+
+| View 1 | View 2 | View 3 |
+| --- | --- | --- |
+| <img src="assets/gpt-image-2-x-discussions/generate-ultra-high-resolution-minimalist-line-art-1.jpg" alt="Generate Ultra High Resolution Minimalist Line Art 1" width="220"> | <img src="assets/gpt-image-2-x-discussions/generate-ultra-high-resolution-minimalist-line-art-2.jpg" alt="Generate Ultra High Resolution Minimalist Line Art 2" width="220"> | <img src="assets/gpt-image-2-x-discussions/generate-ultra-high-resolution-minimalist-line-art-3.jpg" alt="Generate Ultra High Resolution Minimalist Line Art 3" width="220"> |
+| <img src="assets/gpt-image-2-x-discussions/generate-ultra-high-resolution-minimalist-line-art-4.jpg" alt="Generate Ultra High Resolution Minimalist Line Art 4" width="220"> |   |   |
+
+- **Author:** [PromptLab](https://x.com/iamaiistudio)
+- **Source:** [X](https://x.com/iamaiistudio/status/2053658669087412541)
+- **Published:** May 11, 2026
+- **Languages:** ko, zh, en
+
+**Prompt:**
+
+```text
+Generate an ultra-high-resolution minimalist line-art travel poster of [DESTINATION], treating the city as a stylish slice of everyday urban life instead of a touristy postcard shot. CORE COMPOSITION: - Center the frame on the city's most recognizable street, intersection, alley, tram corridor, or pedestrian avenue - Populate the foreground with locals, commuters, cyclists, travelers, shoppers, students, people sitting at cafés - Let the figures naturally embody the city's local fashion and daily lifestyle - Fill the background with realistic local signage, cafés, restaurants, transit signs, storefronts, and architectural detail - Weave landmarks organically into the everyday scene, never exaggerated or hero-shot - Include authentic local-language type and culturally specific visual cues - Large bold typography centered at the top: "[DESTINATION]" - Subtitle directly below: local language + country name examples: 東京 JAPAN 서울 KOREA ΚΟΛΩΝΙΑ GERMANY STYLE: ultra clean vector illustration, Swiss modernist travel poster, minimal line art, monoline drawing, mid-century editorial feel, architectural illustration, Japanese graphic poster aesthetic, precise geometric perspective, extremely clean negative space, premium travel branding look LINE STYLE: - monochrome line-based illustration only - thin, highly precise linework - minimal fill areas - city-map-like detail density - rhythmic layering of signs, buildings, windows, and street objects - visually dense yet tightly organized composition COLOR SYSTEM — VERY IMPORTANT: - use only ONE main color + ONE background color - pick a color that best captures the city's atmosphere - monochrome silkscreen poster vibe - no rainbow palettes - no excessive neon - color should mirror the city's architecture, climate, nightlife, and cultural identity Examples: Tokyo -> vivid red on warm ivory Paris -> deep navy on cream New York -> charcoal black on light gray Kyoto -> muted burgundy on warm cream Hong Kong -> teal blue on pale ivory Santorini -> Mediterranean blue on white Cairo -> desert sepia on sand beige COMPOSITION: - vertical poster layout - frontal street-level perspective - pedestrians crossing or moving naturally - balanced urban rhythm and visual flow - should feel like a premium city-brand campaign poster MOOD: stylish urban life, calm yet lively, editorial travel magazine cover, timeless city identity, premium tourism campaign visual, minimal yet richly detailed TEXT QUALITY: - all typography must be legible and accurate - no random characters - no broken or distorted letters - local signage should feel authentic and natural - professional editorial typography alignment
+```
+
+---
+
+### #99 Goal Here Is Generate Detailed Street Fighter
+
+<img src="assets/gpt-image-2-x-discussions/goal-here-is-generate-detailed-street-fighter-1.jpg" alt="Goal Here Is Generate Detailed Street Fighter" width="620">
+
+- **Author:** [Pierrick Chevallier | IA](https://x.com/CharaspowerAI)
+- **Source:** [X](https://x.com/CharaspowerAI/status/2053898489265045953)
+- **Published:** May 11, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+The goal here is to generate a detailed Street Fighter II arcade machine with multiple angles and close-up details 🎮🔥 Here’s the exact prompt I used 👇 Create a high-end object sheet featuring a classic Street Fighter II arcade cabinet. Clean industrial design presentation sheet white or light gray background multiple views organized clearly Views included: front view 3/4 perspective view side view back view top view close-up detail panels Arcade cabinet design: Authentic 1990s Japanese arcade machine large CRT screen Classic Street Fighter II artwork on side panels Detailed arcade joystick 6-button fighting game layout Colored arcade buttons Visible start buttons and coin slot Street Fighter II gameplay visible on CRT monitor retro scanlines and glow Materials: painted metal plastic buttons glass screen reflections worn vinyl stickers Studio lighting, clean product presentation shadows soft reflections Retro gaming industrial design sheet, high-end collectible concept art Japanese arcade aesthetic Technical labels and annotations, minimal clean UI design small schematic callouts Arcade reds, yellows, blues retro neon accents slightly aged materials Nostalgic, premium retro gaming Ultra detailed, high readability, accurate arcade proportions, professional object design presentation,AAA concept art quality
+```
+
+---
+
+### #100 High End Anime Production Character Sheet Featuring
+
+<img src="assets/gpt-image-2-x-discussions/high-end-anime-production-character-sheet-featuring-1.jpg" alt="High End Anime Production Character Sheet Featuring" width="540">
+
+- **Author:** [Cherry 2.O](https://x.com/Mind_Boticni)
+- **Source:** [X](https://x.com/Mind_Boticni/status/2053730892103782706)
+- **Published:** May 11, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+High-end anime production character sheet featuring a mysterious pirate empress with long glossy black hair, elegant dark crimson battle dress, gold-trimmed naval armor accents, and flowing ceremonial cape. Show full body rotations, battle-ready pose on deck, elegant sitting pose on throne, leaning-over-rail pose, facial expression variations, costume construction details, jewelry macro shots, weapon design (ornate cutlass), handwritten design annotations, and structured layout typical of professional Japanese animation studios.
+```
+
+---
+
+### #101 High Fashion Y2K Inspired Editorial Artwork Featuring
+
+| View 1 | View 2 |
+| --- | --- |
+| <img src="assets/gpt-image-2-x-discussions/high-fashion-y2k-inspired-editorial-artwork-featuring-1.jpg" alt="High Fashion Y2K Inspired Editorial Artwork Featuring 1" width="220"> | <img src="assets/gpt-image-2-x-discussions/high-fashion-y2k-inspired-editorial-artwork-featuring-2.jpg" alt="High Fashion Y2K Inspired Editorial Artwork Featuring 2" width="220"> |
+
+- **Author:** [Shore Lyn](https://x.com/Shorelyn_)
+- **Source:** [X](https://x.com/Shorelyn_/status/2053810408075767983)
+- **Published:** May 11, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+High-fashion Y2K-inspired editorial artwork featuring a stylish young East Asian woman standing confidently at the center of the composition. She has luminous dewy skin, subtle glam makeup, and flowing dark hair with airy see-through bangs. Outfit styled with modern Korean street-fashion aesthetics and layered trendy accessories. The background is packed with bold experimental typography, colorful magazine-inspired graphics, retro pop visuals, chrome accents, playful icons, stickers, hearts, stars, speech bubbles, UI overlays, and barcode elements. Design feels like a nostalgic early-2000s fashion magazine cover blended with contemporary K-style campaign visuals. Include scattered Japanese and Korean-inspired text details, dynamic layered compositions, vibrant commercial poster energy, crisp studio flash lighting, strong contrast, editorial photography realism fused with graphic design aesthetics, highly detailed textures, razor-sharp focus, luxury print-quality finish, visually immersive, ultra-premium fashion campaign look, cinematic composition, 8K resolution.
+```
+
+---
+
+### #102 High Fashion Y2K Inspired Editorial Artwork Featuring
+
+| View 1 | View 2 |
+| --- | --- |
+| <img src="assets/gpt-image-2-x-discussions/high-fashion-y2k-inspired-editorial-artwork-featuring-3.jpg" alt="High Fashion Y2K Inspired Editorial Artwork Featuring 1" width="220"> | <img src="assets/gpt-image-2-x-discussions/high-fashion-y2k-inspired-editorial-artwork-featuring-4.jpg" alt="High Fashion Y2K Inspired Editorial Artwork Featuring 2" width="220"> |
+
+- **Author:** [Popcraft](https://x.com/Popcraft_ai)
+- **Source:** [X](https://x.com/Popcraft_ai/status/2053691962251981084)
+- **Published:** May 11, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+High-fashion Y2K-inspired editorial artwork featuring a stylish young East Asian woman...
+```
+
+---
+
+### #103 I Am Virgo Create Poster Inspired By
+
+<img src="assets/gpt-image-2-x-discussions/i-am-virgo-create-poster-inspired-by-1.jpg" alt="I Am Virgo Create Poster Inspired By" width="360">
+
+- **Author:** [Zara](https://x.com/ZaraIrahh)
+- **Source:** [X](https://x.com/ZaraIrahh/status/2053861275503890861)
+- **Published:** May 11, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+I am “VIRGO.” Create a poster inspired by Yumi’s Cells with the same soft, aesthetic, slice-of-life vibe and background style, while fully reflecting the Virgo zodiac theme in the design. The subject’s face must remain completely unchanged and untouched. Surround the subject with multiple small, raw yet realistic cute chibi-style mini 3D versions of the subject, designed like expressive “cells” with oversized heads, glossy high-detail finishes, and playful emotions. Each mini character should reflect Virgo traits such as organization, perfectionism, intelligence, neatness, overthinking, helpfulness, and calm focus. Show them in different actions: one clinging onto the subject’s arm, one reading a book carefully, one writing notes or checking a list, one drinking coffee while concentrating, one lying down using a phone while researching something, one making a wacky but slightly judgmental face, one looking tired or stressed from overthinking, one tidying things up, one pointing out details, and one with slightly messy “worked too hard” hair energy. Add playful hand-drawn doodles interacting directly with the subject and chibi characters—checklists, arrows, tiny labels, sparkles, paper-note doodles, neat outline sketches, and visual reactions to their actions to enhance movement and storytelling. Use a clean aesthetic composition, white sticker outlines, soft pastel sage, cream, soft olive, dusty beige, and light blue tones, high-detail glossy 3D chibi look, cute Korean-inspired design, with a raw natural poster feel, and the Virgo identity clearly integrated into the overall concept.
+```
+
+---
+
+### #104 Minimalist Commercial Ad Featuring Oversized White Gucci
+
+<img src="assets/gpt-image-2-x-discussions/minimalist-commercial-ad-featuring-oversized-white-gucci-1.jpg" alt="Minimalist Commercial Ad Featuring Oversized White Gucci" width="540">
+
+- **Author:** [Al-Shamus](https://x.com/im_shahid7)
+- **Source:** [X](https://x.com/im_shahid7/status/2053803928773640201)
+- **Published:** May 11, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+Minimalist commercial ad featuring oversized white GUCCI handbag, ultra-clean design. A young woman in all-white and green outfit leans casually against the giant bag, relaxed confident pose, eyes in excitement , also holding the same handbag. Soft gradient green and yellow background with large bold white and deep forest green “ Gucci” text behind. Glossy reflective floor, soft studio lighting, modern high-end fashion/product photography. Small top-right text “Designed by SHAMUS”. Bottom center tagline in small white font: “FEEL THE VIBE.”
+```
+
+---
+
+### #105 Minimalist Travel Poster Destination Iconic Everyday Street
+
+| View 1 | View 2 |
+| --- | --- |
+| <img src="assets/gpt-image-2-x-discussions/minimalist-travel-poster-destination-iconic-everyday-street-1.jpg" alt="Minimalist Travel Poster Destination Iconic Everyday Street 1" width="220"> | <img src="assets/gpt-image-2-x-discussions/minimalist-travel-poster-destination-iconic-everyday-street-2.jpg" alt="Minimalist Travel Poster Destination Iconic Everyday Street 2" width="220"> |
+
+- **Author:** [PromptLab](https://x.com/iamaiistudio)
+- **Source:** [X](https://x.com/iamaiistudio/status/2053767975828902155)
+- **Published:** May 11, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+minimalist travel poster for [DESTINATION], iconic everyday street, locals and cyclists, authentic signage, bold "[DESTINATION]" title, local-language subtitle, one-color Swiss editorial vector style.
+```
+
+---
+
+### #106 Offering Two Different Outputs That S Why
+
+| View 1 | View 2 |
+| --- | --- |
+| <img src="assets/gpt-image-2-x-discussions/offering-two-different-outputs-that-s-why-1.jpg" alt="Offering Two Different Outputs That S Why 1" width="220"> | <img src="assets/gpt-image-2-x-discussions/offering-two-different-outputs-that-s-why-2.jpg" alt="Offering Two Different Outputs That S Why 2" width="220"> |
+
+- **Author:** [Gadgetify](https://x.com/Gdgtify)
+- **Source:** [X](https://x.com/Gdgtify/status/2053805569933214185)
+- **Published:** May 11, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+PYTHON_SCENE_GRAPH :: PARAMETRIC_CITY_RELIEF class Variables: city = "[CITY]" city_name_text = "literal city name from input" region_context = "infer country, terrain, climate, culture, urban identity" topography = "infer mountains, rivers, coastlines, plains, islands, deserts, hills" urban_grid = "infer district density, roads, transit corridors, urban pattern" landmarks = "infer landmark_set(city)" signature_core = "infer most symbolic central landmark or public space" style = "luxury 3D cartographic city model" class TerrainSlab: form = "thick raised cutout map base" surface = Variables.topography edges = "engraved title panel, legend, compass, scale, inset regional map" material = "matte stone/plaster/cartographic model material" class CityTypography: text = Variables. city_name_text form = "monumental 3D letters" function = "each letter is an inhabitable building mass" placement = "integrated into city map, not floating" rule = "word must remain readable from aerial view" class UrbanLayer: roads = Variables.urban_grid districts = "infer neighborhoods and density zones" landmarks = Variables.landmarks core = Variables.signature_core labels = "derive place labels from city geography" class Atmosphere: camera = "elevated three-quarter macro" lighting = "soft premium studio daylight" details = "vehicles, clouds, aircraft, trees, people only if appropriate" def render(): return """ Render [CITY] as a raised terrain-map diorama where the city name becomes monumental architecture, surrounded by inferred geography, landmarks, labels, roads, and atlas-style cartographic details. """
+```
+
+---
+
+### #107 Or Even Grok Prompt Name Universal Hand
+
+| View 1 | View 2 |
+| --- | --- |
+| <img src="assets/gpt-image-2-x-discussions/or-even-grok-prompt-name-universal-hand-1.jpg" alt="Or Even Grok Prompt Name Universal Hand 1" width="220"> | <img src="assets/gpt-image-2-x-discussions/or-even-grok-prompt-name-universal-hand-2.jpg" alt="Or Even Grok Prompt Name Universal Hand 2" width="220"> |
+
+- **Author:** [a Kid called | Dgod](https://x.com/DG0DNFT)
+- **Source:** [X](https://x.com/DG0DNFT/status/2053911348363325580)
+- **Published:** May 11, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+{ "prompt_name": "Universal Hand-Drawn Pencil Caricature Generator", "description": "Transforms any attached person or character into a realistic hand-drawn pencil caricature while preserving recognisable identity, facial structure, colours, and core visual traits.", "style": { "medium": "Traditional graphite pencil caricature", "drawing_style": "Professional hand-drawn sketch", "paper_texture": "Real textured sketchbook paper", "line_quality": "Natural imperfect pencil strokes", "shading": "Cross-hatching, soft graphite blending, pressure-sensitive strokes", "finish": "Authentic artist-made caricature", "realism": "Looks physically drawn by hand, not digital clipart" }, "subject_rules": { "source_reference": "Use attached image as the main identity reference", "identity_preservation": true, "recognisable_face_required": true, "maintain_face_structure": true, "maintain_hair_style": true, "maintain_signature_features": true, "maintain_main_colours": true, "maintain_character_vibe": true, "allow_exaggeration": true, "exaggeration_style": { "head_size": "slightly oversized", "facial_features": "stylised but recognisable", "expressions": "playful and exaggerated", "body_proportions": "cartoonishly simplified" } }, "randomisation": { "enabled": true, "randomise_silly_details": [ "funny facial expressions", "oversized accessories", "wild poses", "humorous props", "random background doodles", "comedic hairstyles", "funny hats", "cartoon objects", "tiny exaggerated items", "quirky environmental details" ], "randomise_background": true, "randomise_clothing": true, "background_examples": [ "messy artist studio", "city street sketch", "comic-style backdrop", "funny fantasy scenery", "café doodle setting", "random humorous environment" ], "clothing_rules": { "allow_changes": true, "preserve_colour_palette": true, "keep_overall_character_identity": true } }, "drawing_details": { "visible_pencil_grain": true, "visible_eraser_marks": true, "visible_sketch_guidelines": true, "uneven_handmade_lines": true, "paper_shadowing": true, "traditional_artifacts": true, "natural_smudge_effects": true }, "composition": { "camera_angle": "dynamic caricature portrait", "framing": "upper body or full body", "focus": "face and expression", "pose": "expressive and comedic", "background_balance": "supportive but not distracting" }, "quality": { "detail_level": "extremely high", "render_quality": "museum-quality pencil illustration", "consistency": "maintain recognisability across all generations" }, "negative_prompt": [ "low quality", "blurry", "AI-generated smoothness", "plastic skin", "3D render appearance", "vector art", "anime style", "watermark", "deformed face", "unrecognisable subject", "bad anatomy", "extra limbs", "overly digital appearance", "clean artificial lines", "flat shading", "photorealistic photo instead of drawing" ] }
+```
+
+---
+
+### #108 Please Turn Whole Image Into Crayon Style
+
+| View 1 | View 2 |
+| --- | --- |
+| <img src="assets/gpt-image-2-x-discussions/please-turn-whole-image-into-crayon-style-1.jpg" alt="Please Turn Whole Image Into Crayon Style 1" width="220"> | <img src="assets/gpt-image-2-x-discussions/please-turn-whole-image-into-crayon-style-2.jpg" alt="Please Turn Whole Image Into Crayon Style 2" width="220"> |
+
+- **Author:** [Oogie](https://x.com/oggii_0)
+- **Source:** [X](https://x.com/oggii_0/status/2053693605148336137)
+- **Published:** May 11, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+Please turn the whole image into a crayon-style drawing. Simplify the details so it looks like something a 10-year-old would draw. Don’t use the original colors from the photo. Make it look like it’s drawn on white paper, with a very cute and playful feel. You can add adorable elements like flowers, candy, stars, clouds, etc., to make it look more childlike and innocent.
+```
+
+---
+
+### #109 Premium Minimalist Travel Poster Ultra High Resolution
+
+| View 1 | View 2 | View 3 |
+| --- | --- | --- |
+| <img src="assets/gpt-image-2-x-discussions/premium-minimalist-travel-poster-ultra-high-resolution-1.jpg" alt="Premium Minimalist Travel Poster Ultra High Resolution 1" width="220"> | <img src="assets/gpt-image-2-x-discussions/premium-minimalist-travel-poster-ultra-high-resolution-2.jpg" alt="Premium Minimalist Travel Poster Ultra High Resolution 2" width="220"> | <img src="assets/gpt-image-2-x-discussions/premium-minimalist-travel-poster-ultra-high-resolution-3.jpg" alt="Premium Minimalist Travel Poster Ultra High Resolution 3" width="220"> |
+| <img src="assets/gpt-image-2-x-discussions/premium-minimalist-travel-poster-ultra-high-resolution-4.jpg" alt="Premium Minimalist Travel Poster Ultra High Resolution 4" width="220"> |   |   |
+
+- **Author:** [SaaS Junction ✦ Daily AI News & Prompts](https://x.com/SaasJunctionHQ)
+- **Source:** [X](https://x.com/SaasJunctionHQ/status/2053916770793361645)
+- **Published:** May 11, 2026
+- **Languages:** ko, zh, en
+
+**Prompt:**
+
+```text
+Premium Minimalist Travel Poster. Ultra-high-resolution minimalist monoline travel poster of [CITY]. Central composition: iconic street or pedestrian avenue with locals, commuters, cyclists, and café visitors dressed in local fashion. Background filled with authentic storefronts, local-language signage, cafés, and architecture. Landmarks naturally integrated into daily life. Large bold top-center typography: "[CITY]" in clean editorial font. Subtitle in local language + country name (e.g., 東京 JAPAN / ΚΟΛΩΝΙΑ GERMANY / 서울 KOREA). Style: Swiss modernist travel poster, monoline vector art, mid-century editorial aesthetic, Japanese graphic poster style, precise geometric perspective, clean negative space, premium travel branding. Line art: thin precise monoline, minimal fills, dense city-map-like layering of signs, windows, buildings, and street objects — visually rich but organized. Color: ONE color derived from [CITY]'s national flag + one neutral background (e.g., India → deep saffron on warm ivory / France → deep navy on cream / Japan → vivid red on warm ivory / Brazil → forest green on pale cream). Monochrome silkscreen aesthetic. No neon. No rainbow. Mood: stylish urban calm, editorial travel magazine cover, timeless city identity. Layout: vertical poster, street-level frontal perspective, balanced urban rhythm. All text must be crisp, readable, and accurate — no broken letters or random characters. Print-ready, 8K sharp vector quality.
+```
+
+---
+
+### #110 Prompt Create Photorealistic Stone Artifact Logo Logo
+
+| View 1 | View 2 | View 3 |
+| --- | --- | --- |
+| <img src="assets/gpt-image-2-x-discussions/prompt-create-photorealistic-stone-artifact-logo-logo-1.jpg" alt="Prompt Create Photorealistic Stone Artifact Logo Logo 1" width="220"> | <img src="assets/gpt-image-2-x-discussions/prompt-create-photorealistic-stone-artifact-logo-logo-2.jpg" alt="Prompt Create Photorealistic Stone Artifact Logo Logo 2" width="220"> | <img src="assets/gpt-image-2-x-discussions/prompt-create-photorealistic-stone-artifact-logo-logo-3.jpg" alt="Prompt Create Photorealistic Stone Artifact Logo Logo 3" width="220"> |
+
+- **Author:** [Mo](https://x.com/Kerroudjm)
+- **Source:** [X](https://x.com/Kerroudjm/status/2053758116936761516)
+- **Published:** May 11, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+Create a photorealistic stone artifact with the logo of {LOGO} carved into the surface. The stone must have an irregular, fractured shape, with weathered edges and a raw, ancient look. The engraved logo should appear chiseled by hand, with deep grooves, rough tool marks, and natural erosion. Lighting: soft but directional, coming from above, creating strong highlights and deep shadows that accentuate the relief. Background: pure black to isolate the object. Style: archaeological relic, primitive stone emblem, hyper-detailed mineral textures, matte surface, subtle cracks and dust. Composition: centered, symmetrical or balanced, single object. Render: ultra-realistic, high contrast, tactile stone material, no color except natural rock tones. Format: 1:1, clean silhouette, museum-grade photography aesthetic.
+```
+
+---
+
+### #111 Prompt Create Visually Rich Infographic About Sam
+
+| View 1 | View 2 |
+| --- | --- |
+| <img src="assets/gpt-image-2-x-discussions/prompt-create-visually-rich-infographic-about-sam-1.jpg" alt="Prompt Create Visually Rich Infographic About Sam 1" width="220"> | <img src="assets/gpt-image-2-x-discussions/prompt-create-visually-rich-infographic-about-sam-2.jpg" alt="Prompt Create Visually Rich Infographic About Sam 2" width="220"> |
+
+- **Author:** [Aaliya](https://x.com/AIwithAliya)
+- **Source:** [X](https://x.com/AIwithAliya/status/2053829859752005783)
+- **Published:** May 11, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+Create a visually rich infographic about [Sam Altman]. Research their era, key achievements, turning points, and lasting impact. Use a dramatic portrait-style central illustration as the focal point, surrounded by annotated timeline segments, quote callouts, and symbolic icons representing their legacy. Style like a bold editorial spread — layered typography, color-blocked sections, and photorealistic portraiture against a dark or textured background. Dense, tactile, and magazine-quality.
+```
+
+---
+
+### #112 Prompt Is Going Insanely Viral Right Now
+
+<img src="assets/gpt-image-2-x-discussions/prompt-is-going-insanely-viral-right-now-2.jpg" alt="Prompt Is Going Insanely Viral Right Now" width="540">
+
+- **Author:** [CHOI](https://x.com/arrakis_ai)
+- **Source:** [X](https://x.com/arrakis_ai/status/2053843106697736671)
+- **Published:** May 11, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+Turn the attached image into a funny street caricature, like it was drawn by a random street artist for $20. Use a plain white background. Draw with thick black pen lines in one fast confident sketch. Color it with soft pastel tones. Keep it rough, handmade, and messy in a charming way, not polished or realistic. Make the person instantly recognizable by keeping the real facial features and overall vibe very accurate. Anyone who knows this person should recognize them immediately. Exaggerate the face as much as possible while still keeping it cute and funny. Make the proportions ridiculous, the expressions dramatic, and the features lumpy and over-the-top. The result should feel goofy, chaotic, and lovable instead of ugly or creepy. The funnier it looks, the higher the chance of getting a bigger tip.
+```
+
+---
+
+### #113 Realistic Sports Broadcast Screenshot Style Documentary Photo
+
+<img src="assets/gpt-image-2-x-discussions/realistic-sports-broadcast-screenshot-style-documentary-photo-1.jpg" alt="Realistic Sports Broadcast Screenshot Style Documentary Photo" width="540">
+
+- **Author:** [Jelly💜✨](https://x.com/0xJelly)
+- **Source:** [X](https://x.com/0xJelly/status/2053819024333746410)
+- **Published:** May 11, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+realistic sports broadcast screenshot-style documentary photo set in the spectator stands of a Korean professional baseball game. The uploaded person is captured naturally by a live broadcast camera while sitting in the crowd at a KBO game. NOT a model shoot, NOT influencer photography, NOT beauty photography. slightly awkward candid posture, natural facial asymmetry, realistic skin texture, visible pores, flyaway hair, oily skin shine from humidity, mild motion blur, compression artifacts, interlaced live TV quality, soft focus from zoom lens, uneven stadium lighting. The person wears a casual Doosan Bears jersey and sits comfortably while watching the game, holding a beer cup and cheering item nearby. Portable fan, other spectators, and cluttered stadium details around the seat.
+```
+
+---
+
+### #114 Retro 90S Collage Style Photography Focal Point
+
+| View 1 | View 2 |
+| --- | --- |
+| <img src="assets/gpt-image-2-x-discussions/retro-90s-collage-style-photography-focal-point-1.jpg" alt="Retro 90S Collage Style Photography Focal Point 1" width="220"> | <img src="assets/gpt-image-2-x-discussions/retro-90s-collage-style-photography-focal-point-2.jpg" alt="Retro 90S Collage Style Photography Focal Point 2" width="220"> |
+
+- **Author:** [Zara](https://x.com/ZaraIrahh)
+- **Source:** [X](https://x.com/ZaraIrahh/status/2053777782870827125)
+- **Published:** May 11, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+Retro 90s collage-style photography. The focal point is a woman wearing orange headphones, a floral tank top, and jeans, sitting cross-legged in front of a pink locker while holding a cassette player. She is surrounded by several miniature figurines. The scene is filled with colorful hand-drawn doodles, stickers, and nostalgic quotes. Warm orange side lighting, vibrant colors, high definition, and a blend of realistic and illustrative textures.
+```
+
+---
+
+### #115 Right Exact Same Prompt Prompt Is Messy
+
+| View 1 | View 2 |
+| --- | --- |
+| <img src="assets/gpt-image-2-x-discussions/right-exact-same-prompt-prompt-is-messy-1.jpg" alt="Right Exact Same Prompt Prompt Is Messy 1" width="220"> | <img src="assets/gpt-image-2-x-discussions/right-exact-same-prompt-prompt-is-messy-2.jpg" alt="Right Exact Same Prompt Prompt Is Messy 2" width="220"> |
+
+- **Author:** [Google NotebookLM: Superpower 💯🔥](https://x.com/AlexandraNg1991)
+- **Source:** [X](https://x.com/AlexandraNg1991/status/2053778110789927169)
+- **Published:** May 11, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+right), exact same prompt. Prompt is messy so I do not put it here, but basically you can guess the prompt from the image. NB2 tends to make her appearance more grounded, while GPT Image 2 tends to go to idol-like beauty.
+```
+
+---
+
+### #116 Seedance 2 0 Nano Banana Etc Prompts
+
+<img src="assets/gpt-image-2-x-discussions/seedance-2-0-nano-banana-etc-prompts-1.jpg" alt="Seedance 2 0 Nano Banana Etc Prompts" width="540">
+
+- **Author:** [Wandering Corner](https://x.com/WanderingC76)
+- **Source:** [X](https://x.com/WanderingC76/status/2053656584589619391)
+- **Published:** May 11, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+Seedance 2.0, Nano Banana, etc. Prompts are already divided into many groups such as UI &amp; Graphic, Poster Design, Product &amp; Brand, Videos, Photography, Illustration &amp; 3D, Food &amp; Drink. Save it now! Link in the comments below 👇
+```
+
+---
+
+### #117 Serene Visually Captivating Square Wellness Social Media
+
+<img src="assets/gpt-image-2-x-discussions/serene-visually-captivating-square-wellness-social-media-1.jpg" alt="Serene Visually Captivating Square Wellness Social Media" width="540">
+
+- **Author:** [Easy A.I.](https://x.com/92digitalartArt)
+- **Source:** [X](https://x.com/92digitalartArt/status/2053806035626831967)
+- **Published:** May 11, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+A serene and visually captivating square wellness social media post, a soft dreamy composition with a warm cream white background, large beautifully rendered 3D clay-style botanical elements filling the frame, an oversized glossy avocado half at the center with a perfectly smooth lime green interior and a shiny brown seed, surrounding it lush 3D clay leaves in various shades of deep forest green and sage, tiny floating clay mushrooms strawberries and small white daisy flowers scattered organically across the composition, a small adorable round cartoon face on the avocado smiling peacefully with closed eyes, soft pastel gradient shadows underneath each element giving gentle depth, bold clean rounded sans-serif typography at the top reading "GOOD THINGS TAKE TIME" in deep forest green letters, small subtitle below in lighter weight "Eat well · Live slow · Feel everything", overall aesthetic calm joyful organic and highly shareable, premium wellness brand 3D illustration quality, 1:1 square ratio
+```
+
+---
+
+### #118 Step 1 Generate Storyboard Gpt Image
+
+<img src="assets/gpt-image-2-x-discussions/step-1-generate-storyboard-gpt-image-2-1.jpg" alt="Step 1 Generate Storyboard Gpt Image" width="540">
+
+- **Author:** [𝐌](https://x.com/Strength04_X)
+- **Source:** [X](https://x.com/Strength04_X/status/2053876767178506301)
+- **Published:** May 11, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+— Step 1: Generate storyboard with GPT Image 2 "Create a high-end 4:3 luxury spa pitch deck storyboard in 3x4 grid (12 frames), editorial layout, Susanne Kaufmann/Subtle Energies style, stone grey + eucalyptus green palette. Structured flow: arrival → release → immersion → restoration → renewal closure. Each frame split: top cinematic image (no text) + bottom storyboard notes. Alpine minimal aesthetic, sensory stillness mood, body and breath focus. A single hot stone on wet skin is the emotional center throughout." Step 2: Take each frame into Seedance 2.0. Set to 1080p to preserve text clarity "Animate the provided 3x4 storyboard into a smooth cinematic video. Preserve exact shot order and continuity. Use slow water surface ripple, steam diffusion, towel fold reveal, and oil drop slow motion. Lighting transitions from cool stone morning light to warm amber candlelit therapy room. Spa editorial aesthetic, total sensory surrender, weightless calm mood. No new shots, no reordering, hot stone remains emotional focus in all scenes."
+```
+
+---
+
+### #119 Storyboard 30 Outfits 15 Seconds 0
+
+<img src="assets/gpt-image-2-x-discussions/storyboard-30-outfits-15-seconds-0-0-1.jpg" alt="Storyboard 30 Outfits 15 Seconds 0" width="540">
+
+- **Author:** [Ai Girllie](https://x.com/Inshrah_ali_)
+- **Source:** [X](https://x.com/Inshrah_ali_/status/2053769805438837202)
+- **Published:** May 11, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+Storyboard: “30 Outfits in 15 Seconds” 0.0 – 0.5s | Shot 1 Extreme close-up of girl’s eyes, neon reflections flicker. 0.5 – 1.0s | Shot 2 Finger snap in slow motion. 1.0 – 1.5s | Shot 3 Glitch burst transition starts. 1.5 – 2.0s | Shot 4 First outfit: streetwear hoodie, urban alley backdrop. 2.0 – 2.5s | Shot 5 Whip pan transition. 2.5 – 3.0s | Shot 6 Y2K pink glitter top, mirror room. 3.0 – 3.5s | Shot 7 Spin transition. 3.5 – 4.0s | Shot 8 Cyberpunk black neon suit, rain city. 4.0 – 4.5s | Shot 9 Light flash cut. 4.5 – 5.0s | Shot 10 Elegant red carpet gown, golden spotlight. 5.0 – 5.5s | Shot 11 Mirror smash transition. 5.5 – 6.0s | Shot 12 Sporty tennis-core outfit, stadium background. 6.0 – 6.5s | Shot 13 Glitch zoom. 6.5 – 7.0s | Shot 14 Soft girl aesthetic, pastel room. 7.0 – 7.5s | Shot 15 Camera tilt flip. 7.5 – 8.0s | Shot 16 Dark academia coat, library glow. 8.0 – 8.5s | Shot 17 Neon wave transition. 8.5 – 9.0s | Shot 18 Barbie-core pink outfit, toy-like set. 9.0 – 9.5s | Shot 19 Snap cut. 9.5 – 10.0s | Shot 20 Anime-inspired school outfit, cherry blossoms. 10.0 – 10.5s | Shot 21 Holographic glitch burst. 10.5 – 11.0s | Shot 22 Luxury fashion runway dress, spotlight runway. 11.0 – 11.5s | Shot 23 Fast whip pan. 11.5 – 12.0s | Shot 24 Futuristic silver bodysuit, digital grid world. 12.0 – 12.5s | Shot 25 Mirror tunnel transition. 12.5 – 13.0s | Shot 26 Casual oversized Gen-Z street fit, rooftop city. 13.0 – 13.5s | Shot 27 Fire-light flash cut. 13.5 – 14.0s | Shot 28 Golden goddess gown, floating particles. 14.0 – 14.5s | Shot 29 Final rapid glitch montage of all outfits. 14.5 – 15.0s | Shot 30 Hero shot: final iconic outfit, camera zoom-in + text: “30 LOOKS • 15 SECONDS” Here is my storyboard
+```
+
+---
+
+### #120 Stylish Young Woman Sits Quietly Among Thousands
+
+<img src="assets/gpt-image-2-x-discussions/stylish-young-woman-sits-quietly-among-thousands-1.jpg" alt="Stylish Young Woman Sits Quietly Among Thousands" width="620">
+
+- **Author:** [Jack](https://x.com/j_smeaton99)
+- **Source:** [X](https://x.com/j_smeaton99/status/2053861264045339110)
+- **Published:** May 11, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+A stylish young woman sits quietly among thousands of roaring supporters during a high-stakes football game, unintentionally caught by a distant stadium broadcast camera. Surrounded by fans waving scarves and wearing colorful team jerseys, she relaxes in her seat beneath dazzling floodlights and towering digital scoreboards. While the crowd reacts passionately to the action on the pitch, she glances off to the side with a calm, candid expression, creating a striking contrast against the electric stadium atmosphere. Realistic televised sports aesthetic, cinematic framing, authentic crowd textures, shallow depth of field, dramatic live-match lighting, ultra-detailed photorealism. Seedance 2 prompt: Create a hyper-realistic live sports broadcast style video using the uploaded stadium image as the starting frame. A stylish young woman sits calmly among thousands of energetic football supporters during a tense nighttime match. Around her, the crowd erupts with authentic motion, fans chanting, raising scarves, clapping, recording on phones, and reacting emotionally to the game. Bright stadium floodlights illuminate the scene while giant LED scoreboards flicker in the distance. In the blurred background, football players sprint across the pitch as the match unfolds naturally. The woman remains the visual focus with subtle realistic movements: soft blinking, slight head turns, natural breathing, and gentle hair motion caused by the cool stadium breeze. Add cinematic handheld broadcast-style camera movement with slight zoom corrections and natural live-TV vibration to create the feeling of being captured by a professional match camera. Use shallow depth of field, realistic crowd animation, dynamic lighting shifts, motion blur, and detailed skin textures for a premium televised football atmosphere. Ultra-detailed, photorealistic, immersive sports cinematography, authentic Champions League broadcast energy.
+```
+
+---
+
+### #121 Surreal Street Style Fashion Scene Three Young
+
+<img src="assets/gpt-image-2-x-discussions/surreal-street-style-fashion-scene-three-young-1.jpg" alt="Surreal Street Style Fashion Scene Three Young" width="360">
+
+- **Author:** [Harboris](https://x.com/harboriis)
+- **Source:** [X](https://x.com/harboriis/status/2053762809658585122)
+- **Published:** May 11, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+A surreal street-style fashion scene of three young men standing side by side on a European city street, each holding an oversized cutout of their own head above their body, creating a playful exaggerated proportion effect. Their real bodies are visible below, dressed in vintage-inspired streetwear flared denim jeans, layered jackets in brown and black tones, long coats, and retro accessories. Each oversized head features distinct styling: one with short dreadlocks and bold white sunglasses, one wearing a black durag with clear glasses, and one in a black cap with tinted sunglasses. The setting is an urban street with tram tracks, pedestrians in the background, and classic European architecture buildings with textured facades and signage. Composition is centered and symmetrical, straight-on eye-level shot. Lighting is natural daylight with soft shadows, realistic tones. Style is ultra-detailed, photorealistic with a slight surreal/artsy twist, crisp textures, natural skin detail, high-fashion editorial meets street photography, 4K quality.
+```
+
+---
+
+### #122 Transform Only Food Items Image Into Tiny
+
+| View 1 | View 2 |
+| --- | --- |
+| <img src="assets/gpt-image-2-x-discussions/transform-only-food-items-image-into-tiny-1.jpg" alt="Transform Only Food Items Image Into Tiny 1" width="220"> | <img src="assets/gpt-image-2-x-discussions/transform-only-food-items-image-into-tiny-2.jpg" alt="Transform Only Food Items Image Into Tiny 2" width="220"> |
+
+- **Author:** [𝗦𝗮𝗻𝗶𝗮](https://x.com/saniaspeaks_)
+- **Source:** [X](https://x.com/saniaspeaks_/status/2053851273342967963)
+- **Published:** May 11, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+Transform only the food items in the image into tiny LEGO-style miniature sculptures while keeping everything else completely unchanged and realistic. Preserve the original composition, lighting, camera angle, perspective, background, hands, table, people, utensils, and environment exactly as they are. Transform only the food items in the image into tiny LEGO-style miniature sculptures while keeping everything else completely unchanged and realistic. Preserve the original composition, lighting, camera angle, perspective, background, hands, table, people, utensils, and environment exactly as they are. The food should appear rebuilt from authentic LEGO bricks and pieces: visible studs, blocky geometry, plastic texture, tiny LEGO tiles, rounded brick edges, and miniature construction details. Keep the food instantly recognizable while translating it into a highly detailed LEGO miniature aesthetic. The LEGO food should match the original food’s colors, proportions, toppings, and arrangement. Maintain realistic shadows, reflections, depth of field, and interaction with the environment so the LEGO food feels naturally placed inside the real photograph. The contrast between the realistic world and the giant LEGO food sculptures should feel playful, surreal, and highly believable. Add 3-4 big emojis to the picture.
+```
+
+---
+
+### #123 Trendy Modern Social Media Mirror Selfie Collage
+
+<img src="assets/gpt-image-2-x-discussions/trendy-modern-social-media-mirror-selfie-collage-1.jpg" alt="Trendy Modern Social Media Mirror Selfie Collage" width="440">
+
+- **Author:** [Ciri](https://x.com/Ciri_ai)
+- **Source:** [X](https://x.com/Ciri_ai/status/2053679503675932809)
+- **Published:** May 11, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+A trendy modern social-media mirror-selfie collage poster featuring a stylish young model taking a casual mirror selfie inside a clean contemporary bathroom or studio restroom environment. The character wears a premium lifestyle outfit inspired by the reference image: a cream or off-white varsity-style jacket with muted sage-gray trim details, brown buttons, and a refined minimalist fashion aesthetic. The jacket is layered over a fitted light-colored inner top and paired with loose cream or ivory pants and clean white sneakers. The jacket must accurately feature the exact “aurelea CREATIVE AI” logo from the reference image, including the rounded brown wordmark and duck icon motif. The branding should appear as elegant embroidered detailing on the chest area, along with subtle branded patches on the sleeve or lower jacket section, maintaining a clean premium fashion-brand appearance. Character Pose & Body Language The subject stands close to the mirror while holding a smartphone near the camera, creating a slightly exaggerated wide-angle selfie perspective with the phone appearing large in the foreground. One hand casually rests near the pocket or hip, giving a relaxed candid pose. A blue toothbrush is held between the lips or teeth, adding a playful “caught while getting ready” vibe. The body leans slightly toward the mirror with relaxed shoulders and spontaneous posture, resembling a real behind-the-scenes selfie moment. Facial Expression Playful squinting expression with one eye slightly closed, lifted cheek, and a goofy confident grin while lightly biting the toothbrush. The mood should feel youthful, funny, chaotic, stylish, charming, and naturally candid — like a trendy lifestyle creator taking a spontaneous selfie during a morning routine. Overall Mood Candid, playful, youthful, internet-native, stylish, humorous, personal, slightly chaotic yet polished, with strong modern lifestyle-content energy. Poster Design Style Modern digital collage poster inspired by contemporary social-media interfaces and mobile-app aesthetics. Replace retro desktop-webcore elements with: Glassmorphism UI panels Floating translucent interface cards Rounded notification banners Modern photo-gallery frames Story-style preview tiles Camera-app indicators Minimalist menu tabs Profile widgets Soft blur overlays Bottom-sheet style panels Clean app-inspired interface layers Elegant modular content boxes Graphic Elements Add a bold cobalt-blue or muted soft-blue outline surrounding the subject. Include floating modern UI cards, sleek status-bar elements, upload progress bars, social-notification popups, compact media-control widgets, share-sheet panels, swipe indicators, rounded icon buttons, and clean interactive interface details. Incorporate subtle branded accents inspired by the reference image, including: Aurelea duck icon details Cream-and-brown fashion labels Stationery-inspired branding accents Premium stitched patches Minimal luxury-brand styling The final composition should resemble a curated 2025 social-media campaign moodboard with dynamic layered visuals. Composition The large mirror selfie dominates the center-left of the poster. The smartphone and hand appear oversized in the foreground due to selfie-lens distortion. Secondary mini photo previews, floating content cards, and modern interface layers surround the subject without covering the face excessively. The jacket silhouette and chest logo must remain clearly visible. Lighting & Finish Harsh indoor flash mixed with clean bathroom mirror lighting. Realistic reflection, slight selfie-lens distortion, grainy smartphone-camera texture, sharp facial details, editorial-quality rendering, ultra-detailed realism, high resolution, polished digital collage aesthetic. Typography & Branding The “aurelea CREATIVE AI” logo must be rendered accurately according to the reference image, including: Rounded brown wordmark Clean uppercase subtitle Duck icon motif Branding should feel elegant, premium, subtle, and naturally integrated into the fashion design. Typography across the poster should appear sleek, modern, app-inspired, and minimal — never retro, cluttered, or outdated. Negative Prompt bad anatomy, extra fingers, deformed hands, broken phone, distorted toothbrush, awkward grip, blurry face, low quality, unreadable UI, messy typography, duplicate subject, overexposed flash, cartoon-only style, warped reflection, broken mirror perspective, inaccurate logo, misspelled branding, misplaced brand patches, outdated desktop UI, old Windows-style interface, incorrect outfit, distorted proportions, low-detail clothing, oversaturated lighting
+```
+
+---
+
+### #124 Ultra Detailed Fantasy Anime Trading Card Illustration
+
+| View 1 | View 2 |
+| --- | --- |
+| <img src="assets/gpt-image-2-x-discussions/ultra-detailed-fantasy-anime-trading-card-illustration-1.jpg" alt="Ultra Detailed Fantasy Anime Trading Card Illustration 1" width="220"> | <img src="assets/gpt-image-2-x-discussions/ultra-detailed-fantasy-anime-trading-card-illustration-2.jpg" alt="Ultra Detailed Fantasy Anime Trading Card Illustration 2" width="220"> |
+
+- **Author:** [Kiki](https://x.com/Mayz1169)
+- **Source:** [X](https://x.com/Mayz1169/status/2053698761478775246)
+- **Published:** May 11, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+Ultra-detailed fantasy anime trading card illustration, vertical composition, premium UR rarity collectible card design, cinematic cel-shaded anime rendering, masterpiece quality, glossy holographic foil texture, magical fantasy atmosphere, highly detailed ornamental frame with pink-gold iridescent border, sparkling particles and soft bloom lighting. A beautiful fairy heroine standing in the center, youthful female elf fairy, long flowing golden-blonde hair with soft pink highlights, large sparkling pink eyes, gentle smile, pointed elf ears, elegant facial features, soft anime skin shading, slim petite body proportions. She wears an elegant layered pink fantasy dress with gold trim and ribbons, non-revealing outfit, magical princess aesthetic, delicate floral accessories, lace details, gemstone decorations, flowing fabric, fantasy idol style. Transparent pink butterfly-like fairy wings glowing softly behind her. She holds an ornate magical fairy staff with a glowing pink crystal core and gold filigree design. Floral crown with pink flowers and crystal ornaments in her hair. Background is a luminous enchanted forest filled with dreamy sunlight rays, glowing flowers, magical butterflies, floating particles, soft bokeh effects, fantasy trees, sparkling atmosphere, pastel pink and gold color palette, cinematic lighting. Top of the card contains large elegant text: “UR Battle Idol” with a premium rarity emblem. Top-right corner shows: “No.028” Right side includes a clean English profile panel with fantasy RPG style typography: Name: Lyria Race: Fairy Age: 120 Height: 138cm Weapon: Fairystaff Attribute: Light Type: Support Specialty: Healing Magic Bottom nameplate: “Lyria” Subtitle: “Light Fairy of Hope” Bottom text box contains elegant English fantasy lore description. High-end Japanese anime card game style, ultra detailed eyes, detailed hair strands, glossy rendering, magical lighting, holographic reflections, collectible TCG artwork, fantasy mobile game splash art quality, soft pink glow, sparkling effects, premium card layout, extremely detailed, 8k anime illustration, masterpiece, best quality.
+```
+
+---
+
+### #125 Ultra Premium Cinematic Atlas Visualization Country Designed
+
+| View 1 | View 2 | View 3 |
+| --- | --- | --- |
+| <img src="assets/gpt-image-2-x-discussions/ultra-premium-cinematic-atlas-visualization-country-designed-1.jpg" alt="Ultra Premium Cinematic Atlas Visualization Country Designed 1" width="220"> | <img src="assets/gpt-image-2-x-discussions/ultra-premium-cinematic-atlas-visualization-country-designed-2.jpg" alt="Ultra Premium Cinematic Atlas Visualization Country Designed 2" width="220"> | <img src="assets/gpt-image-2-x-discussions/ultra-premium-cinematic-atlas-visualization-country-designed-3.jpg" alt="Ultra Premium Cinematic Atlas Visualization Country Designed 3" width="220"> |
+| <img src="assets/gpt-image-2-x-discussions/ultra-premium-cinematic-atlas-visualization-country-designed-4.jpg" alt="Ultra Premium Cinematic Atlas Visualization Country Designed 4" width="220"> |   |   |
+
+- **Author:** [Nexora](https://x.com/frametheory058)
+- **Source:** [X](https://x.com/frametheory058/status/2053791622702432453)
+- **Published:** May 11, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+An ultra-premium cinematic atlas visualization of [COUNTRY] designed as a luxurious collectible miniature world built directly into an aged textured world map. Instead of a simple diorama, the scene features an elevated hyper-detailed micro-city of [CITY] emerging organically from the terrain like a living architectural island. The environment contains iconic monuments, historic buildings, rivers, bridges, tiny streets filled with realistic urban depth, glowing windows, vegetation, atmospheric details, and elegant cultural symbolism crafted with museum-level precision. The camera angle feels like a high-end macro documentary photograph captured with a professional tilt-shift lens, creating an immersive miniature illusion with cinematic depth separation. Surrounding map typography, borders, coordinates, and neighboring regions remain subtly visible beneath the structure, blending cartography with luxury worldbuilding. Add dramatic golden-hour sunlight mixed with soft volumetric atmospheric haze, realistic ambient occlusion, global illumination, rich shadows, ultra-detailed textures, reflective water canals, tiny moving boats, miniature street lamps, cinematic fog layering, and refined environmental storytelling. Include subtle weathered paper textures, embossed map details, and elegant depth transitions for a premium handcrafted aesthetic. The color grading should feel inspired by luxury travel documentaries and next-generation editorial campaigns — warm golden highlights, rich earthy greens, elegant ivory paper tones, deep architectural contrast, and subtle teal shadows. The composition must feel grand, immersive, artistic, and visually unforgettable. Ultra-photorealistic, insanely detailed, masterpiece-quality, hyper-realistic materials, advanced global illumination, macro realism, depth-rich cinematic atmosphere, luxury travel aesthetic, collectible miniature world design, editorial-quality rendering, 8K ultra detail.
+```
+
+---
+
+### #126 Ultra Realistic Cinematic Fashion Editorial Photograph Stunning
+
+<img src="assets/gpt-image-2-x-discussions/ultra-realistic-cinematic-fashion-editorial-photograph-stunning-1.jpg" alt="Ultra Realistic Cinematic Fashion Editorial Photograph Stunning" width="540">
+
+- **Author:** [Smiling Khan](https://x.com/AIwithkhan)
+- **Source:** [X](https://x.com/AIwithkhan/status/2053688756180533666)
+- **Published:** May 11, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+Ultra-realistic cinematic fashion editorial photograph of a stunning young woman standing in the middle of an endless yellow wildflower field beside a vintage yellow convertible car. She has a sharp jawline, pale porcelain skin, short sleek black bob hair with a side part, piercing blue-grey eyes, bold matte red lips, soft glowing skin texture, and elegant facial features inspired by high-fashion European beauty editorials. She wears an extravagant mustard-yellow couture tulle gown with dramatic layered ruffles, flowing fabric trails, fitted strapless corset bodice, luxurious textured details, and a sophisticated haute couture silhouette. The dress spreads elegantly across the flowers and grass, moving softly in the wind. The woman poses confidently in a calm editorial stance, body slightly turned while looking directly into the camera with a dreamy, powerful expression. One hand gently touches her face while the other lightly holds the flowing gown. Minimal gold jewelry, long glossy black nails, luxury vogue-inspired styling, soft glamorous makeup with warm tones and defined eyes. Behind her is a vintage yellow convertible parked naturally in the countryside landscape, roof down, blending perfectly with the warm yellow flower scenery. Golden hour sunlight, cinematic depth of field, soft breeze, highly detailed flowers and fabric texture, realistic shadows and highlights, photorealistic skin detail, DSLR quality, retro 1970s luxury campaign aesthetic, sophisticated cinematic color grading, ultra-sharp focus, magazine cover composition, elegant storytelling, Vogue editorial photography style, 85mm lens, shallow depth of field, masterpiece quality.
+```
+
+---
+
+### #127 Ultra Striking Vertical Vintage Market Poster Combining
+
+<img src="assets/gpt-image-2-x-discussions/ultra-striking-vertical-vintage-market-poster-combining-1.jpg" alt="Ultra Striking Vertical Vintage Market Poster Combining" width="360">
+
+- **Author:** [Easy A.I.](https://x.com/92digitalartArt)
+- **Source:** [X](https://x.com/92digitalartArt/status/2053740684507513128)
+- **Published:** May 11, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+An ultra-striking vertical vintage market poster combining black and white photography with bold neon color accents, the background a collage of desaturated black and white street market photography showing blurred crowd stalls and vintage storefronts, overlaid with a clean off-white paper texture giving a worn printed feel, at the center a large 3D rendered antique gramophone rendered in a shocking neon lime yellow color popping dramatically against the monochrome background, a second smaller vintage gramophone in hot magenta pink positioned lower right at a slight angle, massive ultra-bold black condensed typography dominating the upper half reading "WEEKEND VINTAGE MARKET" stacked in two lines taking up nearly half the poster height, small structured informational text below reading "Good Finds · Good Times · 05.25 — 05.26", tiny stamp and barcode graphic elements in the corners, a bold neon yellow rectangular label reading "VINTAGE IS THE NEW COOL", overall aesthetic raw editorial energy meets contemporary graphic design, 9:16 vertical ratio
+```
+
+---
+
+### #128 Use Uploaded Reference Image As Exact Facial
+
+| View 1 | View 2 | View 3 |
+| --- | --- | --- |
+| <img src="assets/gpt-image-2-x-discussions/use-uploaded-reference-image-as-exact-facial-1.jpg" alt="Use Uploaded Reference Image As Exact Facial 1" width="220"> | <img src="assets/gpt-image-2-x-discussions/use-uploaded-reference-image-as-exact-facial-2.jpg" alt="Use Uploaded Reference Image As Exact Facial 2" width="220"> | <img src="assets/gpt-image-2-x-discussions/use-uploaded-reference-image-as-exact-facial-3.jpg" alt="Use Uploaded Reference Image As Exact Facial 3" width="220"> |
+| <img src="assets/gpt-image-2-x-discussions/use-uploaded-reference-image-as-exact-facial-4.jpg" alt="Use Uploaded Reference Image As Exact Facial 4" width="220"> |   |   |
+
+- **Author:** [Johnn](https://x.com/john_my07)
+- **Source:** [X](https://x.com/john_my07/status/2053790650068500882)
+- **Published:** May 11, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+Use the uploaded reference image as the exact facial identity reference. Keep the girl’s face completely unchanged, same facial structure, eyes, nose, lips, eye shape, skin texture, expression, hairstyle vibe, and overall identity. Do not redesign or beautify the face differently. Preserve the authentic look of the reference girl exactly. Create a high-fashion Y2K-inspired editorial magazine cover featuring the same young East Asian woman in a completely different outfit and pose from previous versions. She is standing in a moody neon-lit cyber street at night, leaning casually with one leg forward and body tilted slightly sideways in a confident editorial stance. Expression should feel cool, relaxed, and fashionable. Outfit should feature edgy Korean street-fashion mixed with punk-Y2K aesthetics: distressed asymmetrical black graphic top with cutout sleeves and metallic details, layered silver cross necklaces, chain belt accessories, long rugged beige denim cargo skirt with buttons, straps, zipper pockets, and combat boots. Include glossy black shoulder bag and multiple rings for styling. Background should be entirely different: futuristic neon convenience store street corner with glowing pink signs, wet reflective pavement, holographic posters, arcade lights, retro vending machines, sticker-covered poles, graffiti textures, blurry cyberpunk city depth, and cinematic nightlife atmosphere inspired by Seoul and Tokyo youth fashion districts. Fill the composition with layered magazine-cover graphics and editorial design elements: oversized chrome “NYLON” typography, retro UI windows, loading bars, pixel hearts, barcode strips, Japanese and Korean text overlays, holographic stickers, chrome stars, speech bubbles, CD discs, glossy buttons, Y2K pop graphics, and playful cyber-fashion overlays. Lighting should feel like luxury studio flash mixed with neon nightlife glow. Strong contrast, glossy skin highlights, premium fashion photography realism, highly detailed fabrics, razor-sharp focus, ultra-detailed textures, immersive layered composition, luxury print-quality finish, cinematic framing, vibrant neon pink + chrome + black palette, visually dense but balanced, ultra-premium Korean fashion campaign energy, 8K, realistic, highly detailed.
+```
+
+---
+
+### #129 Using All These Images I Would Like
+
+| View 1 | View 2 | View 3 |
+| --- | --- | --- |
+| <img src="assets/gpt-image-2-x-discussions/using-all-these-images-i-would-like-1.jpg" alt="Using All These Images I Would Like 1" width="220"> | <img src="assets/gpt-image-2-x-discussions/using-all-these-images-i-would-like-2.jpg" alt="Using All These Images I Would Like 2" width="220"> | <img src="assets/gpt-image-2-x-discussions/using-all-these-images-i-would-like-3.jpg" alt="Using All These Images I Would Like 3" width="220"> |
+| <img src="assets/gpt-image-2-x-discussions/using-all-these-images-i-would-like-4.jpg" alt="Using All These Images I Would Like 4" width="220"> |   |   |
+
+- **Author:** [|||](https://x.com/Imad_Phelps)
+- **Source:** [X](https://x.com/Imad_Phelps/status/2053948918782971994)
+- **Published:** May 11, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+Using all of these images, I would like you to create a key frame storyboard sheet of Sauce feeding Slatt Smalls cat food. The scene should start as Sauce: • walking to the Kitchen to grab Smalls box • placing it on the floor next to Slatt • Slatt rubs his body on the box • Sauce opens the box • pulls out one of the Smalls cat food pates that you have an image of • dropping it into that food bowl on the ground for Slatt to eat •then end with our end card logo
+```
+
+---
+
+### #130 Using Brand Name Brand Name Create Highly
+
+| View 1 | View 2 | View 3 |
+| --- | --- | --- |
+| <img src="assets/gpt-image-2-x-discussions/using-brand-name-brand-name-create-highly-1.jpg" alt="Using Brand Name Brand Name Create Highly 1" width="220"> | <img src="assets/gpt-image-2-x-discussions/using-brand-name-brand-name-create-highly-2.jpg" alt="Using Brand Name Brand Name Create Highly 2" width="220"> | <img src="assets/gpt-image-2-x-discussions/using-brand-name-brand-name-create-highly-3.jpg" alt="Using Brand Name Brand Name Create Highly 3" width="220"> |
+| <img src="assets/gpt-image-2-x-discussions/using-brand-name-brand-name-create-highly-4.jpg" alt="Using Brand Name Brand Name Create Highly 4" width="220"> |   |   |
+
+- **Author:** [Harboris](https://x.com/harboriis)
+- **Source:** [X](https://x.com/harboriis/status/2053879429265572226)
+- **Published:** May 11, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+Using the brand name “[BRAND NAME]”, create a highly detailed cinematic poster: “HOW [BRAND NAME] TAKES OVER A CITY” GOAL: Show the brand expanding across an entire city ecosystem until it becomes impossible to ignore. This must feel like: global campaign rollout + futuristic city domination + luxury advertising ecosystem. The brand should appear integrated naturally into the city, not random logo placement. CORE RULE: Everything must be visually inspired by the brand identity of “[BRAND NAME]”: brand colors typography style design language visual energy aesthetic mood The city itself should begin to feel transformed by the brand identity. MAIN STRUCTURE: Vertical 4:5 poster Dense multi layered composition Huge cinematic city scene mixed with many smaller detail panels TOP SECTION: Include: “[BRAND NAME]” logo or wordmark Campaign title Short slogan (max 5 words) Example slogans: “The City Wears [BRAND NAME]” “One Brand. Everywhere.” “The Future Is [BRAND NAME]” “This City Runs On [BRAND NAME]” MAIN HERO SCENE: Show a massive cinematic city environment where “[BRAND NAME]” has become dominant. Include: giant digital billboards skyscraper LED screens branded taxis buses train wraps storefronts public transport stations branded cafés interactive street ads branded drones or futuristic media systems The city should feel alive and overloaded with coordinated branding. CITY ENVIRONMENT: Create: realistic streets crowds of people traffic nightlife urban lighting weather atmosphere The branding should blend naturally into the environment. MICRO SCENES: Around the main scene, include many smaller panels showing: people using branded products social media campaign visuals branded pop up events digital ads on phones branded shopping bags influencer campaigns café branding event installations giant building projections ADVERTISEMENT SYSTEM: OUTDOOR: billboards LED towers transit ads street posters DIGITAL: mobile ads social media ads app UI interactive screens PHYSICAL: packaging shopping bags uniforms vehicles VISUAL DETAILS: Add: glowing reflections rain reflections on streets holographic screens animated signage crowds interacting with ads city lights matching the brand palette COLOR SYSTEM: Strictly derived from the brand identity colors. Use: lighting reflections atmosphere ad screens to reinforce the brand identity. STYLE: cinematic urban realism futuristic advertising aesthetic dense but readable luxury campaign presentation Inspired by: Tokyo/Shibuya LED overload Times Square campaigns cyberpunk city advertising luxury fashion campaign rollouts DEPTH: 40 to 80 visual elements layered foreground/midground/background multiple scales of detail IMPORTANT RULES: no random logo spam branding must feel intelligently integrated every ad placement should feel intentional no empty areas city must still feel believable FINAL FEEL: Like: a billion dollar global campaign launch a cinematic city takeover a futuristic luxury advertising ecosystem NOT: generic mockups flat layouts repetitive placements
+```
+
+---
+
+### #131 Using Cinematic Double Exposure Composition As Structural
+
+<img src="assets/gpt-image-2-x-discussions/using-cinematic-double-exposure-composition-as-structural-1.jpg" alt="Using Cinematic Double Exposure Composition As Structural" width="440">
+
+- **Author:** [Kiki](https://x.com/Mayz1169)
+- **Source:** [X](https://x.com/Mayz1169/status/2053730426259472870)
+- **Published:** May 11, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+Using a cinematic double-exposure composition as the structural foundation, AAA game key art as the visual texture, and the story of “xxx” as the soul, create a cinematic character poster for the iconic character xx from “xxx.” The poster should not only portray the character, but also serve as a reflection of their story, destiny, and era. A massive and elegant facial silhouette of the character (either side profile or front-facing) should dominate the composition, while smaller full-body poses and dynamic actions are integrated into the scene with a dramatic sense of scale, evoking the feeling of an ultra wide-angle lens. The character’s appearance and costume should remain faithful to the original design, but reimagined in realistic 3D live-action style: anthropomorphized as an adult with mature proportions, a powerful and sensual physique, a handsome face, and highly detailed, lifelike skin texture. Facial features and costume elements should subtly incorporate iconic traits from the original work. The character’s expression and body language must stay true to their personality and narrative role. Integrate important story elements and emotional themes from the original plot into the composition. The overall atmosphere should feel epic, emotional, and cinematic, like a high-budget Hollywood or AAA game movie poster. Generate the image in a 3:4 poster format.
+```
+
+---
+
+### #132 Vertical 9 16 Hyper Realistic Editorial Food
+
+| View 1 | View 2 |
+| --- | --- |
+| <img src="assets/gpt-image-2-x-discussions/vertical-9-16-hyper-realistic-editorial-food-1.jpg" alt="Vertical 9 16 Hyper Realistic Editorial Food 1" width="220"> | <img src="assets/gpt-image-2-x-discussions/vertical-9-16-hyper-realistic-editorial-food-2.jpg" alt="Vertical 9 16 Hyper Realistic Editorial Food 2" width="220"> |
+
+- **Author:** [PromptLab](https://x.com/iamaiistudio)
+- **Source:** [X](https://x.com/iamaiistudio/status/2053819797214019996)
+- **Published:** May 11, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+Vertical 9:16 hyper-realistic editorial food infographic of an Indonesian dish. A traditional bowl of steaming hot Indonesian food sits at the bottom of the frame on a rustic wooden surface. Above it, the ingredients rise upward in a realistic gravity-defying stack: juicy meat, crispy tofu, glossy sauce splashes, fresh herbs, red chilies, lime wedges, garlic, and fried shallots. Keep a clean vertical composition with a strong visual hierarchy, bowl at the base and floating ingredients ascending. Add tasteful infographic overlays with clear Indonesian text labels and thin white pointing lines. Professional food-magazine layout, warm cinematic studio lighting, dramatic steam, motion-frozen ingredients, shallow depth of field, sharp DSLR-style focus, ultra-detailed textures, premium editorial realism, no watermark, no logo.
+```
+
+---
+
+### #133 Via Gpt You Have Work Gpt It
+
+| View 1 | View 2 | View 3 |
+| --- | --- | --- |
+| <img src="assets/gpt-image-2-x-discussions/via-gpt-you-have-work-gpt-it-1.jpg" alt="Via Gpt You Have Work Gpt It 1" width="220"> | <img src="assets/gpt-image-2-x-discussions/via-gpt-you-have-work-gpt-it-2.jpg" alt="Via Gpt You Have Work Gpt It 2" width="220"> | <img src="assets/gpt-image-2-x-discussions/via-gpt-you-have-work-gpt-it-3.png" alt="Via Gpt You Have Work Gpt It 3" width="220"> |
+
+- **Author:** [Crystalwizard](https://x.com/crystalwizard)
+- **Source:** [X](https://x.com/crystalwizard/status/2053663436257759666)
+- **Published:** May 11, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+you have to work with GPT and it has to learn how to prompt the image model to keep the model from trying to pack too much detail in, and make it noisy. which i've been doing. for this one, i asked it to create a fly on a blooming rose. it made the one without dew drops. then i asked it to enhance it. it made the dew drops version i asked it how hard it was to keep the image model from making that one noisy as there was already a lot going on. here's what it said (see screenshot). now this is the instance i'm working with. the one you work with will not automatically know this. have it generate some images and then have it study them and study what the pixels are doing, and start learning how to prompt its image model. I asked GPT for hints for someone that can't get their instance of GPT to get anything but noisy images out of Image 2. it said: The main trick is to stop asking for “better” and start asking for controlled visual hierarchy. Most noisy Image 2 outputs come from prompts that accidentally say: make every surface important Words that often cause that: hyper-detailed, intricate, cinematic, dramatic, richly textured, ultra-realistic, sharp focus, award-winning, stunning, elaborate, highly polished, fantasy, magical, glowing, sparkling, ornate. A better pattern: [simple subject], clear focal point, simple composition, soft natural light, broad smooth shapes, quiet background, low visual noise, restrained detail, open space, subtle texture only on the main subject Then add one interesting detail, not five. Examples: Bad / crunchy-prone: a fly on a blooming rose, hyper-detailed macro photograph, cinematic lighting, intricate petals, sparkling dew, ultra-sharp, richly textured, dramatic garden background Better: a fly resting on a pink rose, simple macro composition, soft morning light, quiet blurred garden background, broad smooth petals, clear focal point on the fly, restrained detail, low visual noise Enhanced but still controlled: a fly resting on a pink rose after light rain, simple macro composition, soft morning light, a few large dew drops on the petals, quiet blurred garden background, broad smooth petals, clear focal point on the fly, restrained detail, low visual noise, no busy texture For creatures/insects, this worked well: a mosquito standing on the edge of a dewy leaf at sunrise, simple macro composition, warm backlight, soft blurred background, clear silhouette, fine detail only on the insect and leaf edge, low visual noise, open space For landscapes: a small greenhouse at sunrise, simple composition, soft warm light, open sky, quiet garden background, broad smooth shapes, gentle shadows, restrained detail, low visual noise The key rules: Say where detail is allowed. “fine detail only on the subject,” “subtle texture only on the focal object.” Give it rest areas. “open sky,” “quiet background,” “smooth sand,” “soft blurred garden.” Use one enhancement. Dew, rim light, reflection, mist, one flower, one object. Not all of them. Avoid prestige adjectives. They tend to summon crunchy texture fields. Use negatives sparingly but directly. “no busy texture, no excessive tiny highlights, no cluttered background, no over-rendered details.” The blunt version: Don’t prompt like a movie poster. Prompt like a photographer controlling depth of field.
+```
+
+---
+
+### #134 Vs Midjourney V8 1 Hows Going Prompt
+
+| View 1 | View 2 |
+| --- | --- |
+| <img src="assets/gpt-image-2-x-discussions/vs-midjourney-v8-1-hows-going-prompt-1.jpg" alt="Vs Midjourney V8 1 Hows Going Prompt 1" width="220"> | <img src="assets/gpt-image-2-x-discussions/vs-midjourney-v8-1-hows-going-prompt-2.jpg" alt="Vs Midjourney V8 1 Hows Going Prompt 2" width="220"> |
+
+- **Author:** [ToroJushiAi](https://x.com/ToroJushiAi)
+- **Source:** [X](https://x.com/ToroJushiAi/status/2053840220781437390)
+- **Published:** May 11, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+A half-body shot of a single young woman leaning forward across a bar counter in a lively low-lit Tokyo bar at night, authentic daily life photography, natural candid moment. She is mid-conversation — body angled toward the bartender across the counter, laughing or saying something just loud enough to be heard over the music, unaware of the camera. East Asian young woman in her early 20s. Almond-shaped eyes with natural double eyelids, slightly elongated eye corners, animated and bright in the moment. Straight refined nose with a delicate bridge. Skin tone fair to light beige (NC10–NC20), smooth and even. Skin subsurface scattering visible under warm directional bar light, specular micro-highlights on her collarbone, shoulders, and cheekbones, fine foundation powder grain perceptible at close range. She wears a strappy black satin camisole with a low neckline, lightweight and form-fitting — cool for the warm bar air. Thin spaghetti straps catch the neon light. She leans one forearm flat on the counter, the other hand loosely holding a tall cocktail glass with a citrus garnish. Two or three stray hairs fall loose across her neck and bare shoulder, displaced by faint air movement, natural unplanned imperfection, not geometrically symmetrical. A blurred male bartender in a white shirt is visible across the counter, creating depth and interaction. Mixed artificial light sources — warm amber bar backlighting illuminates the spirit bottles behind, a vivid pink-to-purple neon strip along the bar edge casts a soft cool glow across her forearm and collarbone. The atmosphere is spontaneous and alive — mid-laugh energy, unguarded natural expression. Subtle ISO 400 film grain in shadow areas, photographic noise texture not CG render smoothness. Aspect ratio 2:3. No watermark, no text overlay, not cartoon, not digitally painted, not illustration, not anime.
+```
+
+---
+
+### #135 Vs Midjourney V8 1 Im Waiting You
+
+| View 1 | View 2 |
+| --- | --- |
+| <img src="assets/gpt-image-2-x-discussions/vs-midjourney-v8-1-im-waiting-you-1.jpg" alt="Vs Midjourney V8 1 Im Waiting You 1" width="220"> | <img src="assets/gpt-image-2-x-discussions/vs-midjourney-v8-1-im-waiting-you-2.jpg" alt="Vs Midjourney V8 1 Im Waiting You 2" width="220"> |
+
+- **Author:** [ToroJushiAi](https://x.com/ToroJushiAi)
+- **Source:** [X](https://x.com/ToroJushiAi/status/2053668411574550695)
+- **Published:** May 11, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+A medium close-up of a single young woman inside a dimly lit Japanese-style bar, authentic daily life photography, natural candid moment. The frame catches a suspended quiet between conversations — the kind of stillness that only exists late at night in a half-empty bar. East Asian young woman in her early 20s. Almond-shaped eyes with natural double eyelids, slightly elongated eye corners. Straight refined nose with a delicate bridge. Skin tone fair to light beige (NC10–NC20). Skin subsurface scattering visible under warm directional bar light, specular micro-highlights on cheekbones and nose ridge, fine foundation powder grain perceptible near the jaw. She wears a dark ribbed slip dress, relaxed but deliberate — the kind of outfit chosen without overthinking. One hand loosely wrapped around a lowball glass with amber liquid, elbow resting lightly on the wooden bar counter. Two or three stray hairs displaced by faint air movement, natural unplanned imperfection, not geometrically symmetrical. Mixed artificial light sources — a warm amber pendant lamp overhead creates a soft gold pool across her shoulder. A faint neon bar sign casts a thin pink-magenta rim light along her cheekbone and collarbone. Rows of spirit bottles glow amber on backlit shelving behind. The mood is self-possessed and cool, a quiet confidence in the stillness. Subtle ISO 400 film grain in shadow areas, photographic noise texture not CG render smoothness. Aspect ratio 2:3. No watermark, no text overlay, not cartoon, not digitally painted, not illustration, not anime.
+```
+
+---
+
+### #136 Vs Midjourney V8 1 Prompt Gpt Image
+
+| View 1 | View 2 |
+| --- | --- |
+| <img src="assets/gpt-image-2-x-discussions/vs-midjourney-v8-1-prompt-gpt-image-1.jpg" alt="Vs Midjourney V8 1 Prompt Gpt Image 1" width="220"> | <img src="assets/gpt-image-2-x-discussions/vs-midjourney-v8-1-prompt-gpt-image-2.jpg" alt="Vs Midjourney V8 1 Prompt Gpt Image 2" width="220"> |
+
+- **Author:** [ToroJushiAi](https://x.com/ToroJushiAi)
+- **Source:** [X](https://x.com/ToroJushiAi/status/2053900139731804401)
+- **Published:** May 11, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+A half-body shot of two young people on a crowded nightclub dance floor, authentic daily life photography, natural candid moment. The frame catches them mid-movement — bodies close, the gap between them almost nothing, the kind of distance that only exists in loud rooms. East Asian young woman in her early 20s. Almond-shaped eyes with natural double eyelids, slightly elongated eye corners, heavy with club-night eye makeup — smudged liner, a quiet intensity. Straight refined nose with a delicate bridge. Skin tone fair to light beige (NC10–NC20). Skin subsurface scattering visible under strobe-flash light, specular micro-highlights on bare collarbone and cheekbones, fine foundation powder grain perceptible. She wears a black halter crop top — minimal fabric, bare midriff, bare back. He is a young man in a dark button-up shirt open at the collar, slightly taller, one hand loosely at her waist. Two or three stray hairs of hers displaced by the movement and faint air, natural unplanned imperfection, not geometrically symmetrical. Mixed artificial light sources — warm amber stage light catches her from behind, a vivid electric blue strobe light from above breaks across both faces intermittently. The blurred crowd behind them pulses with silhouette and color. The mood is spontaneous and charged — mid-movement energy, unguarded natural expression, the sensation of a song peaking. Subtle ISO 400 film grain in shadow areas, photographic noise texture not CG render smoothness. Aspect ratio 3:2. No watermark, no text overlay, not cartoon, not digitally painted, not illustration, not anime.
+```
+
+---
+
+### #137 Watercolor Travel Poster Illustration City Name Busy
+
+| View 1 | View 2 |
+| --- | --- |
+| <img src="assets/gpt-image-2-x-discussions/watercolor-travel-poster-illustration-city-name-busy-1.jpg" alt="Watercolor Travel Poster Illustration City Name Busy 1" width="220"> | <img src="assets/gpt-image-2-x-discussions/watercolor-travel-poster-illustration-city-name-busy-2.jpg" alt="Watercolor Travel Poster Illustration City Name Busy 2" width="220"> |
+
+- **Author:** [K](https://x.com/ChillaiKalan__)
+- **Source:** [X](https://x.com/ChillaiKalan__/status/2053670329135034818)
+- **Published:** May 11, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+Watercolor travel poster illustration of (City Name) busy tropical street scene in the Hotel Zone, sunny Caribbean atmosphere, tourists walking through colorful market street, palm trees lining the road, straw roof shops, vibrant hand painted signboards, “Señor Frog’s”, “Coco Bongo”, Mexican souvenir stores, beachwear shops, restaurants and tequila signs, soft watercolor texture, ink sketch outlines, warm pastel palette, blue sky with fluffy clouds, lively vacation mood, highly detailed urban travel art, loose brush strokes, textured paper background, cinematic composition, travel postcard aesthetic, realistic crowd perspective, summer holiday vibe, handcrafted watercolor illustration style, ultra detailed, airy lighting, artistic tourism poster design.
+```
+
+---
+
+### #138 Whimsical Hand Painted Illustration Cute Red Haired
+
+| View 1 | View 2 | View 3 |
+| --- | --- | --- |
+| <img src="assets/gpt-image-2-x-discussions/whimsical-hand-painted-illustration-cute-red-haired-1.jpg" alt="Whimsical Hand Painted Illustration Cute Red Haired 1" width="220"> | <img src="assets/gpt-image-2-x-discussions/whimsical-hand-painted-illustration-cute-red-haired-2.jpg" alt="Whimsical Hand Painted Illustration Cute Red Haired 2" width="220"> | <img src="assets/gpt-image-2-x-discussions/whimsical-hand-painted-illustration-cute-red-haired-3.jpg" alt="Whimsical Hand Painted Illustration Cute Red Haired 3" width="220"> |
+
+- **Author:** [Sairah](https://x.com/Sairah_0)
+- **Source:** [X](https://x.com/Sairah_0/status/2053787013757956370)
+- **Published:** May 11, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+Whimsical hand-painted illustration of a cute red-haired girl with rosy cheeks and blue eyes, wearing a teal sweater decorated with floral and heart patterns, smiling softly while a fluffy cream-colored kitten hangs upside down beside her face with one paw stretched upward. Surrounded by colorful doodle flowers, leaves, hearts, and confetti on a clean white background. Folk art inspired children’s book style, gouache texture, playful brush strokes, pastel yet vibrant colors, cozy and cheerful aesthetic, highly detailed, Scandinavian folk illustration vibe, soft lighting, textured paint effect, storybook charm. Adorable hand-painted illustration of two kittens peeking out from a large teal fabric sling bag held by a person wearing a cream outfit. One kitten is striped brown tabby with golden eyes, the other is cream-colored with blue eyes. Surrounded by colorful floral doodles, hearts, leaves, and playful confetti on a white background. Cute folk art children’s illustration style, gouache paint texture, vibrant pastel palette, cozy whimsical atmosphere, Scandinavian-inspired design, textured brush strokes, storybook aesthetic, highly detailed, soft and charming composition.
+```
+
+---
+
+### #139 Analyse Uploaded Image Preserve Original Subject Composition
+
+| View 1 | View 2 |
+| --- | --- |
+| <img src="assets/gpt-image-2-x-discussions/analyse-uploaded-image-preserve-original-subject-composition-1.jpg" alt="Analyse Uploaded Image Preserve Original Subject Composition 1" width="220"> | <img src="assets/gpt-image-2-x-discussions/analyse-uploaded-image-preserve-original-subject-composition-2.jpg" alt="Analyse Uploaded Image Preserve Original Subject Composition 2" width="220"> |
+
+- **Author:** [simeon-sanai](https://x.com/Naiknelofar788)
+- **Source:** [X](https://x.com/Naiknelofar788/status/2053327048257757258)
+- **Published:** May 10, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+Analyse the uploaded image and preserve the original subject, composition, and lighting. Do not alter the identity or structure of the main subject. Add playful, hand-drawn doodles that interact directly with the subject in the image. The doodles should mimic, follow, or exaggerate the shapes, gestures, or motion present—such as outlining poses, extending limbs, adding motion lines, or creating imaginative elements that “respond” to the subject.
+```
+
+---
+
+### #140 Breathtaking Ultra Cinematic Luxury Portrait Collage Featuring
+
+<img src="assets/gpt-image-2-x-discussions/breathtaking-ultra-cinematic-luxury-portrait-collage-featuring-1.jpg" alt="Breathtaking Ultra Cinematic Luxury Portrait Collage Featuring" width="440">
+
+- **Author:** [Nexora](https://x.com/frametheory058)
+- **Source:** [X](https://x.com/frametheory058/status/2053394886150455565)
+- **Published:** May 10, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+A breathtaking ultra-cinematic luxury portrait collage featuring one extremely handsome male model with the SAME IDENTICAL FACE across all frames, designed to look irresistibly charming, elegant, magnetic, and emotionally addictive. The vibe is a mix of: luxury fashion campaign + dreamy nightlife romance + celebrity editorial + modern masculine elegance + soft seductive charisma. The model has: perfect masculine facial structure, sharp jawline, captivating deep eyes, textured soft black hair, glowing skin, subtle stubble, attractive smile, rich facial symmetry, emotionally warm but mysterious expression, effortlessly charming aura. Create a visually stunning 4:5 vertical collage with layered cinematic frames, ripped paper edges, magazine-style composition, overlapping photos, soft depth transitions, and premium editorial storytelling. Each frame captures a different attractive mood: — confident eye contact in black satin shirt — relaxed smile in luxury cardigan — stylish candid moment with sunglasses — elegant black blazer portrait — soft close-up with warm golden lighting — casual white tank top with athletic physique Fashion styling should feel expensive and irresistible: black satin shirts, luxury knitwear, tailored blazers, minimal jewelry, watch, rings, subtle chains, premium masculine styling. Lighting should be BEAUTIFUL and cinematic: soft warm glow, golden hour tones, luxury hotel lighting, subtle neon reflections, soft shadows, glossy highlights, dreamy atmosphere, realistic skin reflections, cinematic rim lighting, shallow depth of field. Background: luxury penthouse vibes, blurred city skyline, upscale nightlife atmosphere, warm bokeh lights, rainy neon reflections, expensive hotel interiors, modern urban romance aesthetic. Color grading: rich warm skin tones, deep cinematic blacks, amber highlights, champagne gold accents, luxury editorial contrast, Kodak Portra cinematic look, slightly dreamy finish. Graphic design elements: minimal elegant doodles, soft handwritten notes, premium typography, subtle brush strokes, luxury magazine layout, classy cinematic text placement. Main text: “TOO RARE TO CHASE.” Secondary text: “SOME PEOPLE ARE THE VIBE.” Include “@NEXORA” naturally like a luxury signature. The final image should feel: attractive, charming, emotionally magnetic, luxurious, seductive, stylish, celebrity-level beautiful, impossible to ignore on social media. Ultra realistic, masterpiece, high fashion photography, cinematic portraiture, award-winning composition, realistic skin texture, ultra detailed eyes, HDR quality, premium Instagram editorial aesthetic, visually addictive. Negative prompt: bad anatomy, ugly face, extra faces, plastic skin, low quality, distorted hands, cartoon look, blurry details, harsh shadows, cheap fashion, AI artifacts, oversaturated colors, boring composition, text glitches.
+```
+
+---
+
+### #141 Chatgpt Prompt Create Dreamy Vertical Zodiac Inspired
+
+<img src="assets/gpt-image-2-x-discussions/chatgpt-prompt-create-dreamy-vertical-zodiac-inspired-1.jpg" alt="Chatgpt Prompt Create Dreamy Vertical Zodiac Inspired" width="360">
+
+- **Author:** [Meem](https://x.com/mehvishs25)
+- **Source:** [X](https://x.com/mehvishs25/status/2053327310435266632)
+- **Published:** May 10, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+Create a dreamy vertical zodiac-inspired character poster based on the soft emotional world and cozy slice-of-life aesthetic of Yumi’s Cells, reimagined through a strong Taurus personality theme. Keep the subject’s real face completely untouched and natural. Surround the subject with several adorable mini 3D chibi “cell” versions of themselves, glossy, expressive, slightly raw and realistic, with oversized heads and tiny detailed bodies inspired by Korean-style character design. Each mini Taurus cell should embody a different Taurus mood or trait: one hugging the subject’s arm possessively, one wrapped in a fluffy blanket, one calmly reading a book, one sipping warm coffee or tea, one obsessed with desserts or snacks, one lazily scrolling on a phone while lying down, one stubbornly refusing to get up, one sleepy and emotionally unbothered, and one with messy “just woke up” energy. Their expressions should feel playful, comforting, cozy, and emotionally relatable. Include hand-drawn doodle-style elements integrated naturally into the composition — soft sketch outlines around poses, tiny flowers, sparkles, steam swirls from drinks, fluffy cushions, floating Taurus symbols, relaxed motion accents, and whimsical notes that interact with both the subject and the mini cells. The overall design should feel warm, aesthetic, and emotionally intimate with clean layout balance, white sticker-style borders, glossy high-detail 3D chibi rendering, and a cozy Korean editorial poster vibe. Use a harmonious palette of sage green, warm cream, dusty pink, beige, soft brown, and muted earthy tones. Blend luxury-loving comfort energy with calm softness and subtle humor so the Taurus identity is deeply felt throughout the entire artwork.
+```
+
+---
+
+### #142 Chatgpt Prompt Create Minimalist Travel Poster Style
+
+| View 1 | View 2 |
+| --- | --- |
+| <img src="assets/gpt-image-2-x-discussions/chatgpt-prompt-create-minimalist-travel-poster-style-1.jpg" alt="Chatgpt Prompt Create Minimalist Travel Poster Style 1" width="220"> | <img src="assets/gpt-image-2-x-discussions/chatgpt-prompt-create-minimalist-travel-poster-style-2.jpg" alt="Chatgpt Prompt Create Minimalist Travel Poster Style 2" width="220"> |
+
+- **Author:** [Aijaz](https://x.com/iamsofiaijaz)
+- **Source:** [X](https://x.com/iamsofiaijaz/status/2053474337404117220)
+- **Published:** May 10, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+Create a minimalist travel-poster style line art illustration of [CITY NAME], in a vertical poster format. Use clean architectural ink drawing lines with a monochrome palette (black, sepia, or muted red tones) on an off-white background. Feature an iconic landmark of the city centered in the distance, with detailed urban street perspective leading toward it. Include pedestrians crossing the street, cyclists, cars, storefronts, traffic lights, street signs, subway/metro signs, and local cultural details unique to the city. Add realistic building facades with fine line detail and light shading. At the top, place the city name in very large bold modern sans-serif typography. At the bottom, add the country name and native-language text in a minimalist layout. Keep the composition symmetrical and balanced like a premium vintage travel poster mixed with modern Japanese editorial design. Style keywords: ultra detailed line art, architectural sketch, urban perspective drawing, clean vector ink illustration, travel poster aesthetic, minimal monochrome, cinematic street scene, soft beige paper texture, highly detailed cityscape, contemporary poster design, elegant typography, Muji-style minimalism.
+```
+
+---
+
+### #143 Chatgpt Prompt Create Ultra Detailed Cinematic Anime
+
+| View 1 | View 2 |
+| --- | --- |
+| <img src="assets/gpt-image-2-x-discussions/chatgpt-prompt-create-ultra-detailed-cinematic-anime-1.jpg" alt="Chatgpt Prompt Create Ultra Detailed Cinematic Anime 1" width="220"> | <img src="assets/gpt-image-2-x-discussions/chatgpt-prompt-create-ultra-detailed-cinematic-anime-2.jpg" alt="Chatgpt Prompt Create Ultra Detailed Cinematic Anime 2" width="220"> |
+
+- **Author:** [Anissa](https://x.com/SimplyAnnisa)
+- **Source:** [X](https://x.com/SimplyAnnisa/status/2053338653230068166)
+- **Published:** May 10, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+Create an ultra-detailed cinematic anime illustration in the style of a high-budget modern Japanese anime film. A beautiful young woman stands on a rainy neon-lit Tokyo street at night, wearing an oversized black hoodie with subtle glowing blue patterns, loose cargo pants, and stylish sneakers. Her long wet hair flows naturally in the wind, with reflective neon highlights on her face and clothes. The atmosphere feels emotional, mysterious, and futuristic. Surround the environment with holographic billboards, glowing shop signs, blurred traffic lights, rainy reflections on the street, drifting fog, and soft volumetric lighting. Add dynamic anime-style motion blur, dramatic perspective, realistic rain physics, and highly expressive cinematic eyes. Color palette: neon blue, purple, pink, cyan, and soft white glow. Style inspired by Makoto Shinkai + Cyberpunk anime aesthetics + premium anime movie quality. Camera angle: low-angle cinematic shot with shallow depth of field and strong foreground/background separation. Ultra-sharp details, anime realism, emotional storytelling composition, 8K quality, masterpiece anime artwork, no text, no watermark.
+```
+
+---
+
+### #144 Chatgpt Prompt Generate Clean Digital Illustration Full
+
+| View 1 | View 2 | View 3 |
+| --- | --- | --- |
+| <img src="assets/gpt-image-2-x-discussions/chatgpt-prompt-generate-clean-digital-illustration-full-1.jpg" alt="Chatgpt Prompt Generate Clean Digital Illustration Full 1" width="220"> | <img src="assets/gpt-image-2-x-discussions/chatgpt-prompt-generate-clean-digital-illustration-full-2.jpg" alt="Chatgpt Prompt Generate Clean Digital Illustration Full 2" width="220"> | <img src="assets/gpt-image-2-x-discussions/chatgpt-prompt-generate-clean-digital-illustration-full-3.jpg" alt="Chatgpt Prompt Generate Clean Digital Illustration Full 3" width="220"> |
+| <img src="assets/gpt-image-2-x-discussions/chatgpt-prompt-generate-clean-digital-illustration-full-4.jpg" alt="Chatgpt Prompt Generate Clean Digital Illustration Full 4" width="220"> |   |   |
+
+- **Author:** [Maverick | AI](https://x.com/RizwanAly07)
+- **Source:** [X](https://x.com/RizwanAly07/status/2053482361522655286)
+- **Published:** May 10, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+Generate a clean, digital illustration of a full-art Pokémon TCG card design, viewed as a flat, scan-like digital asset (not a photo of a physical object). Transform the person in the uploaded photo into an anime-style Pokémon Trainer, maintaining their likeness. Pair them in a dynamic action pose alongside a [POKEMON NAME]. The background should be intense elemental energy matching the Pokémon’s type… (cont)
+```
+
+---
+
+### #145 Chatgpt Prompt High Fashion Y2K Inspired Editorial
+
+| View 1 | View 2 | View 3 |
+| --- | --- | --- |
+| <img src="assets/gpt-image-2-x-discussions/chatgpt-prompt-high-fashion-y2k-inspired-editorial-1.jpg" alt="Chatgpt Prompt High Fashion Y2K Inspired Editorial 1" width="220"> | <img src="assets/gpt-image-2-x-discussions/chatgpt-prompt-high-fashion-y2k-inspired-editorial-2.jpg" alt="Chatgpt Prompt High Fashion Y2K Inspired Editorial 2" width="220"> | <img src="assets/gpt-image-2-x-discussions/chatgpt-prompt-high-fashion-y2k-inspired-editorial-3.jpg" alt="Chatgpt Prompt High Fashion Y2K Inspired Editorial 3" width="220"> |
+| <img src="assets/gpt-image-2-x-discussions/chatgpt-prompt-high-fashion-y2k-inspired-editorial-4.jpg" alt="Chatgpt Prompt High Fashion Y2K Inspired Editorial 4" width="220"> |   |   |
+
+- **Author:** [Johnn](https://x.com/john_my07)
+- **Source:** [X](https://x.com/john_my07/status/2053406367621497187)
+- **Published:** May 10, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+High-fashion Y2K-inspired editorial artwork featuring a stylish young East Asian woman standing confidently at the center of the composition. She has luminous dewy skin, subtle glam makeup, and flowing dark hair with airy see-through bangs. Outfit styled with modern Korean street-fashion aesthetics and layered trendy accessories. The background is packed with bold experimental typography, colorful magazine-inspired graphics, retro pop visuals, chrome accents, playful icons, stickers, hearts, stars, speech bubbles, UI overlays, and barcode elements. Design feels like a nostalgic early-2000s fashion magazine cover blended with contemporary K-style campaign visuals. Include scattered Japanese and Korean-inspired text details, dynamic layered compositions, vibrant commercial poster energy, crisp studio flash lighting, strong contrast, editorial photography realism fused with graphic design aesthetics, highly detailed textures, razor-sharp focus, luxury print-quality finish, visually immersive, ultra-premium fashion campaign look, cinematic composition, 8K resolution.
+```
+
+---
+
+### #146 Cinematic Portrait Man Picture Preserve 100 Facial
+
+<img src="assets/gpt-image-2-x-discussions/cinematic-portrait-man-picture-preserve-100-facial-1.jpg" alt="Cinematic Portrait Man Picture Preserve 100 Facial" width="360">
+
+- **Author:** [Harboris](https://x.com/harboriis)
+- **Source:** [X](https://x.com/harboriis/status/2053301168026050805)
+- **Published:** May 10, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+Cinematic portrait of the man in the picture (preserve 100% facial details of this man), vintage classroom. The camera is shot from a distance, with a small section of the chair's back visible in front, as if the photographer was taking the portrait discreetly or in a quiet moment. Soft, gol-den-yellow lighting reflects from a small window or gap in the right wall, forming diagonal lines of light that fall directly on the man's face, creating a dramatic and emotional contrast. The man sits alone in a chair, his feet resting on the desk, with a relaxed and cool expression, as if lost in thought.....
+```
+
+---
+
+### #147 Create Crisp Clean Infographic Storyboard Poster Croissant
+
+<img src="assets/gpt-image-2-x-discussions/create-crisp-clean-infographic-storyboard-poster-croissant-1.jpg" alt="Create Crisp Clean Infographic Storyboard Poster Croissant" width="620">
+
+- **Author:** [TechieSA](https://x.com/TechieBySA)
+- **Source:** [X](https://x.com/TechieBySA/status/2053523784481554759)
+- **Published:** May 10, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+Create a crisp, clean infographic storyboard poster for THE CROISSANT BAKER. Wide 16:9 layout, white background, black borders, bold black typography, premium Pixar 3D stylized rendering, bright vivid colors — warm golden yellows, rich buttery creams, flaky browns, soft pastry whites, warm French bakery morning light. Top header: THE CROISSANT BAKER TOTAL VIDEO TIME: 12 SECONDS 8 SHOTS · WARM · FLAKY · IRRESISTIBLE Legend icons: ACTION, HEAT, TIME HINT, INGREDIENT Thin warm golden accent line running full width beneath header Same Pixar-style young French male baker throughout: white baker's jacket, flour-dusted hands, warm authentic French boulangerie setting, marble countertop, warm morning light streaming through windows, bread racks in background. Bright, warm, delicious. Every panel a completely different composition and color. 8 panels: THE OPENER — Wide shot of baker arriving at the boulangerie before dawn, tying apron, switching on the warm kitchen lights, marble counter visible, bread racks behind, flour dusting the air, full world established, bright and cinematic THE BUTTER BLOCK — Baker slams a massive cold block of European butter onto the marble counter with both hands, dramatic impact, flour cloud puffing up, close-up on hands, this is the bones moment — the start of everything THE LAMINATION — Baker folding the dough over the butter block precisely, rolling pin pressing down hard, layers building, side angle shot showing the beautiful layering beginning, confident and skilled THE ROLL — Dough rolled out into a large thin sheet, baker leaning into the rolling pin with full body weight, marble counter, flour dusting everywhere, wide shot showing the scale of the dough THE SHAPE — Triangles cut from the dough, baker rolling each one from the wide end into a tight crescent, hands moving fast and confident, close-up on the shaping, beautiful and precise THE EGG WASH — Baker brushing golden egg wash over each shaped croissant with a pastry brush, each one glistening beautifully, close-up overhead angle, warm golden color, stunning composition THE OVEN — Croissants slid into the blazing hot oven on a tray, oven door closed, through the oven glass croissants visibly puffing and turning deep golden, layers separating dramatically, warm orange glow THE TEAR — Baker pulls a perfect golden croissant from the rack, holds it up, tears it open slowly revealing hundreds of impossibly flaky buttery layers inside, steam escaping, butter glistening — this is the cheese pull moment, the hero shot of the entire video Footer: VIDEO FLOW: 8 shots × 1.5s = 12 seconds. Butter block to the tear. CAMERA TIPS: wide on opener, close-up on butter slam and shaping, side angle on lamination, overhead on egg wash, oven glass for panel 7, extreme close-up on the tear reveal LIGHT & STYLE: warm golden French bakery morning light, buttery cream tones, flour dust in the air, bright vivid Pixar colors, shallow depth of field on close-ups BAKER NOTES: one baker, one perfect croissant, one irresistible tear. The lamination layers and the final tear are everything — make them stunning.
+```
+
+---
+
+### #148 Create Dark Cinematic Thriller Film Still East
+
+<img src="assets/gpt-image-2-x-discussions/create-dark-cinematic-thriller-film-still-east-1.jpg" alt="Create Dark Cinematic Thriller Film Still East" width="620">
+
+- **Author:** [BMX](https://x.com/bmx_ai13)
+- **Source:** [X](https://x.com/bmx_ai13/status/2053456016159740107)
+- **Published:** May 10, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+Create a dark cinematic thriller film still of an East Asian man hiding in a narrow shadowy space beside wooden blinds or shutters. He is partially hidden in darkness, wearing a white shirt with a loosened dark tie, his face tense and alert. Thin strips of warm light pass through the blinds, cutting across his face and body, revealing only his eyes, cheekbones, and part of his anxious expression. His mouth is slightly open as if he is breathing quietly or listening for danger nearby. The scene should feel claustrophobic, suspenseful, and intimate, with deep black shadows surrounding him. The wooden slats create strong horizontal shadow patterns across the frame. Use low-key lighting, high contrast, warm golden highlights mixed with deep darkness, realistic facial detail, cinematic film grain, shallow depth of field, anamorphic widescreen composition, tense psychological thriller atmosphere, no text, no logo.
+```
+
+---
+
+### #149 Create Epic Cinematic Landscape Shot Traditional East
+
+<img src="assets/gpt-image-2-x-discussions/create-epic-cinematic-landscape-shot-traditional-east-1.jpg" alt="Create Epic Cinematic Landscape Shot Traditional East" width="620">
+
+- **Author:** [BMX](https://x.com/bmx_ai13)
+- **Source:** [X](https://x.com/bmx_ai13/status/2053512135993385454)
+- **Published:** May 10, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+Create an epic cinematic landscape shot of a traditional East Asian temple built into the side of a steep rocky cliff, overlooking a calm wide lake and distant misty mountains. The temple has dark tiled roofs, red wooden pillars, green decorative details, and a long elevated balcony extending along the cliff edge. Dense green forest surrounds the temple, with climbing vines covering parts of the rock wall. A narrow stone path leads toward the building, where tiny human figures or monks can be seen walking, emphasizing the massive scale of the landscape. The composition should be wide and peaceful, with the temple placed on the left side of the frame and the lake and mountains stretching far into the distance on the right. Use soft natural daylight, pale blue-green atmospheric haze, realistic textures, calm water reflections, muted cinematic color grading, subtle film grain, documentary level realism, grand establishing shot, anamorphic widescreen frame, serene mysterious mood, no text, no logo. Make the aspect ratio 16:9
+```
+
+---
+
+### #150 Create Full Page Colored Manga Illustration Based
+
+<img src="assets/gpt-image-2-x-discussions/create-full-page-colored-manga-illustration-based-1.jpg" alt="Create Full Page Colored Manga Illustration Based" width="360">
+
+- **Author:** [PhotoGPT](https://x.com/itsphotogptai)
+- **Source:** [X](https://x.com/itsphotogptai/status/2053319200425627711)
+- **Published:** May 10, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+Create a full-page colored manga illustration based on the person in the reference photo. Use authentic manga page composition with 5–7 dynamic connected panels on a single page. Include cinematic storytelling, dramatic perspective, expressive emotions, dynamic poses, speed lines, impact frames, close-up shots, and intense visual flow.Add English comic-style sound effects, handwritten dialogue bubbles, ink splatter strokes, halftone textures, rough comic sketch lines, and graffiti-inspired brushwork. Blend vibrant colors with manga-style shading and strong contrast. Emphasize the character’s personality and aura with symbolic visual elements and atmospheric energy effects. Highly detailed, emotional, stylish, energetic, professional manga aesthetic with clean white negative space mixed with chaotic ink texture Hand-drawn look, free-flowing lines, immersive composition, high quality. Aspect ratio 9:16 HD.
+```
+
+---
+
+### #151 Create High End Modern Advertising Poster Portrait
+
+| View 1 | View 2 | View 3 |
+| --- | --- | --- |
+| <img src="assets/gpt-image-2-x-discussions/create-high-end-modern-advertising-poster-portrait-1.jpg" alt="Create High End Modern Advertising Poster Portrait 1" width="220"> | <img src="assets/gpt-image-2-x-discussions/create-high-end-modern-advertising-poster-portrait-2.jpg" alt="Create High End Modern Advertising Poster Portrait 2" width="220"> | <img src="assets/gpt-image-2-x-discussions/create-high-end-modern-advertising-poster-portrait-3.jpg" alt="Create High End Modern Advertising Poster Portrait 3" width="220"> |
+| <img src="assets/gpt-image-2-x-discussions/create-high-end-modern-advertising-poster-portrait-4.jpg" alt="Create High End Modern Advertising Poster Portrait 4" width="220"> |   |   |
+
+- **Author:** [K](https://x.com/ChillaiKalan__)
+- **Source:** [X](https://x.com/ChillaiKalan__/status/2053496301896269996)
+- **Published:** May 10, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+Create a high-end modern advertising poster in portrait format for the attached brand (use the uploaded brand/logo reference as the main brand identity reference). The overall poster design must strongly reflect the visual identity, atmosphere, color palette, and aesthetic character of the brand while still looking fresh, modern, trendy, and premium. Add decorative ornaments, graphic elements, textures, lighting effects, and stylish visual accents that match the brand’s theme so the poster feels visually rich, dynamic, and professionally designed instead of plain or generic. Humans really invented “minimal effort posters” and expected people to care. Fascinating species. The poster should feature a fashionable model with a completely different pose and composition from the photo reference. Avoid stiff, flat, awkward, or overly posed body language. The model’s expression and posture must feel natural, expressive, confident, elegant, and full of energy, similar to international fashion advertisement campaigns or luxury lifestyle editorials. The pose should feel alive and cinematic, with natural movement and body positioning that creates a premium advertising look. The outfit must be modern casual fashion with a stylish contemporary aesthetic. Use layered fashion styling, interesting color combinations, modern cuts, fashionable textures, and varied clothing details so the wardrobe does not look repetitive, plain, or monotonous. The styling should feel trendy, visually attractive, youthful, and premium while still matching the identity of the brand. The advertising poster must also include compelling promotional information related to the brand, including short marketing copy, catchy taglines, persuasive call-to-action text, and visually appealing promotional typography that encourages people to become interested in using the brand. Every typography element in the poster must use eye-catching modern typography styles with strong visual hierarchy. Avoid plain, default, boring, or generic fonts. The text composition should feel professional, stylish, balanced, and integrated naturally into the poster layout. The overall composition should feel modern, luxurious, visually impactful, and social-media-ready, with strong commercial advertising quality similar to premium international brand campaigns. Make the visual layout dynamic and engaging with balanced spacing, creative composition, depth, lighting, and professional editorial aesthetics. Avoid mediocre, empty, outdated, or overly standard poster designs. Ultra-detailed, highly polished, cinematic commercial advertising style, realistic lighting, premium color grading, modern fashion campaign aesthetic, sharp focus, professional branding design, high visual contrast, rich details, and ultra high resolution 8K quality.
+```
+
+---
+
+### #152 Create Hyper Detailed Luxury Advertising Poster Cinematic
+
+| View 1 | View 2 | View 3 |
+| --- | --- | --- |
+| <img src="assets/gpt-image-2-x-discussions/create-hyper-detailed-luxury-advertising-poster-cinematic-1.jpg" alt="Create Hyper Detailed Luxury Advertising Poster Cinematic 1" width="220"> | <img src="assets/gpt-image-2-x-discussions/create-hyper-detailed-luxury-advertising-poster-cinematic-2.jpg" alt="Create Hyper Detailed Luxury Advertising Poster Cinematic 2" width="220"> | <img src="assets/gpt-image-2-x-discussions/create-hyper-detailed-luxury-advertising-poster-cinematic-3.jpg" alt="Create Hyper Detailed Luxury Advertising Poster Cinematic 3" width="220"> |
+| <img src="assets/gpt-image-2-x-discussions/create-hyper-detailed-luxury-advertising-poster-cinematic-4.jpg" alt="Create Hyper Detailed Luxury Advertising Poster Cinematic 4" width="220"> |   |   |
+
+- **Author:** [K](https://x.com/ChillaiKalan__)
+- **Source:** [X](https://x.com/ChillaiKalan__/status/2053310109678535000)
+- **Published:** May 10, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+Create a hyper-detailed luxury advertising poster in a cinematic miniature-world style. A gigantic royal diamond necklace with intricate gold filigree and massive ruby gemstones stands in the center like an architectural monument. Surround the necklace with a futuristic miniature city built around and inside the jewelry piece, including skyscrapers, elevated highways, bridges, spiral staircases, tiny human figures, luxury billboards, drones, helicopters, and cinematic urban activity. Use a deep crimson red monochrome background with gold and ruby accents. Add premium fashion-ad aesthetics, ultra-realistic textures, glossy reflections, dramatic studio lighting, depth of field, tilt-shift miniature effect, and high-end commercial composition. Include bold elegant typography at the top saying: “EMBRACE THE EXTRAORDINARY”. Style inspired by luxury jewelry campaigns, surreal city-building concepts, and premium 3D advertising renders. Ultra realistic, 8K, octane render, sharp focus, highly detailed, cinematic shadows, symmetrical composition. 2. McDonald’s Giant Burger City Poster Create a cinematic fast-food advertising poster featuring a gigantic double cheeseburger transformed into a futuristic urban landmark. The burger towers above a miniature modern city with spiral staircases wrapping around it, observation decks, elevated walkways, tiny people exploring the structure, helicopters flying nearby, drones filming the burger, and busy streets below with cars and crowds. The burger should look ultra realistic with juicy beef patties, melted cheese, lettuce, pickles, sesame seed buns, and glossy textures. Use a bold vibrant red background with black and golden city accents inspired by premium McDonald’s branding. Add dramatic commercial lighting, realistic shadows, tilt-shift miniature photography effect, hyper-detailed architecture, and clean advertising composition. Include bold white typography at the top saying: “GIGANTIC FLAVOR. NOW WITHIN REACH.” Ultra realistic 3D render, octane render, cinematic product photography, luxury commercial design, 8K resolution. 3. KFC Fried Chicken Monument Poster Create a surreal global advertising campaign poster featuring an enormous crispy fried chicken drumstick designed as a monumental skyscraper in the center of a miniature futuristic city. The drumstick should have ultra-detailed crunchy golden textures and towering proportions. Add spiral staircases, elevated glass walkways, observation platforms, drones, helicopters, photographers, film crews, tiny crowds, delivery trucks, and KFC-inspired city buildings surrounding the structure. Use a vivid red monochromatic background with cinematic commercial lighting and dramatic shadows. The composition should feel like a global campaign reveal with realistic miniature-world aesthetics, tilt-shift depth of field, glossy textures, and premium 3D rendering. Include bold typography at the top saying: “THE TASTE THAT RULED THE WORLD”. Ultra detailed, octane render, realistic food textures, cinematic advertising design, 8K, symmetrical layout, premium brand campaign aesthetic. 4. Apple iPhone Monument Poster Create a futuristic Apple-inspired advertising poster featuring a gigantic orange iPhone standing vertically like an iconic architectural skyscraper in the middle of a miniature smart city. Surround the phone with elevated bridges, spiral staircases, floating walkways, observation decks, tiny realistic human figures, drones, helicopters, photographers, vehicles, and modern buildings displaying glowing Apple-style branding. Use a vibrant monochromatic orange background with premium minimalist aesthetics and cinematic studio lighting. The iPhone should have ultra-realistic metallic edges, glossy reflections, premium camera detailing, and elegant industrial design
+```
+
+---
+
+### #153 Create Minimalist Ultra High Resolution Travel Poster
+
+| View 1 | View 2 | View 3 |
+| --- | --- | --- |
+| <img src="assets/gpt-image-2-x-discussions/create-minimalist-ultra-high-resolution-travel-poster-1.jpg" alt="Create Minimalist Ultra High Resolution Travel Poster 1" width="220"> | <img src="assets/gpt-image-2-x-discussions/create-minimalist-ultra-high-resolution-travel-poster-2.jpg" alt="Create Minimalist Ultra High Resolution Travel Poster 2" width="220"> | <img src="assets/gpt-image-2-x-discussions/create-minimalist-ultra-high-resolution-travel-poster-3.jpg" alt="Create Minimalist Ultra High Resolution Travel Poster 3" width="220"> |
+| <img src="assets/gpt-image-2-x-discussions/create-minimalist-ultra-high-resolution-travel-poster-4.jpg" alt="Create Minimalist Ultra High Resolution Travel Poster 4" width="220"> |   |   |
+
+- **Author:** [Shore Lyn](https://x.com/Shorelyn_)
+- **Source:** [X](https://x.com/Shorelyn_/status/2053317557747351783)
+- **Published:** May 10, 2026
+- **Languages:** zh, en
+
+**Prompt:**
+
+```text
+Create a minimalist ultra-high-resolution travel poster in line-art style for TOKYO, portraying the city as a stylish everyday urban scene rather than a tourist postcard. MAIN COMPOSITION: Central composition features Tokyo’s most iconic everyday street scene, intersection, alleyway, tram route, or pedestrian crossing. Foreground includes local residents, commuters, cyclists, travelers, shoppers, students, and café visitors. People should naturally reflect Tokyo street fashion, local lifestyle, and modern urban culture. Background filled with authentic Japanese signage, cafés, ramen shops, convenience stores, transport signs, storefronts, vending machines, and architectural details. Landmarks should blend subtly into daily life rather than dominate the composition. Use authentic Japanese typography and culturally recognizable visual elements. Large centered title at the top: “TOKYO” Subtitle at the bottom in Japanese: “日本” or “東京” STYLE: Ultra-clean vector illustration Swiss modernist travel poster aesthetic Minimalist line-art Monoline drawing Mid-century editorial illustration style Architectural illustration Japanese graphic poster design Crisp geometric perspective Extremely clean negative space Premium travel-brand aesthetic LINE STYLE: Monochrome line illustration only Thin, highly precise lines Minimal fill areas Intricate city-map-level detailing Rhythmic arrangement of signs, buildings, windows, cables, and street objects Visually dense yet highly organized composition COLOR SYSTEM — VERY IMPORTANT: Use only ONE primary ink color + ONE background color Automatically select the color pairing that best represents Tokyo’s atmosphere Monochrome silkscreen poster aesthetic No rainbow palettes No excessive neon Color should reflect Tokyo’s architecture, nightlife, urban energy, and cultural identity Recommended palette for Tokyo: Bright Japanese red ink on warm ivory background COMPOSITION: Vertical poster layout Frontal street-level perspective Pedestrians naturally crossing streets and moving through the scene Balanced urban rhythm and visual flow Should feel like a premium city-brand campaign poster MOOD: Stylish urban life Calm yet lively atmosphere High-end travel magazine cover aesthetic Timeless city identity Premium tourism campaign visuals Minimalist yet highly detailed TEXT QUALITY — EXTREMELY IMPORTANT: All typography must be clean, readable, and professionally designed No random symbols No broken or distorted letters Japanese signage must appear authentic and natural High-end editorial typography layout
+```
+
+---
+
+### #154 Create Premium Editorial Travel Poster Illustration Destination
+
+| View 1 | View 2 | View 3 |
+| --- | --- | --- |
+| <img src="assets/gpt-image-2-x-discussions/create-premium-editorial-travel-poster-illustration-destination-1.jpg" alt="Create Premium Editorial Travel Poster Illustration Destination 1" width="220"> | <img src="assets/gpt-image-2-x-discussions/create-premium-editorial-travel-poster-illustration-destination-2.jpg" alt="Create Premium Editorial Travel Poster Illustration Destination 2" width="220"> | <img src="assets/gpt-image-2-x-discussions/create-premium-editorial-travel-poster-illustration-destination-3.jpg" alt="Create Premium Editorial Travel Poster Illustration Destination 3" width="220"> |
+| <img src="assets/gpt-image-2-x-discussions/create-premium-editorial-travel-poster-illustration-destination-4.jpg" alt="Create Premium Editorial Travel Poster Illustration Destination 4" width="220"> |   |   |
+
+- **Author:** [Saul Goodman](https://x.com/Goodmanprotocol)
+- **Source:** [X](https://x.com/Goodmanprotocol/status/2053347075648278737)
+- **Published:** May 10, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+Create a premium editorial travel poster illustration of [DESTINATION]. Style: flat vector illustration, ultra clean minimalism, mid-century modern aesthetic, editorial travel poster style (Scandinavian design inspired), no photorealism, no textures, no noise, no gradients Composition: vertical 4:5 poster layout, foreground: calm waterfront / road / natural edge midground: colorful local houses or buildings with clean geometric shapes background: iconic natural landscape or mountain of [DESTINATION] add 1–2 landmark structures (church, tower, bridge, etc.) subtly Architecture: simplified geometric buildings, clean edges, flat colors, slightly varied roof colors (harmonious palette, not random) Color palette: soft, cohesive, location-inspired colors pastel tones + muted contrast bright but not saturated (example: sky blue, coral, mustard, navy, soft green) Lighting: bright daylight, soft shadows, clean and fresh atmosphere Typography: add text at bottom center: "[DESTINATION]" (large, modern sans-serif, spaced letters) "[COUNTRY]" (small subtitle below) Mood: calm, clean, premium, slightly dreamy travel magazine feel Quality: ultra clean edges, perfect alignment, no distortion, high resolution, print-ready
+```
+
+---
+
+### #155 Create Ultra Premium 4 5 Cinematic Poster
+
+<img src="assets/gpt-image-2-x-discussions/create-ultra-premium-4-5-cinematic-poster-1.jpg" alt="Create Ultra Premium 4 5 Cinematic Poster" width="440">
+
+- **Author:** [Amy G](https://x.com/amynys)
+- **Source:** [X](https://x.com/amynys/status/2053460049444352066)
+- **Published:** May 10, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+Create an ultra-premium 4:5 cinematic poster inspired by Yumi’s Cells, blending cozy Korean slice-of-life storytelling with trendy zodiac-core aesthetics. Keep the real subject as the clear center focus with natural skin texture, authentic facial features, and realistic identity preserved — no over-editing or face distortion. Subtly enhance the mood with softer eyes, a relaxed gaze, and warm “main character” energy. Surround the subject with multiple tiny 3D chibi “cells” based on her, designed like glossy Korean collectible figures with oversized heads, expressive emotions, cinematic lighting, jelly-like reflections, and adorable chaotic energy. Each mini cell should represent a different emotional state: clingy, sleepy, dramatic, overthinking, jealous, chaotic, exhausted, romantic, existential, confident, crying, dancing, panicking, scrolling on phone, sipping iced coffee, etc — like emotions fighting for control of her personality. Make the zodiac identity dominate the scene using glowing zodiac symbols, constellation maps, horoscope doodles, celestial sparkles, galaxy textures, floating astrology icons, handwritten notes, and dreamy cosmic particles matching the Pisces aura. Add stylish English editorial typography like: “Inside The Mind of a Pisces”, “Certified Dreamy Chaos”, “Emotionally Offline”, “Main Character Fantasy Activated”, integrated naturally into the composition. Include playful doodles, sticker outlines, arrows, stars, motion trails, sparkles, handwritten comments, and Korean webtoon-style reaction effects interacting with both the subject and mini cells. Visual style: dreamy Korean webtoon aesthetic, luxury K-drama poster composition, warm ambient daylight, soft pastel + creamy neutral palette, subtle golden glow, layered scrapbook textures, cozy blurred room background, emotional visual clutter, cinematic depth, aesthetic film grain, organized chaos, Pinterest/TikTok viral energy, and a polished editorial finish.
+```
+
+---
+
+### #156 Cute Faceless Girl Illustration Modern Flat Cartoon
+
+| View 1 | View 2 |
+| --- | --- |
+| <img src="assets/gpt-image-2-x-discussions/cute-faceless-girl-illustration-modern-flat-cartoon-1.jpg" alt="Cute Faceless Girl Illustration Modern Flat Cartoon 1" width="220"> | <img src="assets/gpt-image-2-x-discussions/cute-faceless-girl-illustration-modern-flat-cartoon-2.jpg" alt="Cute Faceless Girl Illustration Modern Flat Cartoon 2" width="220"> |
+
+- **Author:** [Sairah](https://x.com/Sairah_0)
+- **Source:** [X](https://x.com/Sairah_0/status/2053456533162447355)
+- **Published:** May 10, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+Cute faceless girl illustration in modern flat cartoon style, brown messy bun hairstyle with loose bangs, wearing a pink blazer over a black turtleneck, holding a smartphone for a mirror selfie, minimal facial details, colorful doodle flowers, hearts, stars and abstract squiggles around her, soft pastel palette, clean white background, aesthetic feminine digital art, playful hand-drawn style, cozy and trendy vibe, high detail, vibrant colors, Pinterest-style illustration. Cute aesthetic café breakfast illustration in colorful flat cartoon style, two iced coffee drinks with whipped cream on a tray, croissants, cheesecake slice with jam, Starbucks-inspired cups, decorative plants and abstract wall art in background, surrounded by doodle hearts, flowers and stars, pastel color palette, playful hand-drawn digital art, cozy café vibe, clean white background, vibrant modern illustration, Pinterest-style aesthetic, soft textures and cheerful composition.
+```
+
+---
+
+### #157 Cute Romantic Japanese Anime Illustration Young Couple
+
+<img src="assets/gpt-image-2-x-discussions/cute-romantic-japanese-anime-illustration-young-couple-1.jpg" alt="Cute Romantic Japanese Anime Illustration Young Couple" width="440">
+
+- **Author:** [Synthia](https://x.com/AIwithSynthia)
+- **Source:** [X](https://x.com/AIwithSynthia/status/2053300878862639295)
+- **Published:** May 10, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+Cute romantic Japanese anime illustration of a young couple kissing on a traditional Kyoto-style street during golden hour, cozy spring atmosphere, detailed wooden Japanese shops with authentic Japanese kanji signs and lanterns, sakura cherry blossom trees glowing in sunset light, warm cinematic lighting, cobblestone pathway, countryside mountains in the background, vibrant flower pots, pastel sky, nostalgic slice-of-life anime aesthetic. The girl wears a soft pink floral dress with long brown hair and tiny sakura hairpins, while the boy wears a light blue oversized shirt and beige pants, holding her gently in a romantic pose. Traditional storefronts feature handwritten Japanese text, ramen shop banners, tea house signs, candy shop menus, glowing lanterns with kanji, vending machines, and small street decorations for an authentic Japan vibe. Highly detailed environment, Studio Ghibli-inspired textures, Makoto Shinkai cinematic lighting, dreamy watercolor anime style, soft glowing particles, romantic emotional atmosphere, ultra detailed foliage and architecture, hand-painted anime illustration, wholesome love story aesthetic, vibrant warm tones, storybook composition, vertical artwork.m the Japan
+```
+
+---
+
+### #158 Detailed Watercolor Travel Poster Lively City Street
+
+| View 1 | View 2 | View 3 |
+| --- | --- | --- |
+| <img src="assets/gpt-image-2-x-discussions/detailed-watercolor-travel-poster-lively-city-street-1.jpg" alt="Detailed Watercolor Travel Poster Lively City Street 1" width="220"> | <img src="assets/gpt-image-2-x-discussions/detailed-watercolor-travel-poster-lively-city-street-2.jpg" alt="Detailed Watercolor Travel Poster Lively City Street 2" width="220"> | <img src="assets/gpt-image-2-x-discussions/detailed-watercolor-travel-poster-lively-city-street-3.jpg" alt="Detailed Watercolor Travel Poster Lively City Street 3" width="220"> |
+| <img src="assets/gpt-image-2-x-discussions/detailed-watercolor-travel-poster-lively-city-street-4.jpg" alt="Detailed Watercolor Travel Poster Lively City Street 4" width="220"> |   |   |
+
+- **Author:** [Taaruk](https://x.com/Taaruk_)
+- **Source:** [X](https://x.com/Taaruk_/status/2053495454764282108)
+- **Published:** May 10, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+A detailed watercolor travel poster of a lively city street, hand-painted urban sketch style, soft ink outlines, watercolor splashes, architectural detail, fashionable pedestrians walking through a busy avenue, cozy cafés and local shops, cinematic perspective, warm natural lighting, elegant travel magazine composition, large stylish city name typography at the top left, subtitle in handwritten script, subtle paper texture, atmospheric depth, realistic urban life, pastel earth tones, loose brush strokes, travel journal aesthetic, highly detailed, artistic tourism poster, European/Japanese street illustration vibe, white margin layout, premium editorial design
+```
+
+---
+
+### #159 Editorial Eyewear Advertisement Surreal Proportions Enormous Futuristic
+
+<img src="assets/gpt-image-2-x-discussions/editorial-eyewear-advertisement-surreal-proportions-enormous-futuristic-1.jpg" alt="Editorial Eyewear Advertisement Surreal Proportions Enormous Futuristic" width="540">
+
+- **Author:** [Cherry 2.O](https://x.com/Mind_Boticni)
+- **Source:** [X](https://x.com/Mind_Boticni/status/2053324477396853109)
+- **Published:** May 10, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+Editorial eyewear advertisement with surreal proportions, enormous futuristic shades acting like modern furniture, fashionable model standing inside the frame structure creatively, zoom in , cool sky-blue gradient studio setup, reflective acrylic floor, luxury campaign aesthetic inspired by premium fashion magazines, sleek minimalist composition, cinematic lighting, ultra-detailed visual design, square 1:1
+```
+
+---
+
+### #160 Fresh Fruit Food Item Dropping Onto Surface
+
+<img src="assets/gpt-image-2-x-discussions/fresh-fruit-food-item-dropping-onto-surface-1.jpg" alt="Fresh Fruit Food Item Dropping Onto Surface" width="540">
+
+- **Author:** [SPEEDYAI](https://x.com/SPEEDAI07)
+- **Source:** [X](https://x.com/SPEEDAI07/status/2053340950513254750)
+- **Published:** May 10, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+A fresh [fruit/food item] dropping onto a surface, creating a subtle splash or bounce effect, particles and juice droplets suspended mid-air, vibrant color contrast, studio lighting, high-speed capture, crisp focus, minimal background.
+```
+
+---
+
+### #161 Front Facing Medium Close Up Webcam Live
+
+<img src="assets/gpt-image-2-x-discussions/front-facing-medium-close-up-webcam-live-1.jpg" alt="Front Facing Medium Close Up Webcam Live" width="620">
+
+- **Author:** [Eesha](https://x.com/MissDelulu9)
+- **Source:** [X](https://x.com/MissDelulu9/status/2053478856066257172)
+- **Published:** May 10, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+A front-facing medium close-up webcam/live-streaming shot of a gamer girl seated at a cozy bedroom desk, bathed in soft purple and blue neon lighting. The scene carries a dreamy, cool-toned ambiance with blended lavender and deep navy hues, while a gentle glow from the screen subtly illuminates her face. She has long, wavy black hair with striking silver/white streaked bangs, softly framing her face with light, wispy strands. She wears a stylish cat-ear gaming headset with an attached microphone. Her makeup is soft yet eye-catching: large, glossy eyes, a delicate pink blush, faint freckles across her cheeks, sharp eyeliner, and smooth gradient lips. She’s dressed in an oversized light gray sweater layered with a subtle silver necklace, paired with black knit gloves and long, glossy black nails. She holds a pastel purple game controller, while her other hand lightly touches her headset or brushes through her hair. Her lips are slightly parted, and she gazes directly into the camera with a calm, dreamy, slightly tired expression. The background enhances the cozy cyber aesthetic with soft LED lights, neatly arranged cute shelf decor, posters, glowing heart-shaped accents, and pastel gaming elements. A subtle live-stream overlay with chat comments and a glowing “LIVE” indicator adds realism, creating an intimate, aesthetic streaming atmosphere.
+```
+
+---
+
+### #162 Function Render Designer Vinyl Toy Subject Anchor
+
+<img src="assets/gpt-image-2-x-discussions/function-render-designer-vinyl-toy-subject-anchor-1.jpg" alt="Function Render Designer Vinyl Toy Subject Anchor" width="620">
+
+- **Author:** [Gadgetify](https://x.com/Gdgtify)
+- **Source:** [X](https://x.com/Gdgtify/status/2053543090011676885)
+- **Published:** May 10, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+Function Render_Designer_Vinyl_Toy ($Subject) Anchor:[Designer Toy $ Subject] :: [Vinyl Action Figure]::5 Morphology: Chunky stylized proportions, rounded edges, thick limbs, articulated ball joints, standing on a circular plastic display base::4 Material Physics: Injection-molded vinyl, glossy plastic sheen, subtle mold lines, flawless factory paint job::3 Illumination: Harsh flash photography, bright circular ring light reflection in the glossy surfaces, stark background shadow::2 Render Stack: Product photography, commercial studio setup, 3D character design, vibrant pop-art colors::1 Negative:[Realistic, fleshy, organic, textured, messy, 2D, drawn, serious]:: -1
+```
+
+---
+
+### #163 Generate Technical Infographic Object Rendered 45 Degree
+
+<img src="assets/gpt-image-2-x-discussions/generate-technical-infographic-object-rendered-45-degree-1.jpg" alt="Generate Technical Infographic Object Rendered 45 Degree" width="540">
+
+- **Author:** [PromptLab](https://x.com/iamaiistudio)
+- **Source:** [X](https://x.com/iamaiistudio/status/2053296110140322188)
+- **Published:** May 10, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+Generate a technical infographic of [OBJECT] rendered from a 45-degree isometric 3D viewpoint, with the object slightly tilted to expose depth and three-dimensional structure. Blend a photorealistic render of the object with hand-drawn black ink technical annotations on a clean pure-white background. Include: - Color-coded callout boxes labeling each key component - Transparent / cutaway sections that reveal internal parts - Precise measurements, dimensions, and scale markers - Material descriptions and quantity counts - Color-coded directional arrows for function and flow: RED for power/battery, BLUE for data/connectivity, ORANGE for thermal/processor, GREEN for sensors/haptics - Simple schematics or cross-section diagrams where useful Place the "OBJECT" title inside a hand-sketched technical frame in the top-left corner. Style: black architectural-pen linework, sketchy yet precise; the object remains fully visible; vibe of a professional engineering teardown or museum exhibit. Clean layout with balanced negative space. Perspective: 45-degree isometric tilt that dramatically reveals depth, dimension, and internal architecture, like a product engineering manual. Color usage: roughly 10-15% accent density, black dominant, white background. Output: 1080x1080, ultra-crisp, optimized for social feeds.
+```
+
+---
+
+### #164 High End Portrait Collage Poster Vertical Format
+
+<img src="assets/gpt-image-2-x-discussions/high-end-portrait-collage-poster-vertical-format-1.jpg" alt="High End Portrait Collage Poster Vertical Format" width="540">
+
+- **Author:** [Cherry 2.O](https://x.com/Mind_Boticni)
+- **Source:** [X](https://x.com/Mind_Boticni/status/2053489348470051163)
+- **Published:** May 10, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+High-end portrait collage poster in vertical format. The background contains four layered rounded strips displaying black-and-white film-like images of a curly-haired male model wearing dark sunglasses in varied poses. In front, a vivid color cutout of the same character is placed to the left, dressed in an unbuttoned soft pink shirt, styled like a luxury fashion campaign with dramatic lighting and depth.
+```
+
+---
+
+### #165 High Fashion Kawaii Y2K Editorial Poster Featuring
+
+| View 1 | View 2 | View 3 |
+| --- | --- | --- |
+| <img src="assets/gpt-image-2-x-discussions/high-fashion-kawaii-y2k-editorial-poster-featuring-1.jpg" alt="High Fashion Kawaii Y2K Editorial Poster Featuring 1" width="220"> | <img src="assets/gpt-image-2-x-discussions/high-fashion-kawaii-y2k-editorial-poster-featuring-2.jpg" alt="High Fashion Kawaii Y2K Editorial Poster Featuring 2" width="220"> | <img src="assets/gpt-image-2-x-discussions/high-fashion-kawaii-y2k-editorial-poster-featuring-3.jpg" alt="High Fashion Kawaii Y2K Editorial Poster Featuring 3" width="220"> |
+| <img src="assets/gpt-image-2-x-discussions/high-fashion-kawaii-y2k-editorial-poster-featuring-4.jpg" alt="High Fashion Kawaii Y2K Editorial Poster Featuring 4" width="220"> |   |   |
+
+- **Author:** [shah_zadii](https://x.com/sha_zdiii)
+- **Source:** [X](https://x.com/sha_zdiii/status/2053465283214651420)
+- **Published:** May 10, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+High-fashion kawaii Y2K editorial poster featuring a stylish young woman standing confidently in the center. Soft dewy skin, glossy lips, airy bangs, flowing hair, trendy Korean-Japanese streetwear outfit with layered accessories. Background filled with colorful retro magazine graphics, chrome elements, stars, hearts, stickers, speech bubbles, playful UI overlays, barcode designs, and nostalgic pop-art visuals. Japanese kawaii typography mixed with Korean-style fashion campaign aesthetics. Bright studio flash lighting, cinematic composition, vibrant colors, layered poster design, ultra-detailed textures, luxury fashion magazine energy, sharp focus, premium 8K editorial look.
+```
+
+---
+
+### #166 Huge Thanks Chrisfirst Prompt Screenshot Live Espn
+
+<img src="assets/gpt-image-2-x-discussions/huge-thanks-chrisfirst-prompt-screenshot-live-espn-1.jpg" alt="Huge Thanks Chrisfirst Prompt Screenshot Live Espn" width="360">
+
+- **Author:** [Pablo Prompt](https://x.com/pabloprompt)
+- **Source:** [X](https://x.com/pabloprompt/status/2053494890412097895)
+- **Published:** May 10, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+A screenshot from a live ESPN broadcast of an NBA game. The camera focuses on the crowd — the person from the reference image sitting between Federico Valverde and Aurélien Tchouaméni. The three of them are sitting together courtside in front-row seats, naturally smiling and watching the game without realizing they are being shown on camera. Full ESPN broadcast overlay: scoreboard, network watermark logo, 9:16 aspect ratio. The image looks exactly like a real television screenshot in maximum quality and resolution. It is the Los Angeles Lakers vs Boston Celtics game during the NBA Finals. It is Game 3. The Lakers lead the series 2-0.
+```
+
+---
+
+### #167 I Prompted Now Make 8 Frames Storyboard
+
+<img src="assets/gpt-image-2-x-discussions/i-prompted-now-make-8-frames-storyboard-1.jpg" alt="I Prompted Now Make 8 Frames Storyboard" width="620">
+
+- **Author:** [Nimentrix](https://x.com/nimentrix)
+- **Source:** [X](https://x.com/nimentrix/status/2053501423376298014)
+- **Published:** May 10, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+I prompted: "Now make a 8 frames storyboard with this" Result below and the prompt video...⬇️
+```
+
+---
+
+### #168 Illustrated Sneaker Campaign Image Extreme Low Angle
+
+| View 1 | View 2 | View 3 |
+| --- | --- | --- |
+| <img src="assets/gpt-image-2-x-discussions/illustrated-sneaker-campaign-image-extreme-low-angle-1.jpg" alt="Illustrated Sneaker Campaign Image Extreme Low Angle 1" width="220"> | <img src="assets/gpt-image-2-x-discussions/illustrated-sneaker-campaign-image-extreme-low-angle-2.jpg" alt="Illustrated Sneaker Campaign Image Extreme Low Angle 2" width="220"> | <img src="assets/gpt-image-2-x-discussions/illustrated-sneaker-campaign-image-extreme-low-angle-3.jpg" alt="Illustrated Sneaker Campaign Image Extreme Low Angle 3" width="220"> |
+
+- **Author:** [Harboris](https://x.com/harboriis)
+- **Source:** [X](https://x.com/harboriis/status/2053359720459821168)
+- **Published:** May 10, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+Illustrated sneaker campaign image, extreme low-angle wide-lens shot of a giant playful illustrated character sitting on the edge of a classic brick building rooftop, one oversized purple sneaker thrust dramatically toward the camera as the absolute hero, bold cartoon figure integrated seamlessly into the real street architecture, bright blue sky, whimsical doodle elements floating around the scene, vibrant pastel color palette, exaggerated scale, crisp outlines, textured hand-drawn shading, surreal urban storytelling, fashion-forward character styling, dynamic perspective distortion, clean but imaginative composition, playful public-art-meets-advertising aesthetic, polished, bold, unexpected, and instantly scroll-stopping
+```
+
+---
+
+### #169 Low Angle Fashion Campaign Photograph Confident Model
+
+| View 1 | View 2 | View 3 |
+| --- | --- | --- |
+| <img src="assets/gpt-image-2-x-discussions/low-angle-fashion-campaign-photograph-confident-model-1.jpg" alt="Low Angle Fashion Campaign Photograph Confident Model 1" width="220"> | <img src="assets/gpt-image-2-x-discussions/low-angle-fashion-campaign-photograph-confident-model-2.jpg" alt="Low Angle Fashion Campaign Photograph Confident Model 2" width="220"> | <img src="assets/gpt-image-2-x-discussions/low-angle-fashion-campaign-photograph-confident-model-3.jpg" alt="Low Angle Fashion Campaign Photograph Confident Model 3" width="220"> |
+| <img src="assets/gpt-image-2-x-discussions/low-angle-fashion-campaign-photograph-confident-model-4.jpg" alt="Low Angle Fashion Campaign Photograph Confident Model 4" width="220"> |   |   |
+
+- **Author:** [Kashberg](https://x.com/Kashberg_0)
+- **Source:** [X](https://x.com/Kashberg_0/status/2053300103541338469)
+- **Published:** May 10, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+Low-angle fashion campaign photograph of a confident model holding a large [product] very close to the camera, exaggerated perspective with the hand and product dominating the foreground, full-body pose visible in the background, wide stance, dynamic posture, clean pure white studio background, high-key lighting, sharp focus on product, slight depth of field on the model, bold colorful outfit with strong contrast tones, modern beauty advertising aesthetic, ultra-clean composition, commercial
+```
+
+---
+
+### #170 Minimalist Commercial Ad Featuring Oversized White Louis
+
+<img src="assets/gpt-image-2-x-discussions/minimalist-commercial-ad-featuring-oversized-white-louis-1.jpg" alt="Minimalist Commercial Ad Featuring Oversized White Louis" width="440">
+
+- **Author:** [Mr Das](https://x.com/MrDasOnX)
+- **Source:** [X](https://x.com/MrDasOnX/status/2053542240941936914)
+- **Published:** May 10, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+Minimalist commercial ad featuring oversized white Louis Vuitton handbag, ultra-clean design. A young woman in all-white outfit leans casually against the giant bag, relaxed confident pose, eyes closed, also holding the same handbag. Soft gradient blue background with large bold white “LOUIS VUITTON” text behind. Glossy reflective floor, soft studio lighting, modern high-end fashion/product photography. Small top-right text “Designed by Mr Das”. Bottom center tagline in small white font: “Luxury in every detail.”
+```
+
+---
+
+### #171 Prompt Create Original Y2K Inspired Scrapbook Collage
+
+<img src="assets/gpt-image-2-x-discussions/prompt-create-original-y2k-inspired-scrapbook-collage-1.jpg" alt="Prompt Create Original Y2K Inspired Scrapbook Collage" width="540">
+
+- **Author:** [Al-Shamus](https://x.com/im_shahid7)
+- **Source:** [X](https://x.com/im_shahid7/status/2053511449881026614)
+- **Published:** May 10, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+Create an original Y2K-inspired scrapbook collage poster featuring a stylish young woman in side profile wearing large wireless headphones, peacefully enjoying music with eyes closed. She wears an oversized vintage H&M jacket with visible stitching and relaxed streetwear styling. The subject should appear as a high-contrast black-and-white photographic cutout with thick white sticker-style outline around the entire body, creating a trendy collage aesthetic. Use a clean solid vibrant turquoise/aqua and deep green background with playful white hand-drawn doodle illustrations surrounding the character. Include floating planets with rings, stars, jupiter rings constellations, meteors, rockets, astronauts, satellites, orbit lines, abstract swirls, sparkles, and musical notes. Add dynamic sketch arrows, crown doodles, motion lines, and layered graphic elements around the head and body to create movement and youthful energy. Some doodles should overlap the subject naturally for a realistic scrapbook effect. Integrate modern Gen-Z typography in a mix of handwritten script and bubbly sticker-style text. Use original phrases like: “lost in you” “vibes only” “dream explore repeat” “cosmic soul” “beyond the stars” Composition should feel creatively chaotic yet balanced, inspired by modern Pinterest collage art, Tumblr aesthetics, Spotify cover designs, indie teen magazine layouts, and social-media editorial posters. Visual style: Y2K collage aesthetic Indie music poster vibes Scrapbook journal style Modern streetwear editorial Cute doodle graphics Trendy Gen-Z branding Minimal but highly stylized Dreamy youthful atmosphere Design details: Thick white contour cutout around subject White doodle overlays Clean negative space Soft grain texture High-detail denim texture Hand-drawn imperfect sketch lines Dynamic asymmetrical composition Professional graphic design layout Viral social-media-ready aesthetic High-resolution print-quality artwork Vertical 4:5 aspect ratio Replace all existing branding and copyrights with completely original fictional branding text: “Creative Visuals by Silent Grave Studio” Ensure the artwork looks fully original and uniquely branded, inspired by modern scrapbook collage trends rather than copied artwork. Ultra detailed, aesthetic masterpiece, highly polished graphic design.
+```
+
+---
+
+### #172 Realistic Low Light Phone Style Portrait Young
+
+| View 1 | View 2 | View 3 |
+| --- | --- | --- |
+| <img src="assets/gpt-image-2-x-discussions/realistic-low-light-phone-style-portrait-young-1.jpg" alt="Realistic Low Light Phone Style Portrait Young 1" width="220"> | <img src="assets/gpt-image-2-x-discussions/realistic-low-light-phone-style-portrait-young-2.jpg" alt="Realistic Low Light Phone Style Portrait Young 2" width="220"> | <img src="assets/gpt-image-2-x-discussions/realistic-low-light-phone-style-portrait-young-3.jpg" alt="Realistic Low Light Phone Style Portrait Young 3" width="220"> |
+
+- **Author:** [PromptLab](https://x.com/iamaiistudio)
+- **Source:** [X](https://x.com/iamaiistudio/status/2053266241943687233)
+- **Published:** May 10, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+A realistic low-light phone-style portrait of a young adult woman seated inside a cozy cafe or restaurant at night. Close half-body framing, roughly 4:5 or near-square crop. Camera held at chest-to-face height, shooting from close range at near eye level or slightly above. Her face, shoulders, neck, hand and upper body fill most of the frame. Not a mirror selfie, no phone visible covering her face, and not a bright studio look. She faces the camera with her body turned slightly, holding a metal fork upright near her chin and lips, as if dinner conversation paused for a beat before another bite. Calm, soft gaze meeting the lens with a touch of curiosity. Lips slightly parted or naturally relaxed, no big smile. The shot should read as a casual candid that someone across the table just snapped, natural but lightly composed. Hair is deep black-brown to natural black, loosely tied up or half-up, with soft volume at the crown and loose face-framing strands on both sides. A faint dark sheen catches the warm low light, edges slightly blurred. Stray strands rest near her cheeks and neck for a real, lived-in restaurant feel. Keep her soft oval face, delicate features, large eyes, natural nose bridge and gentle lip shape. Makeup follows a warm East Asian restaurant-selfie style: translucent base, natural straight brows, thin eyeliner, soft under-eye detail, light pink blush, rose-pink or muted bean-pink lips. Low contrast, clean, soft, no heavy makeup, no commercial retouch look. She wears a white thin-strap camisole with lace trim, a small bow at the neckline, and tiny floral or dotted accents, layered under a warm cream or ivory loose knit cardigan. The cardigan shows visible vertical or open-knit texture and slips a little off one shoulder, revealing the thin strap. Fabric should read soft, warm and tactile: the cardigan looks fuzzy and knitted under warm light, the camisole looks lighter and more delicate. Visible skin: face, neck, collarbone area, upper shoulders, a small sliver of upper chest, plus hands and wrists. Waist, stomach, back, hips and legs stay out of frame or covered by clothing. Skin tone sits between light warm ivory and soft beige-apricot, looking creamy and warm under yellow restaurant lighting. Face, neck, shoulders and collarbone skin should feel delicate, soft, faintly translucent, lightly moisturized. Keep subtle low-light tonal shifts, soft pores, natural shadows. Avoid over-smoothing or plastic skin. Background is a nighttime restaurant, cafe or indoor dining space dressed with plants. Dense dark green indoor foliage, warm yellow background lamps, wooden partitions or window-like frames, softly blurred restaurant seating, dark wall surfaces, faint woven chair texture. Main light comes from warm yellow ceiling lamps and ambient back-of-room glow scattering from above and slightly behind, with weak environmental bounce from the front. It paints soft highlights on her forehead, nose bridge, cheeks, collarbone and shoulders. Plants and dark zones absorb some of the light, leaving warm shadows around the edges of her skin. Lamps filtering through leaves cast soft yellow light spots and irregular leaf-shadow shapes. Keep a low-light smartphone texture: soft edges, mild shadow noise, warm film-like grain, subtle haze, slight compression. Face, hand and fork stay relatively crisp while background plants and warm lights fall into soft bokeh. Overall mood is gentle, quiet, intimate, warmly hazy, as if she had been sitting there for a while, fork in hand, paused mid-conversation, glancing up at the photographer right as the shot was taken.
+```
+
+---
+
+### #173 Storyboard Sheet 15S Comedic Animated Short
+
+<img src="assets/gpt-image-2-x-discussions/storyboard-sheet-15s-comedic-animated-short-9-1.jpg" alt="Storyboard Sheet 15S Comedic Animated Short" width="620">
+
+- **Author:** [MayorkingAI](https://x.com/MayorKingAI)
+- **Source:** [X](https://x.com/MayorKingAI/status/2053543976339374097)
+- **Published:** May 10, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+Storyboard sheet, 15s comedic animated short, 9 panels (3x3). Title: “ALIEN FIRST CONTACT” Subtitle: “15s Comedic Storyboard – 9 Shots” Style: black-and-white sketch storyboard, 2D cartoon animation style, clean hand-drawn linework, expressive caricatured characters, red panel borders, blue camera/action arrows. Characters: small cute grey alien, big black eyes, sci-fi suit, mini ray pistol, nervous. Small Staffordshire dog, compact, robust, playful, affectionate, long tongue. Important: keep clear left-right continuity. The dog always approaches from screen left toward screen right, directly toward the alien. In panel 05, the alien must aim the pistol directly at the incoming dog, never away. Each panel: timecode, shot type, camera movement, short action note. 01 0–1.5s Wide/static: UFO lands in park at dusk. 02 1.5–3s Med/push-in: alien exits cautiously with pistol. 03 3–4.5s MCU/pan: alien senses movement, nervous. 04 4.5–6s Wide/tracking: dog runs from screen left toward alien fast. 05 6–7.5s Med/push-in: alien panics, aims pistol directly at dog. 06 7.5–9s Close/forward: dog jumps happily onto alien. 07 9–11s Close/tight: dog licks alien’s face. 08 11–13s Med/static: dog circles alien playfully. 09 13–15s Wide/final hold: alien lowers pistol, offers hand, dog gives paw. Right side: character sheet + palette: purple-blue dusk sky, orange horizon, cyan glow, green park, grey alien, dark dog.
+```
+
+---
+
+### #174 Stunning Futuristic Technology Horizontal Social Media Banner
+
+<img src="assets/gpt-image-2-x-discussions/stunning-futuristic-technology-horizontal-social-media-banner-1.jpg" alt="Stunning Futuristic Technology Horizontal Social Media Banner" width="620">
+
+- **Author:** [Easy A.I.](https://x.com/92digitalartArt)
+- **Source:** [X](https://x.com/92digitalartArt/status/2053555432845607016)
+- **Published:** May 10, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+A stunning futuristic technology horizontal social media banner, a highly detailed 3D humanoid robot head floating at the center slightly tilted, the surface made of brushed titanium and polished chrome panels with glowing electric blue circuit lines tracing across the face like veins of light, one eye a deep glowing cyan holographic lens projecting a small beam of light outward, the other eye a matrix of tiny LED dots, the background a deep black environment with floating translucent holographic UI panels displaying fake data grids percentages and waveforms in electric blue and teal, tiny geometric particle fragments orbiting the head like a digital halo, bold clean futuristic sans-serif white typography at the top left reading "THE FUTURE IS NOW", smaller subtitle below "Build · Create · Dominate", subtle lens flare and light bloom effects adding cinematic depth, premium sci-fi tech brand poster quality, 16:9 horizontal ratio
+```
+
+---
+
+### #175 Then Converted It Into Short Video Using
+
+<img src="assets/gpt-image-2-x-discussions/then-converted-it-into-short-video-using-1.jpg" alt="Then Converted It Into Short Video Using" width="360">
+
+- **Author:** [Johnn](https://x.com/john_my07)
+- **Source:** [X](https://x.com/john_my07/status/2053513828940521750)
+- **Published:** May 10, 2026
+- **Languages:** zh, en
+
+**Prompt:**
+
+```text
+Create a minimalist travel-poster style line art illustration of Tokyo, Japan in a vertical poster format. Use ultra-clean architectural ink drawing lines with a monochrome sepia-black palette on a soft off-white textured paper background. Feature the iconic Tokyo Tower perfectly centered in the distance, framed by a symmetrical urban street perspective leading directly toward it. The foreground should show a detailed Tokyo crosswalk scene with pedestrians crossing naturally, a cyclist riding through frame, compact Japanese cars, traffic lights, utility poles, subway signage, vending machines, convenience store storefronts, and authentic Japanese street details. Include realistic narrow Tokyo buildings packed with signage, small balconies, glass windows, cables, and layered architectural depth rendered in fine line detail and subtle cross-hatching shading. Add culturally authentic Tokyo elements: Japanese kanji shop signs, metro/subway entrance signs, ramen shop banners, tiny street trees, Lawson-style convenience store details, Tokyo road markings, overhead cables, and minimal urban clutter typical of central Tokyo streets. At the top, place the word “TOKYO” in extremely large bold modern sans-serif typography with elegant spacing inspired by Japanese editorial poster design. At the bottom, add “JAPAN” with minimalist Japanese native text “日本” and small geographic coordinate-style typography. Keep the entire composition symmetrical, balanced, and premium like a vintage travel poster fused with contemporary Japanese graphic design and Muji-inspired minimalism. Style keywords: ultra detailed line art, architectural sketch, urban perspective drawing, clean vector ink illustration, monochrome sepia palette, cinematic Tokyo street scene, soft beige paper texture, elegant typography, Japanese editorial design, highly detailed cityscape, premium travel poster aesthetic, minimalism, ink engraving detail, contemporary poster composition, atmospheric urban realism, hand-drawn architectural rendering.
+```
+
+---
+
+### #176 This Artwork Depicts Male Basketball Player Action
+
+<img src="assets/gpt-image-2-x-discussions/this-artwork-depicts-male-basketball-player-action-1.jpg" alt="This Artwork Depicts Male Basketball Player Action" width="360">
+
+- **Author:** [simeon-sanai](https://x.com/Naiknelofar788)
+- **Source:** [X](https://x.com/Naiknelofar788/status/2053398099318669381)
+- **Published:** May 10, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+This artwork depicts a male basketball player in action, shot from a stunning low-angle lens perspective. He exudes a graceful, athletic posture in a semi-realistic anime style, his movements vibrant and lifelike, as if he were a professional athlete. The backdrop is a modern boxing setting, featuring speed lines, powerful motion blur effects, and a clean white color palette. It's drawn with incredibly fine ink lines mixed with watercolor and delicate cell shading Elegant manga fashion aesthetic, meticulously detailed hair and clothing movements, exquisite anatomy, sports movie poster-style graphic elements, a masterpiece of the highest quality, extremely high detail, 8k illustration
+```
+
+---
+
+### #177 Turns Any Photo Into Bold K Pop
+
+| View 1 | View 2 |
+| --- | --- |
+| <img src="assets/gpt-image-2-x-discussions/turns-any-photo-into-bold-k-pop-1.jpg" alt="Turns Any Photo Into Bold K Pop 1" width="220"> | <img src="assets/gpt-image-2-x-discussions/turns-any-photo-into-bold-k-pop-2.jpg" alt="Turns Any Photo Into Bold K Pop 2" width="220"> |
+
+- **Author:** [SaaS Junction ✦ Daily AI News & Prompts](https://x.com/SaasJunctionHQ)
+- **Source:** [X](https://x.com/SaasJunctionHQ/status/2053584179288490429)
+- **Published:** May 10, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+Turns any photo into a bold K-pop/C-pop magazine cover with cool graphics, scanner effects, and streetwear style. Use the person in [UPLOADED SUBJECT] as the central subject. Preserve their exact facial features, face shape, skin tone, and identity completely. Only change their clothing, styling, and the graphic environment around them. LAYOUT & EDITORIAL STYLE: Create a bold idol-concept editorial poster with a graphic design-heavy layout. The composition should feel like a high-production K-pop or C-pop concept photo merged with a street fashion magazine cover. Include layered typography, geometric graphic shapes, and a structured asymmetrical layout. CLOTHING (randomize each generation - Fresh Variation (generate new each time): Invent a new idol/streetwear outfit not seen in either reference. Examples: a quilted pastel bomber with utility straps, a vinyl cropped trench coat with contrast stitching, a mesh layered jersey with sport-tape accessories, etc. Match the outfit energy to the poster's graphic color palette. COLOR PALETTE (randomize each generation): Palette A: [Random Color 1] background + [random] graphic shapes + white typography GRAPHIC BACKGROUND DESIGN: Place a large geometric shape (circle, starburst, or jagged abstract blob) behind the subject's head, rendered in the secondary palette color. Add sharp angular graphic splashes or ink-stroke shapes radiating from the sides. The background graphic should feel dynamic, like motion or energy bursting outward from the subject. TYPOGRAPHY LAYERS: Top left: Small editorial metadata text — issue number, photographer credit, year (e.g., #00 — SERIES / SUBJECT NAME / 2025) Left side: Large vertical CJK characters (Chinese or Korean) in a clean geometric font — 2 to 3 characters, color-matched to the palette Center overlay: A small UI-style camera focus bracket or scan frame overlaid on the subject's face Left mid: A short lyric-style italic quote in small caps (e.g., "HONEY, YOU GOT EVERYTHING YOU NEED / LET ME BE THE ONLY ONE TO BE") Bottom right: A massive bold lowercase logotype word (3–5 letters, e.g., atc, neo, era, arc) in white or black, taking up significant bottom-right space Bottom left: Small terminal-style system text block — >>> ACCESS: ALLOWED, ID: XXXX_0000, STATUS: ONLINE — with a globe wireframe icon and sparkle symbols Top right: Three-line hamburger menu icon or navigation symbol SUBJECT POSE AND EXPRESSION: The subject should be framed from the chest upward, leaning slightly forward toward the camera. The hands should be raised near the collar or chin area, fingers lightly gripping the neckline or jacket lapel. The expression should be open, surprised, or intensely focused — wide eyes, slightly parted lips. The face should feel large and dominant in the frame. BOTTOM PANEL STRIP (optional, include when space allows): At the very bottom, add two horizontal rectangular inset panels showing extreme close-up crops of the subject's eyes — one panel each, labeled FOCUS / 01 and FOCUS / 02 with a small targeting reticle icon in the corner of each panel. These should feel like scanner or surveillance readouts. MOOD AND FEEL: The final image should feel like an official idol concept photo dropped by a cutting-edge music label — polished, futuristic, street-credible, and graphically intense. The clothing and color palette should feel fresh and unexpected every time, while the poster layout structure remains consistent. Key rule: Every generation must feel like a completely new concept drop — same person, same layout DNA, but a brand new outfit and color world.
+```
+
+---
+
+### #178 Ultra Detailed Vertical Infographic Poster Showing Evolution
+
+<img src="assets/gpt-image-2-x-discussions/ultra-detailed-vertical-infographic-poster-showing-evolution-1.jpg" alt="Ultra Detailed Vertical Infographic Poster Showing Evolution" width="440">
+
+- **Author:** [Smiling Khan](https://x.com/AIwithkhan)
+- **Source:** [X](https://x.com/AIwithkhan/status/2053487042605326593)
+- **Published:** May 10, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+Ultra detailed vertical infographic poster showing the evolution of cameras from vintage film photography to futuristic AI cinematic systems. Include realistic renders of vintage film cameras, disposable cameras, VHS camcorders, DSLR cameras, mirrorless cameras, smartphone cinema rigs, drone cameras, and futuristic AI-powered cinema cameras. Arrange them in a clean timeline layout with glowing technical callouts, cinematic labels, UI overlays, camera specs, lens details, and photography icons. Dark premium background with gold and neon blue accents, realistic textures, dramatic studio lighting, cinematic photography aesthetic, modern editorial design, high-tech sci-fi feel, ultra sharp details, magazine-quality infographic style, symmetrical composition, realistic reflections, futuristic interface graphics.”
+```
+
+---
+
+### #179 Ultra Realistic Aesthetic Fashion Photography Beautiful Young
+
+<img src="assets/gpt-image-2-x-discussions/ultra-realistic-aesthetic-fashion-photography-beautiful-young-1.jpg" alt="Ultra Realistic Aesthetic Fashion Photography Beautiful Young" width="360">
+
+- **Author:** [Fatema](https://x.com/heyfatema)
+- **Source:** [X](https://x.com/heyfatema/status/2053446184749142215)
+- **Published:** May 10, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+Ultra realistic aesthetic fashion photography of a beautiful young East Asian woman walking outside a modern cafe, soft natural lighting, wearing a sage green midi cotton dress with an oversized light blue denim jacket, white sneakers, carrying a beige tote bag in one hand and holding a takeaway coffee cup in the other, relaxed elegant pose, gentle natural smile, long wavy brown hair, clean glowing skin, luxury casual street style, blurred cafe background with warm cinematic bokeh lights, minimal neutral tones, sharp focus, realistic fabric textures, premium lifestyle magazine look, soft depth of field, balanced composition, photorealistic, high detail, clean aesthetic, 4k, vertical fashion editorial shot for X post, no text, no watermark.
+```
+
+---
+
+### #180 Ultra Realistic Creative Portrait Taken Iphone Identity
+
+| View 1 | View 2 | View 3 |
+| --- | --- | --- |
+| <img src="assets/gpt-image-2-x-discussions/ultra-realistic-creative-portrait-taken-iphone-identity-1.jpg" alt="Ultra Realistic Creative Portrait Taken Iphone Identity 1" width="220"> | <img src="assets/gpt-image-2-x-discussions/ultra-realistic-creative-portrait-taken-iphone-identity-2.jpg" alt="Ultra Realistic Creative Portrait Taken Iphone Identity 2" width="220"> | <img src="assets/gpt-image-2-x-discussions/ultra-realistic-creative-portrait-taken-iphone-identity-3.jpg" alt="Ultra Realistic Creative Portrait Taken Iphone Identity 3" width="220"> |
+
+- **Author:** [Ciri](https://x.com/Ciri_ai)
+- **Source:** [X](https://x.com/Ciri_ai/status/2053535379618423118)
+- **Published:** May 10, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+Ultra-realistic creative portrait taken with an iPhone, identity accurately preserved from the reference image. A woman stands inside a store, facing a glass display window or a reflective wall, photographed from a slightly elevated frontal angle. She holds a smartphone horizontally in front of her face, covering her eyes and the upper part of her face. The phone's screen points at the camera and clearly displays a real-time image of her face.
+```
+
+---
+
+### #181 Use Uploaded Face Reference As Main Identity
+
+| View 1 | View 2 |
+| --- | --- |
+| <img src="assets/gpt-image-2-x-discussions/use-uploaded-face-reference-as-main-identity-1.jpg" alt="Use Uploaded Face Reference As Main Identity 1" width="220"> | <img src="assets/gpt-image-2-x-discussions/use-uploaded-face-reference-as-main-identity-2.jpg" alt="Use Uploaded Face Reference As Main Identity 2" width="220"> |
+
+- **Author:** [Oogie](https://x.com/oggii_0)
+- **Source:** [X](https://x.com/oggii_0/status/2053343477438800148)
+- **Published:** May 10, 2026
+- **Languages:** ja, en
+
+**Prompt:**
+
+```text
+Use the uploaded face reference as the main identity. Preserve the exact facial structure, eye shape, nose, lips, jawline, hairstyle texture, bangs, and natural skin details from the reference image. The final result must clearly resemble the uploaded person without changing identity. Create a highly realistic anime-inspired mirror selfie photo in a cozy apartment hallway, similar composition and camera angle to the reference image. The girl is standing casually in front of a full-body mirror while holding her phone, one arm stretched outward. Outfit : oversized blue sweater with large anime graphic print, ,black short skirt, black high stockings, colorful sneakers, layered necklaces, Keep the same relaxed cute pose and fashion aesthetic. Behind her appears “The World” stand from JoJo’s Bizarre Adventure (DIO’s Stand), towering protectively behind her in an intimidating pose. The Stand should have ultra-detailed muscular armor, glowing eyes, dramatic comic-style shading, metallic gold and green accents faithful to JoJo Part 3 design, and dynamic perspective placement similar to a stand manifestation. Make the Stand feel naturally integrated into the real environment, as if it truly exists behind her. Add iconic JoJo’s Bizarre Adventure manga effects: floating Japanese “ゴゴゴゴ” / menacing symbols around the scene dramatic manga screentone shadows stylized impact lines subtle purple and gold aura energy around the Stand cinematic contrast and surreal tension Style should combine: hyper-realistic photography + JoJo anime aesthetic + editorial street fashion + manga panel energy. Lighting: warm indoor apartment lighting, realistic mirror reflection, soft shadows, slight grain, authentic smartphone camera quality. Important: keep skin texture realistic, not over-smoothed avoid AI plastic look maintain candid mirror selfie realism preserve natural proportions and petite body shape make the Stand extremely detailed but the girl still remains the main focus realistic depth and reflections slightly chaotic JoJo atmosphere without becoming cartoonish
+```
+
+---
+
+### #182 Use Uploaded Portrait Photo As Appearance Reference
+
+<img src="assets/gpt-image-2-x-discussions/use-uploaded-portrait-photo-as-appearance-reference-1.jpg" alt="Use Uploaded Portrait Photo As Appearance Reference" width="440">
+
+- **Author:** [Shinning](https://x.com/Shinning1010)
+- **Source:** [X](https://x.com/Shinning1010/status/2053521749967352285)
+- **Published:** May 10, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+Use the uploaded portrait photo as the appearance reference for the person. Create a bright photorealistic outdoor portrait of a young woman lying on a red running track on a modern white arch pedestrian bridge. Ultra-wide low-angle selfie perspective, her arm reaching toward the camera in the foreground, relaxed pose, wired headphones around her neck, white sleeveless top, loose gray pants, black hair spread on the ground. Clean blue sky with soft white clouds, strong midday sunlight, crisp shadows, high clarity, fresh youthful mood, architectural symmetry, realistic skin texture, cinematic composition, 3:4 vertical image Negative Prompt: watermark, logo, text, caption, signature, AI label, extra fingers, deformed hands, distorted face, wrong identity, duplicate person, blurry face, low resolution, over-smoothed skin, plastic skin, unnatural anatomy, bad perspective, messy background, harsh artifacts, overexposure, underexposure
+```
+
+---
+
+### #183 Vs Nano Banana 2 Step1 Upload Your
+
+| View 1 | View 2 |
+| --- | --- |
+| <img src="assets/gpt-image-2-x-discussions/vs-nano-banana-2-step1-upload-your-1.jpg" alt="Vs Nano Banana 2 Step1 Upload Your 1" width="220"> | <img src="assets/gpt-image-2-x-discussions/vs-nano-banana-2-step1-upload-your-2.jpg" alt="Vs Nano Banana 2 Step1 Upload Your 2" width="220"> |
+
+- **Author:** [DanFei](https://x.com/fy360593)
+- **Source:** [X](https://x.com/fy360593/status/2053501109197758910)
+- **Published:** May 10, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+VS Nano banana 2 step1: upload your selfie &amp; copy the prompt step2: generate the start fram image step3: generate a video based on that image Image prompt 👉
+```
+
+---
+
+### #184 Yapper So Prompt Create Visually Rich Infographic
+
+| View 1 | View 2 |
+| --- | --- |
+| <img src="assets/gpt-image-2-x-discussions/yapper-so-prompt-create-visually-rich-infographic-1.jpg" alt="Yapper So Prompt Create Visually Rich Infographic 1" width="220"> | <img src="assets/gpt-image-2-x-discussions/yapper-so-prompt-create-visually-rich-infographic-2.jpg" alt="Yapper So Prompt Create Visually Rich Infographic 2" width="220"> |
+
+- **Author:** [Aaliya](https://x.com/AIwithAliya)
+- **Source:** [X](https://x.com/AIwithAliya/status/2053494585830379785)
+- **Published:** May 10, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+Create a visually rich infographic about [Sadie sink]. Research their era, key achievements, turning points, and lasting impact. Use a dramatic portrait-style central illustration as the focal point, surrounded by annotated timeline segments, quote callouts, and symbolic icons representing their legacy. Style like a bold editorial spread — layered typography, color-blocked sections, and photorealistic portraiture against a dark or textured background. Dense, tactile, and magazine-quality.
+```
+
+---
+
+### #185 Chatgpt Clean Cinematic Made Feel Timeless Prompt
+
+<img src="assets/gpt-image-2-x-discussions/chatgpt-clean-cinematic-made-feel-timeless-prompt-1.jpg" alt="Chatgpt Clean Cinematic Made Feel Timeless Prompt" width="440">
+
+- **Author:** [Noor 🌸](https://x.com/Noor_ul_ain43)
+- **Source:** [X](https://x.com/Noor_ul_ain43/status/2053160267031404750)
+- **Published:** May 9, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+Luxury matcha brand identity presentation board, dark cinematic aesthetic, premium Japanese-inspired packaging design, deep forest green and matte black color palette with gold foil typography, minimalist branding, elegant logo design, realistic product mockups, matcha powder tin, luxury box packaging, shopping bag, stationery set, envelope seal, ceramic matcha bowl, bamboo whisk, organic natural elements, stone textures, moody studio lighting, soft shadows, high-end editorial photography, luxury lifestyle branding, textured paper and embossed details, clean grid layout moodboard, ultra realistic, sophisticated, timeless, minimal, atmospheric, professional brand showcase
+```
+
+---
+
+### #186 Chatgpt Prompt Create Premium Editorial Style Infographic
+
+| View 1 | View 2 | View 3 |
+| --- | --- | --- |
+| <img src="assets/gpt-image-2-x-discussions/chatgpt-prompt-create-premium-editorial-style-infographic-1.jpg" alt="Chatgpt Prompt Create Premium Editorial Style Infographic 1" width="220"> | <img src="assets/gpt-image-2-x-discussions/chatgpt-prompt-create-premium-editorial-style-infographic-2.jpg" alt="Chatgpt Prompt Create Premium Editorial Style Infographic 2" width="220"> | <img src="assets/gpt-image-2-x-discussions/chatgpt-prompt-create-premium-editorial-style-infographic-3.jpg" alt="Chatgpt Prompt Create Premium Editorial Style Infographic 3" width="220"> |
+| <img src="assets/gpt-image-2-x-discussions/chatgpt-prompt-create-premium-editorial-style-infographic-4.jpg" alt="Chatgpt Prompt Create Premium Editorial Style Infographic 4" width="220"> |   |   |
+
+- **Author:** [Johnn](https://x.com/john_my07)
+- **Source:** [X](https://x.com/john_my07/status/2053153776400490683)
+- **Published:** May 9, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+Create a premium editorial-style infographic centered around a rare or endangered animal species, designed as a visually immersive wildlife reference sheet rather than a typical educational poster. Begin by researching a real endangered species and incorporate authentic details about its ecosystem, behavior, survival threats, diet, anatomy, and adaptations. Structure the information through layered visual storytelling, using annotated diagrams, directional callouts, scientific labels, environmental overlays, habitat maps, and compact data snippets instead of standard text sections. The composition should feature a highly detailed photorealistic rendering of the animal as the dominant focal element, surrounded by bold graphic design elements such as textured shapes, infographic markers, icon systems, color-coded information clusters, and cinematic typography. Blend natural-history illustration aesthetics with modern editorial graphics: clean negative space, tactile textures, subtle paper-grain feel, and intelligently organized visual density. The final piece should feel like a professionally art-directed page from a futuristic wildlife atlas or museum-quality field guide.
+```
+
+---
+
+### #187 Create Full Page Colored Manga Illustration Based
+
+<img src="assets/gpt-image-2-x-discussions/create-full-page-colored-manga-illustration-based-2.jpg" alt="Create Full Page Colored Manga Illustration Based" width="360">
+
+- **Author:** [Anissa](https://x.com/SimplyAnnisa)
+- **Source:** [X](https://x.com/SimplyAnnisa/status/2053123747604033667)
+- **Published:** May 9, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+Create a full-page colored manga illustration based on the person in the reference photo. Use authentic manga page composition with 5–7 dynamic connected panels on a single page. Include cinematic storytelling, dramatic perspective, expressive emotions, dynamic poses, speed lines, impact frames, close-up shots, and intense visual flow.Add English comic-style sound effects, handwritten dialogue bubbles, ink splatter strokes, halftone textures, rough comic sketch lines, and graffiti-inspired brushwork. Blend vibrant colors with manga-style shading and strong contrast. Emphasize the character’s personality and aura with symbolic visual elements and atmospheric energy effects. Highly detailed, emotional, stylish, energetic, professional manga aesthetic with clean white negative space mixed with chaotic ink textures.Hand-drawn look, free-flowing lines, immersive composition, high quality. Aspect ratio 9:16 HD.
+```
+
+---
+
+### #188 Create Full Page Ultra Detailed Colored Manga
+
+<img src="assets/gpt-image-2-x-discussions/create-full-page-ultra-detailed-colored-manga-1.jpg" alt="Create Full Page Ultra Detailed Colored Manga" width="540">
+
+- **Author:** [Cherry 2.O](https://x.com/Mind_Boticni)
+- **Source:** [X](https://x.com/Mind_Boticni/status/2053120130864058531)
+- **Published:** May 9, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+Create a full-page ultra-detailed colored manga illustration based on the provided reference photo. Preserve the exact facial identity, hairstyle, expression, and overall aura of the person, but reinterpret the subject as a stylish, powerful female protagonist. Use an authentic Japanese manga page composition with 5–7 dynamic interconnected panels flowing cinematically across the page. Style should feel like a premium modern seinen manga mixed with high-fashion action comic aesthetics. The character wears a luxurious tailored black outfit with a modern feminine edge — a fitted black blazer over a sleek dark top, paired with subtle elegant accessories. Replace harsh tones with a new vibrant color theme of neon purple, electric blue, soft pink highlights, and cool cyan lighting, creating a futuristic cyber-fashion mood. Add glowing rim lights and soft atmospheric reflections for depth. Atmosphere should feel powerful, elegant, ambitious, mysterious, and emotionally intense. Include multiple dynamic scenes: extreme close-up portrait with confident, fearless expression rooftop city scene overlooking a neon-lit cyberpunk skyline glowing in purple and blue dramatic heroic standing pose with strong low-angle perspective creative workspace scene with soft neon-lit desk ambiance, sketching ideas intense action panel where the character leaps forward with flowing motion energy close-up eye panel showing deep emotion, determination, and focus Add authentic manga elements: speed lines impact frames halftone textures rough ink sketch lines ink splatter brush strokes graffiti-inspired neon paint effects cinematic panel transitions hand-drawn imperfections white negative space mixed with chaotic ink textures expressive handwritten dialogue bubbles English comic-style sound effects like “BAM!!”, “WHOOSH”, “SHHNK”, “FLASH!!” Dialogue and typography should feel motivational, cinematic, and empowering. Include phrases like: “I DON’T WAIT FOR THE RIGHT TIME. I CREATE IT.” “STAY STRONG. STAY FEARLESS.” “DREAMS NEED EXECUTION.” “THIS IS JUST THE BEGINNING!!” Use vibrant manga-style coloring with a black base + neon purple, blue, and pink highlights, glowing energy streaks, atmospheric lighting, cinematic depth, and emotional intensity. Blend clean polished rendering with raw hand-drawn manga textures. The page should feel immersive, emotional, futuristic, rebellious, ambitious, and visually explosive. Professional manga illustration aesthetic, highly detailed, dynamic composition, anime-comic fusion, editorial fashion energy, dramatic storytelling, cinematic framing, HD quality.
+```
+
+---
+
+### #189 Create Romantic Couple Portrait Layered Paper Cut
+
+| View 1 | View 2 |
+| --- | --- |
+| <img src="assets/gpt-image-2-x-discussions/create-romantic-couple-portrait-layered-paper-cut-1.jpg" alt="Create Romantic Couple Portrait Layered Paper Cut 1" width="220"> | <img src="assets/gpt-image-2-x-discussions/create-romantic-couple-portrait-layered-paper-cut-2.jpg" alt="Create Romantic Couple Portrait Layered Paper Cut 2" width="220"> |
+
+- **Author:** [K](https://x.com/ChillaiKalan__)
+- **Source:** [X](https://x.com/ChillaiKalan__/status/2053161692952223947)
+- **Published:** May 9, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+Create a romantic couple portrait in a layered paper-cut art style, standing together in a beautiful green park. The woman is wearing an elegant flowing floral dress in soft cream or pastel shades, and the man is wearing a stylish modern suit in neutral tones. Both are smiling gently and posing lovingly together.￼ Surround them with lush green trees, colorful flowers, butterflies, birds, and a peaceful garden pathway with a small bridge and gazebo in the background. Use soft pastel colors, detailed paper texture, handcrafted 3D paper layers, warm lighting, and a dreamy whimsical atmosphere. Highly detailed, cute yet realistic facial features, elegant composition, storybook aesthetic, vertical portrait format, ultra high quality.￼
+```
+
+---
+
+### #190 Design Vertical 9 16 Character Promotional Poster
+
+| View 1 | View 2 |
+| --- | --- |
+| <img src="assets/gpt-image-2-x-discussions/design-vertical-9-16-character-promotional-poster-1.jpg" alt="Design Vertical 9 16 Character Promotional Poster 1" width="220"> | <img src="assets/gpt-image-2-x-discussions/design-vertical-9-16-character-promotional-poster-2.jpg" alt="Design Vertical 9 16 Character Promotional Poster 2" width="220"> |
+
+- **Author:** [PromptLab](https://x.com/iamaiistudio)
+- **Source:** [X](https://x.com/iamaiistudio/status/2053115572112785659)
+- **Published:** May 9, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+Design a vertical 9:16 character promotional poster for "[XXX]" with a unified key visual layout. The composition uses a large-top, smaller-bottom hierarchy. The upper half is dominated by a bold, iconic silhouette of the character, focused on the head, facial contour, mask, or upper-body outline, serving as the primary visual anchor. In the middle to lower section, place a full-body rendering of the character as the secondary subject, posed in a stable stance or with subtle motion. This figure acts as the visual core of the piece. Inside that large silhouette and around the standing character, layer double-exposure and collage-style storytelling: blend multiple scenes, symbolic motifs, small character interactions, supporting imagery, and environments together using mist, ink wash, and negative space. On the left and right sides, add complementary supporting elements that create narrative tension and balance the spatial weight. A continuous flowing visual line should travel from top to bottom, tying together the main figure, the inner collage elements, and the large silhouette above, so the eye is guided naturally through the poster. Preserve generous negative space throughout. Treat edges with ink diffusion, soft blurring, and fragmented fade-outs, evoking an Eastern aesthetic where emptiness and form sit in balance. Overall feel: refined, restrained, premium, and cohesive. Emphasize depth, storytelling, strong visual impact, and a consistent series identity. Aspect ratio: 9:16.
+```
+
+---
+
+### #191 Dramatic Black White Studio Portrait Confident Bearded
+
+<img src="assets/gpt-image-2-x-discussions/dramatic-black-white-studio-portrait-confident-bearded-1.jpg" alt="Dramatic Black White Studio Portrait Confident Bearded" width="440">
+
+- **Author:** [SPEEDYAI](https://x.com/SPEEDAI07)
+- **Source:** [X](https://x.com/SPEEDAI07/status/2053145482504060997)
+- **Published:** May 9, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+A dramatic black-and-white studio portrait of a confident bearded man wearing unique, thin-framed gold round sunglasses with dark tinted lenses and a tailored dark suit, captured in a close-up composition with a shallow depth of field. He is positioned slightly to the right side of the frame, photographed at eye level with an 85mm portrait lens look. His head is turned to the left in profile view, gazing off-camera with a calm, contemplative expression, chin slightly raised. His left hand is loosely clenched near his chin, adding intensity and sophistication to the pose. The lighting is classic Rembrandt-style side lighting, soft yet highly directional, creating deep cinematic shadows across the right side of his face and neck while illuminating the left side of his face, forehead, nose bridge, and knuckles. Strong catchlights in the eyes are essential. The portrait should feel moody, elegant, and editorial, with rich tonal contrast and crisp texture detail. His beard is meticulously groomed with visible individual hairs and realistic skin texture including pores, eyelashes, and subtle facial lines. He has a messy hair and wears a luxury metal wristwatch on his left wrist with reflective metallic surfaces, visible bezel details, and a polished bracelet. On the cuff of his dark jacket, a silver-toned Roman numeral “III” detail appears vertically in a bold serif style. The suit fabric is matte black with subtle folds and stitched cuff details. The watch crystal and metal edges catch highlights naturally while the clothing remains mostly matte. The overall palette is monochrome only: deep blacks, bright whites, and rich greys with very high contrast. The background is a dark studio backdrop with soft mottled texture fading into near-black shadows and a heavy vignette on the right side. Slight soft-focus blur appears in the extreme foreground near the bottom edge, adding depth and realism. Ultra-realistic photography, cinematic portrait style, luxury fashion editorial aesthetic, extremely detailed beard texture, realistic skin micro-details, sharp focus on the eyes and face, high dynamic range monochrome tones, no visible noise, no compression artifacts.
+```
+
+---
+
+### #192 Dramatic Black White Studio Portrait Stylish Bearded
+
+<img src="assets/gpt-image-2-x-discussions/dramatic-black-white-studio-portrait-stylish-bearded-1.jpg" alt="Dramatic Black White Studio Portrait Stylish Bearded" width="440">
+
+- **Author:** [SPEEDYAI](https://x.com/SPEEDAI07)
+- **Source:** [X](https://x.com/SPEEDAI07/status/2053173346951635280)
+- **Published:** May 9, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+A dramatic black-and-white studio portrait of a stylish bearded man captured in a medium close-up profile shot against a completely black seamless background. The man faces toward the right side of the frame with his head slightly tilted forward, creating a bold editorial silhouette. He has a messy hair with sharp texture and a perfectly groomed full beard with visible individual hair strands and detailed mustache definition. He wears glossy dark Clubmaster-style sunglasses with subtle metallic bridge details and reflective lenses. His right hand is raised naturally toward his face, gently adjusting the sunglasses with partially bent fingers. The hand is sharply detailed, showing realistic skin texture, knuckles, and soft shadows. The subject is dressed in a fitted matte black shirt with slight fabric texture, visible folds, and a cuff button catching a soft highlight. The entire image uses a high-contrast monochrome aesthetic with strong chiaroscuro lighting. A Rembrandt-style studio light from the right side creates crisp highlights on the forehead, cheekbone, nose bridge, beard edge, and hand while leaving the back side of the face and neck fading into deep shadow. Shot with an 85mm prime lens at eye level using a shallow depth of field, keeping the face and sunglasses razor sharp while the edges fall subtly out of focus. The background is pure matte black with no visible texture or gradients, emphasizing the cinematic luxury fashion aesthetic. Ultra-realistic editorial photography, premium eyewear campaign style, moody masculine portrait, luxury fashion advertisement look, sharp beard texture, glossy sunglasses reflections, dramatic studio shadows, clean monochrome tones, high detail skin texture, minimal composition, modern men’s fashion branding
+```
+
+---
+
+### #193 Dramatic High Contrast Studio Portrait Young Man
+
+<img src="assets/gpt-image-2-x-discussions/dramatic-high-contrast-studio-portrait-young-man-1.jpg" alt="Dramatic High Contrast Studio Portrait Young Man" width="360">
+
+- **Author:** [SPEEDYAI](https://x.com/SPEEDAI07)
+- **Source:** [X](https://x.com/SPEEDAI07/status/2053173119234527740)
+- **Published:** May 9, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+A dramatic high-contrast studio portrait of a young man with dark messy hair and a well groomed beard, captured in a close-up vertical composition against a completely black background. The subject is photographed in a strong side-profile pose, body turned away from the camera while his head rotates slightly over the shoulder toward the right side of the frame, creating a cinematic and contemplative mood. He wears translucent acetate-framed sunglasses with glossy reflections and subtle texture visible inside the semi-transparent frames. His expression is calm, serious, and introspective. The portrait uses intense back rim-lighting from behind and slightly above, creating a bright glowing edge around the contours of the hair, ear, beard, nose bridge, shoulder, and neckline. Most of the face remains in deep shadow, producing a striking chiaroscuro effect. Tiny illuminated dust particles are faintly visible around the rim-lit hair, enhancing the atmospheric studio realism. The subject wears a fitted matte black t-shirt with subtle woven fabric texture and visible shoulder seams softly highlighted by the rim light. The black clothing blends seamlessly into the dark background while maintaining edge definition through controlled highlights. Shot with an 85mm prime portrait lens at eye level using a shallow depth of field, keeping the eye area, beard texture, and glasses crisp while allowing softer focus toward the edges. The entire image should maintain rich monochrome tones with deep blacks, sharp white highlights, and clean neutral grayscale transitions. Ultra-realistic monochrome portrait photography, cinematic studio lighting, luxury editorial aesthetic, dramatic rim-light profile shot, detailed salt-and-pepper beard texture, fashion magazine quality, moody masculine portrait, fine skin texture, minimalist black background, premium artistic photography style.
+```
+
+---
+
+### #194 Highly Realistic 3D Illustration Text Text Large
+
+| View 1 | View 2 |
+| --- | --- |
+| <img src="assets/gpt-image-2-x-discussions/highly-realistic-3d-illustration-text-text-large-1.jpg" alt="Highly Realistic 3D Illustration Text Text Large 1" width="220"> | <img src="assets/gpt-image-2-x-discussions/highly-realistic-3d-illustration-text-text-large-2.jpg" alt="Highly Realistic 3D Illustration Text Text Large 2" width="220"> |
+
+- **Author:** [Saul Goodman](https://x.com/Goodmanprotocol)
+- **Source:** [X](https://x.com/Goodmanprotocol/status/2053161221340414275)
+- **Published:** May 9, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+A highly realistic 3D illustration of the text “[TEXT]” in large, bold, capital letters. Each letter is intricately filled with detailed Indian cityscapes, featuring glowing skyscrapers, illuminated bridges, busy urban streets, and iconic landmarks like a historic clock tower. The interiors of the letters emit vibrant night city lights with a cinematic glow, creating depth and realism. In each letter should be the same person from the uploaded image in different styles and different poses, while maintaining the exact same face, hairstyle, facial structure, body proportions, and identity with no changes. Ultra-realistic cinematic lighting, reflections, depth, glossy 3D typography, hyper-detailed textures, premium cinematic atmosphere, realistic shadows, vibrant neon highlights, photorealistic quality. Ratio 16:9.
+```
+
+---
+
+### #195 Hyper Realistic Cinematic Ramen Infographic Deep Black
+
+<img src="assets/gpt-image-2-x-discussions/hyper-realistic-cinematic-ramen-infographic-deep-black-1.jpg" alt="Hyper Realistic Cinematic Ramen Infographic Deep Black" width="360">
+
+- **Author:** [Christopher Aldle](https://x.com/Habibat456)
+- **Source:** [X](https://x.com/Habibat456/status/2053137918118572100)
+- **Published:** May 9, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+Hyper-realistic cinematic ramen infographic. Deep black bowl on dark stone, glowing tonkotsu broth, ingredients exploding upward — swirling noodles, floating chashu pork, split ajitama egg dripping gold yolk, chili oil sparks, rising steam. Dark Tokyo alleyway background, blurred neon kanji, warm lantern glow. Luxury anime-editorial style. 8K, 85mm lens, shallow depth of field.Want to know how I'm creating this AI prompt content? 🎬
+```
+
+---
+
+### #196 No Cheap Paper Cup No Flimsy Cup
+
+<img src="assets/gpt-image-2-x-discussions/no-cheap-paper-cup-no-flimsy-cup-1.jpg" alt="No Cheap Paper Cup No Flimsy Cup" width="440">
+
+- **Author:** [Ugur Aksay](https://x.com/uguraksay)
+- **Source:** [X](https://x.com/uguraksay/status/2053142955926384824)
+- **Published:** May 9, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+no cheap paper cup, no flimsy cup, no low-quality logo print, no distorted logo, no unreadable text, no misspelled text, no messy typography, no plastic-looking cup, no generic coffee logo, no extra brand names.
+```
+
+---
+
+### #197 Out Focus Amateur Snapshot Asian Supermodel Standing
+
+| View 1 | View 2 | View 3 |
+| --- | --- | --- |
+| <img src="assets/gpt-image-2-x-discussions/out-focus-amateur-snapshot-asian-supermodel-standing-1.jpg" alt="Out Focus Amateur Snapshot Asian Supermodel Standing 1" width="220"> | <img src="assets/gpt-image-2-x-discussions/out-focus-amateur-snapshot-asian-supermodel-standing-2.jpg" alt="Out Focus Amateur Snapshot Asian Supermodel Standing 2" width="220"> | <img src="assets/gpt-image-2-x-discussions/out-focus-amateur-snapshot-asian-supermodel-standing-3.jpg" alt="Out Focus Amateur Snapshot Asian Supermodel Standing 3" width="220"> |
+| <img src="assets/gpt-image-2-x-discussions/out-focus-amateur-snapshot-asian-supermodel-standing-4.jpg" alt="Out Focus Amateur Snapshot Asian Supermodel Standing 4" width="220"> |   |   |
+
+- **Author:** [PromptLab](https://x.com/iamaiistudio)
+- **Source:** [X](https://x.com/iamaiistudio/status/2053174856003571986)
+- **Published:** May 9, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+Out-of-focus amateur snapshot of an Asian supermodel standing in the middle of an old Taiwan street at night, glowing red lanterns lighting up the scene. She is eating a big juicy hamburger while seated at a street food table, happy mood. Warm color tones. Pinterest aesthetic. JPG.
+```
+
+---
+
+### #198 Person Name Act As Premium Sports Graphic
+
+<img src="assets/gpt-image-2-x-discussions/person-name-act-as-premium-sports-graphic-1.jpg" alt="Person Name Act As Premium Sports Graphic" width="440">
+
+- **Author:** [PromptLab](https://x.com/iamaiistudio)
+- **Source:** [X](https://x.com/iamaiistudio/status/2053205623693836672)
+- **Published:** May 9, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+[PERSON NAME]. Act as a premium sports graphic designer making a conceptual tribute poster. Style: an intricate "double-exposure photo-grid composite" blending mixed-media textures. CENTER (THE VESSEL): A large, high-contrast black-and-white portrait silhouette of [PERSON NAME] dominates the frame. This silhouette serves as the container holding everything else. GRID INTERIOR (MIXED MEDIA): Fill the inside of the silhouette with a dense photo-mosaic grid of career action moments. TEXTURE RULE: do not drop in flat images. Vary the cells with tactile, collage-style finishes: Halftone Dots: comic-book raster patterns on select cells. Fabric / Embroidery: faint thread or canvas weave evoking a jersey or patch. Film Grain: heavy noise on certain high-contrast action shots. COLOR STRATEGY: Anchor the piece in monochrome B&W. Drop selective color overlays (team or flag tones) onto a few isolated grid cells ONLY, creating visual rhythm. TYPOGRAPHY & BRANDING (STRICT MICRO-SCALING): Top Left (The Name): set "[PERSON NAME]" strictly in Inter Semibold. Kerning: tight negative kerning (-4%). Size: SMALL and understated. It must occupy MAXIMUM 20% of the canvas width. Do NOT make it large or loud. Top Right (The Symbol): place the primary logo (Team/Brand/Flag). Size: VERY SMALL. It must occupy MAXIMUM 10% of the canvas width. COMPOSITION & BACKGROUND: Background: off-white or light grey with a visible high-quality paper or concrete texture. It should not be flat digital white. Alignment: figure perfectly centered. Maintain wide negative space around the object.
+```
+
+---
+
+### #199 Recreate Look Classic Pokmon Game Boy Screenshot
+
+| View 1 | View 2 | View 3 |
+| --- | --- | --- |
+| <img src="assets/gpt-image-2-x-discussions/recreate-look-classic-pokmon-game-boy-screenshot-1.jpg" alt="Recreate Look Classic Pokmon Game Boy Screenshot 1" width="220"> | <img src="assets/gpt-image-2-x-discussions/recreate-look-classic-pokmon-game-boy-screenshot-2.jpg" alt="Recreate Look Classic Pokmon Game Boy Screenshot 2" width="220"> | <img src="assets/gpt-image-2-x-discussions/recreate-look-classic-pokmon-game-boy-screenshot-3.jpg" alt="Recreate Look Classic Pokmon Game Boy Screenshot 3" width="220"> |
+| <img src="assets/gpt-image-2-x-discussions/recreate-look-classic-pokmon-game-boy-screenshot-4.jpg" alt="Recreate Look Classic Pokmon Game Boy Screenshot 4" width="220"> |   |   |
+
+- **Author:** [PromptLab](https://x.com/iamaiistudio)
+- **Source:** [X](https://x.com/iamaiistudio/status/2053145065778979211)
+- **Published:** May 9, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+Recreate the look of a classic Pokémon Game Boy screenshot, but rendered as gorgeous, highly detailed pixel art. Layer in cool dramatic visual effects from the move being used, finished with a clean modern minimal UI on top.
+```
+
+---
+
+### #200 Anti Gravity Gymnastics Myth
+
+<img src="assets/gpt-image-2-x-discussions/anti-gravity-gymnastics-myth-1.webp" alt="Anti Gravity Gymnastics Myth" width="440">
+
+- **Author:** [GPTIMG2 AI](https://x.com/gptimg2-ai)
+- **Source:** [X](local-user-reference)
+- **Published:** April 27, 2026
+- **Languages:** zh, en
+
+**Prompt:**
+
+```text
+以我的人像参考为蓝本，创作一张收藏级史诗叙事风关于一位身形紧凑有力、动作轻盈、具有反重力气质的体操冠军的海报，不要做成常规奖牌肖像。以超大尺寸的脸部侧影剪影作为外轮廓，线条紧凑、有力量、优雅，并呈现反重力感。剪影内部，自然融合构建一位改变难度与回归意义的运动员世界观：漂浮在黑暗中的平衡木、像星尘一样的镁粉、体操馆聚光灯、不可能旋转中的身体剪影、跳马助跑线、手写训练笔记、奖牌如柔和倒影、一段助跑前的安静呼吸、展示旋转与落地的抽象几何，以及午夜后空无一人的训练馆。加入象征参考图中人物真实故事的细节：以她命名的动作、无人能及的难度、回归勇气、心理健康坦诚、暂停的权利，以及一种重力不得不与她协商的画面感。剪影内部世界必须无缝融入脸部轮廓，不要粘贴奥运图像。整体构图采用高级剪影叙事融合风格，营造双重曝光、电影级体育史诗、油画肌理、梦幻水彩雾感、柔和大气透视、纸张颗粒、干刷笔触边缘、神圣聚光、留白墨色缝隙和大面积极简留白。配色方案：镁粉白、深靛蓝、球馆金、哑红、冷银、柔黑。整体基调：力量、亲密、不可能、勇敢、优雅、神圣。如需添加文字，仅使用英文。主标题建议：GRAVITY HAD TO NEGOTIATE。副标题：The Quiet Before Flight。字体选用极简优雅衬线体或现代无衬线字体，遵循电影级排版逻辑。避雷要求：禁止出现奥运 logo、协会 logo、赞助商标识、错误文字、多余人像、畸形身体、廉价闪光特效、杂乱球馆背景、消费痛苦式戏剧化。
+```
+
+---
+
+### #201 Beauty Product Promotional Photo
 
 <img src="assets/gpt-image-2-x-discussions/beauty-product-promotional-photo-1.jpg" alt="Beauty Product Promotional Photo" width="440">
 
@@ -68,7 +3699,24 @@ Photorealistic close-up beauty campaign portrait of a stunning young Western wom
 
 ---
 
-### #2 Embroidered Birds Silk Relief Illustration
+### #202 Discipline And Legend
+
+<img src="assets/gpt-image-2-x-discussions/discipline-and-legend-1.webp" alt="Discipline And Legend" width="440">
+
+- **Author:** [GPTIMG2 AI](https://x.com/gptimg2-ai)
+- **Source:** [X](local-user-reference)
+- **Published:** April 27, 2026
+- **Languages:** zh, en
+
+**Prompt:**
+
+```text
+以我的人像参考为蓝本，创作一张收藏级史诗叙事风关于一位轮廓锐利、雕塑感强、自律气质明显的葡萄牙足球传奇的海报，不要做成普通足球明星宣传图。以超大尺寸的脸部侧影剪影作为外轮廓，线条锐利、雕塑感强、骄傲，并且极具辨识度。剪影内部，自然融合构建 参考图中人物的完整传奇世界观：马德拉岛面向大西洋的悬崖、少年在粗糙场地上训练、离开故乡的远航意象、里斯本训练场阴影、雨夜曼彻斯特灯光、马德里式纯白球场光线但不出现任何 logo、都灵石质建筑作为职业章节、职业后期边疆感的沙漠夜色、不可思议高度的头球滞空、弧线任意球轨迹、钉鞋压进湿草的痕迹、掌声化作海浪、五个金色球体作为抽象成就符号，以及一条由自律、执念、身体雕刻、宿敌关系和不断重塑构成的长路。隐藏一些代表他公众形象的小细节：高高跃起的剪影、非直接复制的庆祝动作氛围、永不熄灯的训练室、全球职业生涯像机场跑道一样延伸，以及追求完美背后的孤独代价。剪影内部世界必须与脸部轮廓自然融合，不要硬边拼贴。整体构图采用高级剪影叙事融合风格，营造双重曝光、电影级英雄海报设计、诗意氛围、油画肌理、梦幻水彩插画、古典雕塑光影、柔和透视、纸张颗粒、干刷笔触边缘、留白墨色缝隙和大面积克制留白。配色方案：大西洋深蓝、雕塑白、冠军金、深红、夜赛黑、暖沙金。整体基调：执念、野心、自律、孤独、华丽、传奇。如需添加文字，仅使用英文。主标题建议：MADE BY OBSESSION。副标题：A Life Scored In Gold。字体选用极简优雅衬线体或现代无衬线字体，遵循电影级排版逻辑。避雷要求：禁止出现俱乐部 logo、国家队 logo、赞助商标识、错误球衣文字、廉价健身海报感、夸张肌肉、多余人像、畸形手部、杂乱拼贴、低质特效。
+```
+
+---
+
+### #203 Embroidered Birds Silk Relief Illustration
 
 <img src="assets/gpt-image-2-x-discussions/embroidered-birds-silk-relief-illustration-1.jpg" alt="Embroidered Birds Silk Relief Illustration" width="440">
 
@@ -85,7 +3733,126 @@ Photorealistic close-up beauty campaign portrait of a stunning young Western wom
 
 ---
 
-### #3 Poster Layout Test
+### #204 Esports Dynasty
+
+<img src="assets/gpt-image-2-x-discussions/esports-dynasty-1.webp" alt="Esports Dynasty" width="440">
+
+- **Author:** [GPTIMG2 AI](https://x.com/gptimg2-ai)
+- **Source:** [X](local-user-reference)
+- **Published:** April 27, 2026
+- **Languages:** zh, en
+
+**Prompt:**
+
+```text
+以我的人像参考为蓝本，创作一张收藏级史诗叙事风关于一位神情冷静、克制、像战略家一样专注的韩国电竞王者的海报，不要做成普通电竞选手平面图。以超大尺寸的脸部侧影剪影作为外轮廓，线条冷静、精准、战略感强，并带有安静的王者气质。剪影内部，自然融合构建 参考图中的人物 的电竞王朝世界观：首尔夜色、玻璃高楼上的霓虹倒影、由显示器照亮的安静训练室、发光键盘、鼠标移动轨迹、没有官方标识的世界赛级巨型舞台、红金交错的舞台光、抽象几何化的中路线战场、像钟表一样推进的兵线节奏、技能轨迹、远处发光的奖杯剪影、队友化作细小阴影碎片、观众席变成星海、深夜 VOD 复盘笔记、所有人离开后仍亮着的台灯，以及十多年一直站在时代中心的压力。加入象征参考图中人物真实背景的细节：不直接画怪物而通过氛围表达“不可杀的魔王”神话、克制表情、对中路的控制、反复夺冠、回归压力和精通带来的孤独。剪影内部世界必须融入脸部轮廓，不要粘贴游戏截图。整体构图采用高级剪影叙事融合风格，营造双重曝光、电影级赛博诗意海报、油画肌理、水彩雾感、纸张颗粒、屏幕噪点质感、干刷笔触边缘、玻璃反射、大面积黑色留白和克制高级排版。配色方案：深黑、冷白、王朝红、冠军金、电子蓝、玻璃灰。整体基调：沉默、专注、统治力、神圣、孤独、东方赛博感。如需添加文字，仅使用英文。主标题建议：THE MID LANE NEVER FORGOT。副标题：A Kingdom Built In Silence。字体选用极简优雅衬线体或现代无衬线字体，遵循电影级排版逻辑。避雷要求：禁止出现战队 logo、游戏 logo、赛事 logo、赞助商标识、复制游戏 UI、可读的虚假 UI 文字、多余人像、畸形手部、廉价赛博模板、杂乱拼贴。
+```
+
+---
+
+### #205 Gpu Era Architect
+
+<img src="assets/gpt-image-2-x-discussions/gpu-era-architect-1.webp" alt="Gpu Era Architect" width="440">
+
+- **Author:** [GPTIMG2 AI](https://x.com/gptimg2-ai)
+- **Source:** [X](local-user-reference)
+- **Published:** April 27, 2026
+- **Languages:** zh, en
+
+**Prompt:**
+
+```text
+以我的人像参考为蓝本，创作一张收藏级史诗叙事风关于一位沉稳、精准、架构师气质鲜明的 AI 硬件时代领导者的海报，不要做成发布会截图。以超大尺寸的脸部侧影剪影作为外轮廓，线条精准、沉稳、像架构师一样，并具备高级辨识度。剪影内部，自然融合构建加速计算时代的完整世界观：不带品牌标识的发光 GPU 板、数据中心通道、绿色电路光、硅晶圆、服务器机架、供应链货轮、AI 模型图谱、发布会舞台光束、抽象黑色皮革质感、工厂规模的计算、由无形推理能力点亮的城市，以及数据流化作建筑光线。加入象征真实公众叙事的细节：CUDA 时代、AI 基础设施热潮、GPU 稀缺、数据中心规模、开发者生态、皮衣发布会神话，以及现代 AI 运行在隐藏物理机器之上的感觉。剪影内部世界必须自然融入脸部轮廓，不要像电路板拼贴。整体构图采用高级剪影叙事融合风格，营造双重曝光、电影级基础设施海报设计、油画肌理、梦幻水彩雾感、纸张颗粒、干刷笔触边缘、深色负空间、锋利祖母绿高光、柔和大气透视和留白墨色缝隙。配色方案：祖母绿、石墨黑、硅银、珍珠白、服务器蓝、暖金。整体基调：架构感、精准、强大、基础设施化、决断、高级。如需添加文字，仅使用英文。主标题建议：THE AGE RAN ON SILICON。副标题：Compute Became Destiny。字体选用极简优雅衬线体或现代无衬线字体，遵循电影级排版逻辑。避雷要求：禁止出现公司 logo、产品名称、股票图表、虚假声明、多余人像、畸形手部、通用机器人图像、杂乱电路板背景、廉价科技发布会设计。
+```
+
+---
+
+### #206 K Pop Cool Elegance
+
+<img src="assets/gpt-image-2-x-discussions/k-pop-cool-elegance-1.webp" alt="K Pop Cool Elegance" width="440">
+
+- **Author:** [GPTIMG2 AI](https://x.com/gptimg2-ai)
+- **Source:** [X](local-user-reference)
+- **Published:** April 27, 2026
+- **Languages:** zh, en
+
+**Prompt:**
+
+```text
+以我的人像参考为蓝本，创作一张收藏级史诗叙事风关于一位冷感优雅、时尚编辑气质强、舞台存在感克制的韩国流行歌手的海报，不要做成普通 K-pop 时尚拼贴。以超大尺寸的脸部侧影剪影作为外轮廓，线条精致、冷感、有磁性、偏高级时装编辑风，并高度可辨识。剪影内部，自然融合构建一位现代韩国流行与时尚 icon 的世界观：首尔傍晚街道、柔和摄影棚光、没有品牌 logo 的高级面料纹理、麦克风剪影、相机闪光尘埃、黑色丝绸、珍珠高光、编舞线条、钢琴房阴影、私密城市记忆、像秀场一样延伸的走廊，以及公共华丽与私人克制之间的反差。加入象征参考图中人物真实故事的细节：偶像训练纪律、solo 身份、时尚世界引力、冷感克制、舞台存在感，以及在巨大 spotlight 内仍显得私密的声音。剪影内部世界必须自然流入脸部轮廓，不要像明星 moodboard。整体构图采用高级剪影叙事融合风格，营造双重曝光、电影级时尚编辑氛围、油画肌理、梦幻水彩雾感、克制光泽、纸张颗粒、干刷笔触边缘、柔和过渡、留白墨色缝隙和大面积高级留白。配色方案：深黑、珍珠白、雾玫瑰、香槟金、烟灰、冷蓝。整体基调：安静、昂贵感、锋利、受控、优雅、现代。如需添加文字，仅使用英文。主标题建议：SOFT LIGHT, SHARP SILENCE。副标题：A City Learned Her Rhythm。字体选用极简优雅衬线体或现代无衬线字体，遵循电影级排版逻辑。避雷要求：禁止出现团体 logo、品牌 logo、官方服装、复制 MV 画面、多余人像、畸形手部、错误文字、杂乱拼贴、低质粉丝修图感。
+```
+
+---
+
+### #207 Marathon Sub Two History
+
+<img src="assets/gpt-image-2-x-discussions/marathon-sub-two-history-1.webp" alt="Marathon Sub Two History" width="440">
+
+- **Author:** [GPTIMG2 AI](https://x.com/gptimg2-ai)
+- **Source:** [X](local-user-reference)
+- **Published:** April 27, 2026
+- **Languages:** zh, en
+
+**Prompt:**
+
+```text
+以我的人像参考为蓝本，创作一张收藏级史诗叙事风关于一位身形瘦削、表情坚毅、来自东非高原的历史级马拉松跑者的海报，主题聚焦正式比赛马拉松破二的历史瞬间。以超大尺寸的脸部侧影剪影作为外轮廓，线条安静、瘦削、坚韧，像被耐力雕刻出来。剪影内部，自然融合构建他在伦敦马拉松创造历史的完整世界观：潮湿的伦敦清晨街道、泰晤士河雾气、远处发光的 The Mall 终点、像发光记忆丝线一样贯穿画面的 42.195 公里路线、消散在雾里的分段计时标记、肯尼亚红土训练道路、高原破晓、日出前漫长孤独的训练、跑鞋击打雨水的瞬间、身后被历史模糊化的第二名选手、观众化作白色声浪，以及以极简神圣时间戳形式出现的 1:59:30。加入象征不可能屏障被打破的细节：裂开的两小时钟面、冷空气中的呼吸、终点带化作地平线、金色晨光进入城市，人类极限在那一刻发生位移。剪影内部场景必须诗意且无缝，拒绝体育广告式拼贴。整体构图采用高级剪影叙事融合风格，营造双重曝光、电影级体育史纪录片氛围、油画肌理、梦幻水彩雾感、柔和大气透视、纸张颗粒、干刷笔触边缘、留白墨色缝隙和大面积极简留白。配色方案：伦敦雾灰、黎明金、肯尼亚红土、墨黑、珍珠白、冷青蓝。整体基调：神圣、历史性、安静、不可能、人类感、史诗感。如需添加文字，仅使用英文。主标题建议：THE FIRST MAN UNDER TWO。副标题：London, 1:59:30。字体选用极简优雅衬线体或现代无衬线字体，遵循克制的电影级排版逻辑。避雷要求：禁止出现赛事 logo、赞助商标识、错误国旗、错误成绩、廉价速度线、多余人像、畸形肢体、拥挤的马拉松广告构图、低质感海报排版。
+```
+
+---
+
+### #208 New Era Womens Basketball
+
+<img src="assets/gpt-image-2-x-discussions/new-era-womens-basketball-1.webp" alt="New Era Womens Basketball" width="440">
+
+- **Author:** [GPTIMG2 AI](https://x.com/gptimg2-ai)
+- **Source:** [X](local-user-reference)
+- **Published:** April 27, 2026
+- **Languages:** zh, en
+
+**Prompt:**
+
+```text
+以我的人像参考为蓝本，创作一张收藏级史诗叙事风关于一位年轻、专注、投射感强、带有新时代女子篮球气质的后卫的海报，不要做成普通篮球宣传图。以超大尺寸的脸部侧影剪影作为外轮廓，线条专注、带电、年轻、精准。剪影内部，自然融合构建一位改变女子篮球关注度的球员世界观：不出现 logo 的 Iowa 大学校园球馆氛围、像地平线一样发光的超远三分弧线、篮球从手中飞出并来自不可思议的距离、满座球馆、客场爆满、反射灯光的木地板、闪光灯、作为抽象纹理的报纸碎片、场边注视她的年轻女孩、转向新星的电视摄像机，以及职业舞台灯光像新章节一样打开。加入象征参考图中人物真实故事的细节：超远投射、得分纪录讨论、从大学到职业的过渡、巨大关注带来的压力，以及一项运动突然发现自己拥有更大房间的瞬间。剪影内部世界必须自然融入脸部轮廓，不要堆砌标题。整体构图采用高级剪影叙事融合风格，营造双重曝光、电影级新时代体育海报、水彩光感、油画肌理、纸张颗粒、干刷笔触边缘、柔和大气透视、留白墨色缝隙和大胆留白。配色方案：电光橙、午夜海军蓝、象牙白、球馆金、球场木棕、冷银。整体基调：带电、颠覆、年轻、自信、干净、上升。如需添加文字，仅使用英文。主标题建议：THE RANGE CHANGED THE ROOM。副标题：A New Crowd Found The Game。字体选用极简优雅衬线体或现代无衬线字体，遵循克制电影级排版逻辑。避雷要求：禁止出现联赛 logo、球队 logo、赞助商标识、错误球衣文字、多余人像、畸形手部、小报式设计、虚假标题、嘈杂粉丝拼贴。
+```
+
+---
+
+### #209 New Generation Tennis
+
+<img src="assets/gpt-image-2-x-discussions/new-generation-tennis-1.webp" alt="New Generation Tennis" width="440">
+
+- **Author:** [GPTIMG2 AI](https://x.com/gptimg2-ai)
+- **Source:** [X](local-user-reference)
+- **Published:** April 27, 2026
+- **Languages:** zh, en
+
+**Prompt:**
+
+```text
+以我的人像参考为蓝本，创作一张收藏级史诗叙事风关于一位年轻、优雅、充满上升感的新生代网球冠军的海报，不要做成普通网球肖像。以超大尺寸的脸部侧影剪影作为外轮廓，线条优雅、专注、年轻、向上。剪影内部，自然融合构建新生代网球冠军的世界观：雨后的蓝色硬地球场、暖光中的红土尘埃、像小太阳一样被抛起的发球球影、发光记忆线般的球拍线、纽约夜赛灯光、少年突破的气息、安静的更衣室便签、人群阴影、化作纹理的发布会麦克风、以温暖剪影呈现的家庭支持，以及一位年轻冠军克制地走进历史。加入象征参考图中人物真实故事的细节：早熟天赋、大满贯到来、压力下的耐心、速度、防守、成熟和时尚跨界感，但不要变成广告。剪影内部世界必须像连续记忆一样自然融入脸部轮廓，拒绝赛事拼贴。整体构图采用高级剪影叙事融合风格，营造双重曝光、电影级体育优雅、油画肌理、梦幻水彩雾感、纸张颗粒、干刷笔触边缘、柔和大气透视、留白墨色缝隙和精致负空间。配色方案：球场蓝、红土橙、珍珠白、深藏青、网球青柠绿、柔金。整体基调：年轻、优雅、耐心、全球化、沉着、面向未来。如需添加文字，仅使用英文。主标题建议：THE FUTURE LEARNED TO WAIT。副标题：Then It Served。字体选用极简优雅衬线体或现代无衬线字体，遵循克制电影级排版逻辑。避雷要求：禁止出现赛事 logo、赞助商标识、错误文字、多余人像、畸形手部、复制转播图形、时尚广告式杂乱、网球拼贴感。
+```
+
+---
+
+### #210 Nordic Football Myth
+
+<img src="assets/gpt-image-2-x-discussions/nordic-football-myth-1.webp" alt="Nordic Football Myth" width="440">
+
+- **Author:** [GPTIMG2 AI](https://x.com/gptimg2-ai)
+- **Source:** [X](local-user-reference)
+- **Published:** April 27, 2026
+- **Languages:** zh, en
+
+**Prompt:**
+
+```text
+以我的人像参考为蓝本，创作一张收藏级史诗叙事风关于一位金色长发、身形高大、爆发力极强的北欧强力中锋的海报，不要做成普通球星肖像。以超大尺寸的脸部侧影剪影作为外轮廓，线条冷峻、锋利、北欧感强、充满力量，并且具备高辨识度。剪影内部，自然融合构建参考图中人物的成长与爆发的完整世界观：挪威 Bryne 小镇训练场、冰冷的北欧海岸线、蓝灰色暴风云下的峡湾、少年中锋穿越欧洲夜赛的路径、萨尔茨堡时期的红色冬夜光感、多特时期的黄色雷霆氛围、雨夜曼彻斯特球场灯光但不出现任何官方标识、高大前锋冲过湿滑草皮、足球像陨石一样射向球网、前场压迫箭头、冲刺数据轨迹、后防线被撕开的瞬间、雾气中若隐若现的父子足球传承。加入能象征他公众形象的小众细节：冷酷终结、机械般重复训练、雨中飘动的金色长发、捕食者一样反越位前插、欧冠夜晚气息，以及一种由北方天气锻造出来的进球机器感。剪影内部场景必须与脸部轮廓自然融合，拒绝贴纸感和拼贴感。整体构图采用高级剪影叙事融合风格，营造双重曝光视觉质感，兼具电影级体育纪录片张力、诗意氛围、油画肌理、梦幻水彩插画、柔和大气透视、雾感过渡、纸张颗粒、干刷笔触边缘、留白墨色缝隙和大面积极简留白。配色方案：冰川蓝、深海黑、冷白、哑光金、湿润球场绿、雨水银灰。整体基调：冷冽野心、身体统治力、北欧神话感、未来中锋气质、克制奢华。如需添加文字，仅使用英文。主标题建议：THE MACHINE FROM THE NORTH。副标题：Built In Rain, Finished In Silence。字体选用极简优雅衬线体或现代无衬线字体，遵循电影级海报排版逻辑。避雷要求：禁止出现俱乐部官方 logo、国家队 logo、赞助商标识、错误球衣文字、多余人像、畸形手部、廉价火焰特效、随机幻想怪物、杂乱拼贴、模板化体育背景、低质感海报设计。
+```
+
+---
+
+### #211 Poster Layout Test
 
 | View 1 | View 2 |
 | --- | --- |
@@ -99,46 +3866,46 @@ Photorealistic close-up beauty campaign portrait of a stunning young Western wom
 **Prompt:**
 
 ```text
-GPT Image 2 Test / Poster Layout ロゴ配置や全体のレイアウトを含めた、告知ポスター形式のテスト出力。 『恋色ハレーション』をテーマに、最新モデルの総合的な表現力を検証。 参照画像渡してリリース告知ポスター作ってでこの出力 #HISA_SOUNDS #恋色ハレーション #GPTImage2 #ポスターデザイン
+GPT Image 2 Test / Poster Layout ロゴ配置や全体のレイアウトを含めた、告知ポスター形式のテスト出力。 『恋色ハレーション』をテーマに、最新モデルの総合的な表現力を検証。 参照画像渡してリリース告知ポスター作ってでこの出力
 ```
 
 ---
 
-### #4 Singapore Team Realistic Photo Case
+### #212 Stage Queen Power
 
-<img src="assets/gpt-image-2-x-discussions/singapore-team-realistic-photo-case-1.jpg" alt="Singapore Team Realistic Photo Case" width="540">
+<img src="assets/gpt-image-2-x-discussions/stage-queen-power-1.webp" alt="Stage Queen Power" width="440">
 
-- **Author:** [fishbiscuit (LinkedIn Arc)](https://x.com/not_qz)
-- **Source:** [X](https://x.com/not_qz/status/2048661272108187969)
+- **Author:** [GPTIMG2 AI](https://x.com/gptimg2-ai)
+- **Source:** [X](local-user-reference)
 - **Published:** April 27, 2026
-- **Languages:** en
+- **Languages:** zh, en
 
 **Prompt:**
 
 ```text
-Had a great friday with the @devfolio team in sunny, rainy, and slightly hazy Singapore This was definitely real and not me trying GPT Image 2
+以我的人像参考为蓝本，创作一张收藏级史诗叙事风关于一位气场强大、舞台统御力极强、女王感鲜明的全球音乐表演者的海报，不要复制巡演视觉或专辑风格。以超大尺寸的脸部侧影剪影作为外轮廓，线条女王感、发光、具有统御力和雕塑感。剪影内部，自然融合构建一位把舞台艺术变成帝国的表演者世界观：温暖聚光雾气、铬银反射、巨型场馆、像合唱团一样的光束、舞者阵型阴影、南方根源、黑胶唱片纹路、银色织物波浪、化作金色建筑的歌声、麦克风剪影、反射灯光的黑色舞台地面，以及不复制具体巡演视觉但能暗示强大入场的抽象动态。加入象征参考图中人物真实故事的细节：声乐控制、表演完美主义、文化作者身份、Houston 根源、舞蹈纪律、母亲身份与掌控力，以及舞台可以成为王国的感觉。剪影内部世界必须自然融入脸部轮廓，不要像华丽拼贴。整体构图采用高级剪影叙事融合风格，营造双重曝光、电影级奢华音乐海报、油画肌理、梦幻水彩光晕、柔和大气透视、纸张颗粒、干刷笔触边缘、克制奢华、留白墨色缝隙和大面积高级留白。配色方案：铬银、深黑、蜂蜜金、珍珠白、暖青铜、电光蓝。整体基调：王者、强大、精致、神圣、华丽、受控。如需添加文字，仅使用英文。主标题建议：THE STAGE BECAME A KINGDOM。副标题：Built From Voice And Light。字体选用极简优雅衬线体或现代无衬线字体，遵循电影级排版逻辑。避雷要求：禁止出现官方巡演 logo、专辑封面、赞助商标识、复制舞台服装、多余人像、畸形手部、廉价亮片、过度设计的粉丝海报感、虚假活动文字。
 ```
 
 ---
 
-### #5 Suppress Fragmented Rendering Negative Prompt
+### #213 Super Bowl Calm Leader
 
-<img src="assets/gpt-image-2-x-discussions/suppress-fragmented-rendering-negative-prompt-1.jpg" alt="Suppress Fragmented Rendering Negative Prompt" width="360">
+<img src="assets/gpt-image-2-x-discussions/super-bowl-calm-leader-1.webp" alt="Super Bowl Calm Leader" width="440">
 
-- **Author:** [莉卡啵啵](https://x.com/licca_bobo)
-- **Source:** [X](https://x.com/licca_bobo/status/2048660771618562502)
+- **Author:** [GPTIMG2 AI](https://x.com/gptimg2-ai)
+- **Source:** [X](local-user-reference)
 - **Published:** April 27, 2026
-- **Languages:** en
+- **Languages:** zh, en
 
 **Prompt:**
 
 ```text
-Finally managed to suppress the fragmented rendering in GPT Image 2. The stability isn’t quite there yet, but it’s definitely usable now. With the noise brought down, the next thing to tackle is the ratio of residual micro-line details. In essence, it’s about minimizing any chance for the model to “fill space with noise.” Next step is to test whether I can complete the entire deck of playing cards under this setup. I’ll drop the full negative prompt in the comments — have fun experimenting ✦ #GPT_Image2
+以我的人像参考为蓝本，创作一张收藏级史诗叙事风关于一位眼神冷静、动作灵活、具备逆转气质的美式橄榄球四分卫的海报，不要做成普通四分卫动作海报。以超大尺寸的脸部侧影剪影作为外轮廓，线条冷静、锋利、经历风暴，并具备电影感。剪影内部，自然融合构建现代第四节四分卫神话：不出现官方标识的红色球场灯光、寒冷季后赛天气、雨中的草皮、螺旋飞行的橄榄球轨迹、破碎战术中的逃逸路径、战术板图形、no-look 传球路线、第四节时钟碎片、被处理成远处记忆的彩带、护肩阴影、被冠军压力抽象化的城市天际线、边线耳机微光，以及最后一攻出手前的寂静。加入象征参考图中人物真实职业特征的细节：超级碗压力、即兴创造、特殊出手角度、混乱中的冷静、逆转能量，以及时钟仿佛成为他进攻体系的一部分。剪影内部场景必须有机融合，不要像橄榄球照片拼贴。整体构图采用高级剪影叙事融合风格，营造双重曝光、电影级体育戏剧光影、油画肌理、梦幻水彩雾感、纸张颗粒、干刷笔触边缘、紧张大气透视、深色阴影、金色轮廓光和克制留白。配色方案：深红、黑色、象牙白、草皮绿、风暴灰、冠军金。整体基调：关键时刻、戏剧性、韧性、美式、高压、冷静。如需添加文字，仅使用英文。主标题建议：THE CLOCK NEVER SCARED HIM。副标题：Fourth Quarter Weather。字体选用极简优雅衬线体或现代无衬线字体，遵循电影级排版逻辑。避雷要求：禁止出现 NFL logo、球队 logo、赞助商标识、虚假比分牌文字、错误文字、多余人像、畸形手部、混乱动作拼贴、廉价体育图形。
 ```
 
 ---
 
-### #6 Luxury Tech Fashion Camera Campaign
+### #214 Luxury Tech Fashion Camera Campaign
 
 <img src="assets/gpt-image-2-x-discussions/luxury-tech-fashion-camera-campaign-1.jpg" alt="Luxury Tech Fashion Camera Campaign" width="540">
 
@@ -155,7 +3922,7 @@ Luxury tech fashion campaign, oversized professional telephoto camera lens place
 
 ---
 
-### #7 Minimal Clay 3D Render Template
+### #215 Minimal Clay 3D Render Template
 
 <img src="assets/gpt-image-2-x-discussions/minimal-clay-3d-render-template-1.jpg" alt="Minimal Clay 3D Render Template" width="540">
 
@@ -172,7 +3939,7 @@ A minimalist 3D render of a [SUBJECT], featuring a soft, smooth clay-like textur
 
 ---
 
-### #8 Safety Goggles Motion Blur Portrait
+### #216 Safety Goggles Motion Blur Portrait
 
 <img src="assets/gpt-image-2-x-discussions/safety-goggles-motion-blur-portrait-1.jpg" alt="Safety Goggles Motion Blur Portrait" width="360">
 
@@ -189,7 +3956,7 @@ portrait of a young woman with short curly black hair and fair skin, wearing tra
 
 ---
 
-### #9 Ultra Wide Fisheye Street Portrait
+### #217 Ultra Wide Fisheye Street Portrait
 
 <img src="assets/gpt-image-2-x-discussions/ultra-wide-fisheye-street-portrait-1.jpg" alt="Ultra Wide Fisheye Street Portrait" width="620">
 
@@ -201,12 +3968,12 @@ portrait of a young woman with short curly black hair and fair skin, wearing tra
 **Prompt:**
 
 ```text
-Prompt Make an Ultra-wide fisheye lens perspective shot from ground level looking straight up at a young women crouching mid-air between brick buildings forming a circular frame around the sky. She reaches one hand dramatically toward the camera, fingers spread wide, creating strong foreground distortion and depth. Dynamic action pose, confident expression, casual streetwear outfit: fitted white t-shirt, blue straight-leg jeans, red and white sneakers. Urban European neighborhood setting with brick houses, tiled roofs, windows visible around the edges. Bright daylight, clear blue sky, natural lighting, sharp focus, high detail, cinematic composition, exaggerated perspective, 8k resolution, photorealistic, adventure photography style.
+Make an Ultra-wide fisheye lens perspective shot from ground level looking straight up at a young women crouching mid-air between brick buildings forming a circular frame around the sky. She reaches one hand dramatically toward the camera, fingers spread wide, creating strong foreground distortion and depth. Dynamic action pose, confident expression, casual streetwear outfit: fitted white t-shirt, blue straight-leg jeans, red and white sneakers. Urban European neighborhood setting with brick houses, tiled roofs, windows visible around the edges. Bright daylight, clear blue sky, natural lighting, sharp focus, high detail, cinematic composition, exaggerated perspective, 8k resolution, photorealistic, adventure photography style.
 ```
 
 ---
 
-### #10 American Graduation Silhouette Poster
+### #218 American Graduation Silhouette Poster
 
 <img src="assets/gpt-image-2-x-discussions/american-graduation-silhouette-poster-1.png" alt="American Graduation Silhouette Poster" width="440">
 
@@ -223,7 +3990,7 @@ Create a collectible epic narrative graduation poster based on my portrait refer
 
 ---
 
-### #11 Candid Bedroom Selfie
+### #219 Candid Bedroom Selfie
 
 <img src="assets/gpt-image-2-x-discussions/candid-bedroom-selfie-1.jpg" alt="Candid Bedroom Selfie" width="440">
 
@@ -235,12 +4002,12 @@ Create a collectible epic narrative graduation poster based on my portrait refer
 **Prompt:**
 
 ```text
-GPT Image 2.0 just dropped. And it absolutely smokes Nano Banana 2. I ran the exact same prompt on both models. Look at the difference. Here's the exact prompt: "Candid selfie of a young woman with shoulder-length honey-blonde hair with lighter highlights, green-grey eyes, rosy cheeks, and a natural no-makeup makeup look. She is wearing a light grey hoodie and looking slightly off-camera with a relaxed expression. Background shows a cosy bedroom with warm fairy lights strung on a pink wall, a unmade bed with tan bedding, and a small white desk with stacked books. Soft, warm ambient lighting. Photo-realistic, casual, intimate feel." GPT Image 2.0 is on top. Nano Banana 2 is on the bottom. The gap is not small. Try it yourself. You'll see. Repost to help your network.
+Candid selfie of a young woman with shoulder-length honey-blonde hair with lighter highlights, green-grey eyes, rosy cheeks, and a natural no-makeup makeup look. She is wearing a light grey hoodie and looking slightly off-camera with a relaxed expression. Background shows a cosy bedroom with warm fairy lights strung on a pink wall, a unmade bed with tan bedding, and a small white desk with stacked books. Soft, warm ambient lighting. Photo-realistic, casual, intimate feel.
 ```
 
 ---
 
-### #12 Candid Recording Portrait
+### #220 Candid Recording Portrait
 
 <img src="assets/gpt-image-2-x-discussions/candid-recording-portrait-1.jpg" alt="Candid Recording Portrait" width="360">
 
@@ -252,12 +4019,12 @@ GPT Image 2.0 just dropped. And it absolutely smokes Nano Banana 2. I ran the ex
 **Prompt:**
 
 ```text
-GPT Image 2 and Seedance 2.0 on Higgsfield Prompt: A realistic young woman sitting casually in a softly lit bedroom during late afternoon. She is holding her phone very close to her face as if recording a private video or voice note. Framing is tight and slightly imperfect. Expression: thoughtful, slightly shy, natural. Minimal makeup, natural skin texture, relaxed clothing. Lighting: warm natural light fading from a window, soft shadows. Environment: simple bedroom, calm and lived-in. Style: ultra-realistic, looks like a real phone recording, slightly grainy, not cinematic. 0:08
+A realistic young woman sitting casually in a softly lit bedroom during late afternoon. She is holding her phone very close to her face as if recording a private video or voice note. Framing is tight and slightly imperfect. Expression: thoughtful, slightly shy, natural. Minimal makeup, natural skin texture, relaxed clothing. Lighting: warm natural light fading from a window, soft shadows. Environment: simple bedroom, calm and lived-in. Style: ultra-realistic, looks like a real phone recording, slightly grainy, not cinematic. 0:08
 ```
 
 ---
 
-### #13 Costco Merch Concept Posters
+### #221 Costco Merch Concept Posters
 
 | View 1 | View 2 | View 3 |
 | --- | --- | --- |
@@ -277,7 +4044,7 @@ Dream job is to be in charge of merch at Costco. I think I nailed it. Y'all shou
 
 ---
 
-### #14 Cyberpunk Sci Fi Profile
+### #222 Cyberpunk Sci Fi Profile
 
 <img src="assets/gpt-image-2-x-discussions/cyberpunk-sci-fi-profile-1.jpg" alt="Cyberpunk Sci Fi Profile" width="440">
 
@@ -289,12 +4056,12 @@ Dream job is to be in charge of merch at Costco. I think I nailed it. Y'all shou
 **Prompt:**
 
 ```text
-GPT Image 2 on ChatGPT app. Prompt: A cinematic side-profile portrait of a rugged man with a tied-back bun and full beard, wearing round dark sunglasses and a textured leather jacket. His skin is detailed and slightly weathered. The background is a futuristic sci-fi interface filled with glowing orange and red data streams, star maps, celestial navigation diagrams, grids, and holographic UI elements. Fiery particle effects and ember-like energy swirl around him, creating a cosmic, high-tech atmosphere. Dark color palette with strong contrast, dramatic lighting, ultra-detailed, sharp focus, 8K, cyberpunk aesthetic, cinematic composition, depth of field.
+A cinematic side-profile portrait of a rugged man with a tied-back bun and full beard, wearing round dark sunglasses and a textured leather jacket. His skin is detailed and slightly weathered. The background is a futuristic sci-fi interface filled with glowing orange and red data streams, star maps, celestial navigation diagrams, grids, and holographic UI elements. Fiery particle effects and ember-like energy swirl around him, creating a cosmic, high-tech atmosphere. Dark color palette with strong contrast, dramatic lighting, ultra-detailed, sharp focus, 8K, cyberpunk aesthetic, cinematic composition, depth of field.
 ```
 
 ---
 
-### #15 London Graduation Silhouette Poster
+### #223 London Graduation Silhouette Poster
 
 <img src="assets/gpt-image-2-x-discussions/london-graduation-silhouette-poster-1.png" alt="London Graduation Silhouette Poster" width="440">
 
@@ -311,7 +4078,7 @@ Create a collectible epic narrative graduation poster based on my portrait refer
 
 ---
 
-### #16 Musician Leaving Bodega
+### #224 Musician Leaving Bodega
 
 | View 1 | View 2 |
 | --- | --- |
@@ -325,12 +4092,12 @@ Create a collectible epic narrative graduation poster based on my portrait refer
 **Prompt:**
 
 ```text
-The Battle Of the Giants. Nano Banana Pro vs GPT Image 2. Which one wins? Let me know: Prompt: A candid, magazine-cover quality documentary photograph of a young musician with curly hair, casually carrying a worn guitar case, stepping out of a classic downtown bodega at 11 PM. The lighting features a complex mixed color temperature: a bright neon "OPEN" sign casts an intense, warm red glow across his face, while a yellow streetlamp provides a striking backlight behind him. The image perfectly emulates 35mm film shot on a Canon AE-1 with a 50mm f/1.4 lens wide open, exhibiting a shallow depth of field with the background beautifully blurred. It captures the exact aesthetics of CineStill 800T film, specifically featuring the distinctive soft red halation bloom radiating outward from the neon light sources, a tungsten white balance, and moody, slightly green-tinted shadows in the darkest areas. Cinematic night photography, photorealistic, highly detailed.
+A candid, magazine-cover quality documentary photograph of a young musician with curly hair, casually carrying a worn guitar case, stepping out of a classic downtown bodega at 11 PM. The lighting features a complex mixed color temperature: a bright neon "OPEN" sign casts an intense, warm red glow across his face, while a yellow streetlamp provides a striking backlight behind him. The image perfectly emulates 35mm film shot on a Canon AE-1 with a 50mm f/1.4 lens wide open, exhibiting a shallow depth of field with the background beautifully blurred. It captures the exact aesthetics of CineStill 800T film, specifically featuring the distinctive soft red halation bloom radiating outward from the neon light sources, a tungsten white balance, and moody, slightly green-tinted shadows in the darkest areas. Cinematic night photography, photorealistic, highly detailed.
 ```
 
 ---
 
-### #17 Old Delhi Sweet Shop
+### #225 Old Delhi Sweet Shop
 
 | View 1 | View 2 |
 | --- | --- |
@@ -344,12 +4111,12 @@ The Battle Of the Giants. Nano Banana Pro vs GPT Image 2. Which one wins? Let me
 **Prompt:**
 
 ```text
-Which one wins? Nano Banana Pro GPT Image 2. Let's find out. Prompt: Create a photorealistic travel-documentary image of a small sweet-shop storefront in Old Delhi at midday. A painted shop signboard above the door reads "मिठाई की दुकान" in large bold yellow hand-painted Devanagari on a deep red background, with "SWEET SHOP" in smaller roman letters beneath. Realistic hand-painted texture, slight wear, natural shadow. Authentic script proportion. Spelling and characters exact. No extra signage in frame, no watermark.
+Create a photorealistic travel-documentary image of a small sweet-shop storefront in Old Delhi at midday. A painted shop signboard above the door reads "मिठाई की दुकान" in large bold yellow hand-painted Devanagari on a deep red background, with "SWEET SHOP" in smaller roman letters beneath. Realistic hand-painted texture, slight wear, natural shadow. Authentic script proportion. Spelling and characters exact. No extra signage in frame, no watermark.
 ```
 
 ---
 
-### #18 Singapore Graduation Silhouette Poster
+### #226 Singapore Graduation Silhouette Poster
 
 <img src="assets/gpt-image-2-x-discussions/singapore-graduation-silhouette-poster-1.png" alt="Singapore Graduation Silhouette Poster" width="440">
 
@@ -366,24 +4133,24 @@ Create a collectible epic narrative graduation poster based on my portrait refer
 
 ---
 
-### #19 Toddler Crayon Scribble Art
+### #227 Toddler Crayon Scribble Art
 
 <img src="assets/gpt-image-2-x-discussions/toddler-crayon-scribble-art-1.jpg" alt="Toddler Crayon Scribble Art" width="540">
 
 - **Author:** [きらりあ・ネオン](https://x.com/akakageAI)
 - **Source:** [X](https://x.com/akakageAI/status/2047812983389356276)
 - **Published:** April 25, 2026
-- **Languages:** ja, en
+- **Languages:** zh, en
 
 **Prompt:**
 
 ```text
-· 成员 GPT image 2で使えるプロンプト考えたにゃん 遊んでみてにゃ！ Prompt: (被写体) in the style of super bad child drawing, toddler art, scribbles, messy crayon lines on white background, completely lack of technique, terrible composition, chaotic colors, barely recognizable shapes, very raw, honest art, pure naivety, unrefined style, 4:3 Negative: good drawing, nice lines, clear shapes, neat, pretty, smooth, realistic, talented art, coherent composition, artistic style, professional, skilled, masterpiece, beautiful, detailed
+(被写体) in the style of super bad child drawing, toddler art, scribbles, messy crayon lines on white background, completely lack of technique, terrible composition, chaotic colors, barely recognizable shapes, very raw, honest art, pure naivety, unrefined style, 4:3 Negative: good drawing, nice lines, clear shapes, neat, pretty, smooth, realistic, talented art, coherent composition, artistic style, professional, skilled, masterpiece, beautiful, detailed
 ```
 
 ---
 
-### #20 Architectural Blueprint Maple Fashion Portrait
+### #228 Architectural Blueprint Maple Fashion Portrait
 
 | View 1 | View 2 | View 3 |
 | --- | --- | --- |
@@ -403,7 +4170,7 @@ A high-fashion cinematic portrait of a young woman with a thoughtful expression,
 
 ---
 
-### #21 Blue Peacocks Botanical Ornament
+### #229 Blue Peacocks Botanical Ornament
 
 <img src="assets/gpt-image-2-x-discussions/blue-peacocks-botanical-ornament-1.jpg" alt="Blue Peacocks Botanical Ornament" width="620">
 
@@ -420,7 +4187,7 @@ symmetrical design featuring two elegant blue peacocks with detailed feather pat
 
 ---
 
-### #22 Crispy Fried Chicken Bucket Ad
+### #230 Crispy Fried Chicken Bucket Ad
 
 | View 1 | View 2 |
 | --- | --- |
@@ -439,7 +4206,7 @@ A cinematic food advertisement featuring a red and white striped paper chicken b
 
 ---
 
-### #23 Gongbi Mandarin Ducks Peony Garden
+### #231 Gongbi Mandarin Ducks Peony Garden
 
 <img src="assets/gpt-image-2-x-discussions/gongbi-mandarin-ducks-peony-garden-1.jpg" alt="Gongbi Mandarin Ducks Peony Garden" width="620">
 
@@ -456,7 +4223,7 @@ A cinematic food advertisement featuring a red and white striped paper chicken b
 
 ---
 
-### #24 Hairstyle Analysis Chart
+### #232 Hairstyle Analysis Chart
 
 <img src="assets/gpt-image-2-x-discussions/hairstyle-analysis-chart-1.jpg" alt="Hairstyle Analysis Chart" width="620">
 
@@ -473,7 +4240,7 @@ Create a hairstyle analysis chart using this portrait. Show side-by-side hairsty
 
 ---
 
-### #25 Hand Drawn Educational Infographic
+### #233 Hand Drawn Educational Infographic
 
 <img src="assets/gpt-image-2-x-discussions/hand-drawn-educational-infographic-1.jpg" alt="Hand Drawn Educational Infographic" width="360">
 
@@ -490,7 +4257,7 @@ Create a one-page hand-drawn educational infographic. Style: Warm cream paper ba
 
 ---
 
-### #26 Japanese Cafe Apron Portrait
+### #234 Japanese Cafe Apron Portrait
 
 <img src="assets/gpt-image-2-x-discussions/japanese-cafe-apron-portrait-1.jpg" alt="Japanese Cafe Apron Portrait" width="620">
 
@@ -507,7 +4274,7 @@ Create a one-page hand-drawn educational infographic. Style: Warm cream paper ba
 
 ---
 
-### #27 Japanese Negative Film Bus Window Portrait
+### #235 Japanese Negative Film Bus Window Portrait
 
 <img src="assets/gpt-image-2-x-discussions/japanese-negative-film-bus-window-portrait-1.jpg" alt="Japanese Negative Film Bus Window Portrait" width="360">
 
@@ -524,7 +4291,7 @@ Japanese negative film aesthetic, bus window seat, soft daylight streaming in, s
 
 ---
 
-### #28 Japanese Negative Film Window Portrait
+### #236 Japanese Negative Film Window Portrait
 
 <img src="assets/gpt-image-2-x-discussions/japanese-negative-film-window-portrait-1.jpg" alt="Japanese Negative Film Window Portrait" width="360">
 
@@ -541,7 +4308,7 @@ Japanese negative film aesthetic, quiet summer afternoon, natural candid moment,
 
 ---
 
-### #29 Last Supper Selfie
+### #237 Last Supper Selfie
 
 <img src="assets/gpt-image-2-x-discussions/last-supper-selfie-1.jpg" alt="Last Supper Selfie" width="620">
 
@@ -558,7 +4325,7 @@ a striking and unexpected selfie of Jesus with his disciples during their final 
 
 ---
 
-### #30 Miniature Self Portrait
+### #238 Miniature Self Portrait
 
 <img src="assets/gpt-image-2-x-discussions/miniature-self-portrait-1.jpg" alt="Miniature Self Portrait" width="440">
 
@@ -575,7 +4342,7 @@ An ultra-realistic cinematic portrait of a woman from a photo, fully preserving 
 
 ---
 
-### #31 Playful Brand Icon Collection
+### #239 Playful Brand Icon Collection
 
 | View 1 | View 2 | View 3 |
 | --- | --- | --- |
@@ -595,7 +4362,7 @@ Create a cohesive collection of playful icons for [BRAND NAME], a [BRAND TYPE/IN
 
 ---
 
-### #32 Premium Orange Juice Bottle Ad
+### #240 Premium Orange Juice Bottle Ad
 
 | View 1 | View 2 |
 | --- | --- |
@@ -614,7 +4381,7 @@ Create a bold, high-end commercial poster for a premium orange juice brand, shot
 
 ---
 
-### #33 Soccer Event Poster Redesign
+### #241 Soccer Event Poster Redesign
 
 <img src="assets/gpt-image-2-x-discussions/soccer-event-poster-redesign-1.jpg" alt="Soccer Event Poster Redesign" width="440">
 
@@ -631,7 +4398,7 @@ You are a premium graphic designer with a human feel. Transform this boring post
 
 ---
 
-### #34 Song Dynasty Moral Maxim Painting
+### #242 Song Dynasty Moral Maxim Painting
 
 <img src="assets/gpt-image-2-x-discussions/song-dynasty-moral-maxim-painting-1.jpg" alt="Song Dynasty Moral Maxim Painting" width="440">
 
@@ -648,7 +4415,7 @@ You are a premium graphic designer with a human feel. Transform this boring post
 
 ---
 
-### #35 2026 Nine Palaces Flying Star Chart
+### #243 2026 Nine Palaces Flying Star Chart
 
 <img src="assets/gpt-image-2-x-discussions/2026-nine-palaces-flying-star-chart-1.jpg" alt="2026 Nine Palaces Flying Star Chart" width="540">
 
@@ -665,7 +4432,7 @@ Create a clean, symmetrical Chinese feng shui infographic poster in a traditiona
 
 ---
 
-### #36 Anime Chicken Katana Portrait
+### #244 Anime Chicken Katana Portrait
 
 <img src="assets/gpt-image-2-x-discussions/anime-chicken-katana-portrait-1.jpg" alt="Anime Chicken Katana Portrait" width="440">
 
@@ -682,7 +4449,7 @@ Classic Bathtime Portrait of a Chicken in a Miniature Clawfoot Tub An anime-styl
 
 ---
 
-### #37 Arpg Dialogue Game Screenshot
+### #245 Arpg Dialogue Game Screenshot
 
 <img src="assets/gpt-image-2-x-discussions/arpg-dialogue-game-screenshot-1.jpg" alt="Arpg Dialogue Game Screenshot" width="540">
 
@@ -699,7 +4466,7 @@ Generate an ARPG dialogue game screenshot inspired by [film/series name]
 
 ---
 
-### #38 Coloring Book Page Template
+### #246 Coloring Book Page Template
 
 <img src="assets/gpt-image-2-x-discussions/coloring-book-page-template-1.jpg" alt="Coloring Book Page Template" width="440">
 
@@ -716,7 +4483,7 @@ make a coloring book page with themes of [SUBJECTS], portrait Mode Any themes yo
 
 ---
 
-### #39 Commercial Storyboard Sheet
+### #247 Commercial Storyboard Sheet
 
 <img src="assets/gpt-image-2-x-discussions/commercial-storyboard-sheet-1.jpg" alt="Commercial Storyboard Sheet" width="620">
 
@@ -733,7 +4500,7 @@ Create a cinematic commercial storyboard sheet. LAYOUT: - Fixed 6-panel grid (2x
 
 ---
 
-### #40 Crayon Meadow Flower Girl
+### #248 Crayon Meadow Flower Girl
 
 <img src="assets/gpt-image-2-x-discussions/crayon-meadow-flower-girl-1.jpg" alt="Crayon Meadow Flower Girl" width="540">
 
@@ -750,7 +4517,7 @@ Little girl picking flowers in a meadow, crayon drawing illustration, hand-drawn
 
 ---
 
-### #41 Dreamy Nemophila Date Portrait
+### #249 Dreamy Nemophila Date Portrait
 
 <img src="assets/gpt-image-2-x-discussions/dreamy-nemophila-date-portrait-1.jpg" alt="Dreamy Nemophila Date Portrait" width="440">
 
@@ -767,7 +4534,7 @@ A dreamy vertical spring portrait photo of a young woman standing in profile in 
 
 ---
 
-### #42 Fake Openai X Post Elon Ceo
+### #250 Fake Openai X Post Elon Ceo
 
 <img src="assets/gpt-image-2-x-discussions/fake-openai-x-post-elon-ceo-1.jpg" alt="Fake Openai X Post Elon Ceo" width="360">
 
@@ -784,7 +4551,7 @@ Create a screenshot of an X post by OpenAI announcing Elon musk As their new CEO
 
 ---
 
-### #43 Ford Mustang Driveway Fashion Portrait
+### #251 Ford Mustang Driveway Fashion Portrait
 
 <img src="assets/gpt-image-2-x-discussions/ford-mustang-driveway-fashion-portrait-1.jpg" alt="Ford Mustang Driveway Fashion Portrait" width="440">
 
@@ -801,7 +4568,7 @@ Ultra-realistic cinematic DSLR photograph of an 18-year-old handsome young man w
 
 ---
 
-### #44 Green Tea Film Kit Product
+### #252 Green Tea Film Kit Product
 
 <img src="assets/gpt-image-2-x-discussions/green-tea-film-kit-product-1.jpg" alt="Green Tea Film Kit Product" width="540">
 
@@ -813,12 +4580,12 @@ Ultra-realistic cinematic DSLR photograph of an 18-year-old handsome young man w
 **Prompt:**
 
 ```text
-GPT Image 2 E-commerce Product Prompt: CALMING GREEN TEA Film Kit displayed frontally, the open box shows soft sage-green film pouches and translucent ampoules with matte silver caps, product placed centrally with clear branding "CALMING GREEN TEA -- 7 Days to Soothed Skin," pastel green background with botanical graphic accents, three minimal icons (leaf, wave, balance) floating around the product to emphasize benefits, photographic, hyper detailed, ultra realistic, lifelike, 8k, high detail, soft professional lighting.
+CALMING GREEN TEA Film Kit displayed frontally, the open box shows soft sage-green film pouches and translucent ampoules with matte silver caps, product placed centrally with clear branding "CALMING GREEN TEA -- 7 Days to Soothed Skin," pastel green background with botanical graphic accents, three minimal icons (leaf, wave, balance) floating around the product to emphasize benefits, photographic, hyper detailed, ultra realistic, lifelike, 8k, high detail, soft professional lighting.
 ```
 
 ---
 
-### #45 Japanese Blue Cranes Chrysanthemum Print
+### #253 Japanese Blue Cranes Chrysanthemum Print
 
 <img src="assets/gpt-image-2-x-discussions/japanese-blue-cranes-chrysanthemum-print-1.jpg" alt="Japanese Blue Cranes Chrysanthemum Print" width="440">
 
@@ -835,7 +4602,7 @@ Delicate Japanese-inspired art of two blue and teal cranes flying among oversize
 
 ---
 
-### #46 Json Prompt Recreation
+### #254 Json Prompt Recreation
 
 <img src="assets/gpt-image-2-x-discussions/json-prompt-recreation-1.jpg" alt="Json Prompt Recreation" width="360">
 
@@ -847,12 +4614,12 @@ Delicate Japanese-inspired art of two blue and teal cranes flying among oversize
 **Prompt:**
 
 ```text
-how to generate AI photos that look 100% real with GPT-image-2: out of the box, GPT image-2 has a visible AI look without references. here’s how to fix that: go to Pinterest and grab any photo with the aesthetic you want upload it to Claude Opus and prompt: “analyze this photo and give me a detailed JSON prompt that recreates it. break down the color grading and every exact color in the photo” (use Opus, not Sonnet. Opus has stronger visual analysis and writes more detailed JSON) paste that JSON into ChatGPT upload your product image and prompt: “using this JSON as reference, generate a person holding my product” save that generated photo as your character reference attach it to every future generation for facial consistency you now have a consistent UGC model that works across any product the JSON controls the lighting and color grading. GPT image-2 handles the character. you control the product placement. the #1 tell on AI photos is flat colors and a grainy look. this method removes both. 5 minutes to set up. unlimited variations after.
+“using this JSON as reference, generate a person holding my product” save that generated photo as your character reference attach it to every future generation for facial consistency you now have a consistent UGC model that works across any product the JSON controls the lighting and color grading. GPT image-2 handles the character. you control the product placement. the #1 tell on AI photos is flat colors and a grainy look. this method removes both. 5 minutes to set up. unlimited variations after.
 ```
 
 ---
 
-### #47 Kurigawa Ramen Landing Page
+### #255 Kurigawa Ramen Landing Page
 
 <img src="assets/gpt-image-2-x-discussions/kurigawa-ramen-landing-page-1.jpg" alt="Kurigawa Ramen Landing Page" width="440">
 
@@ -869,7 +4636,7 @@ Create a landing page for a ramen shop named KURIGAWA using this image as a refe
 
 ---
 
-### #48 Laptop Ui Ux Mockup
+### #256 Laptop Ui Ux Mockup
 
 <img src="assets/gpt-image-2-x-discussions/laptop-ui-ux-mockup-1.jpg" alt="Laptop Ui Ux Mockup" width="540">
 
@@ -881,12 +4648,12 @@ Create a landing page for a ramen shop named KURIGAWA using this image as a refe
 **Prompt:**
 
 ```text
-GPT Image 2 UI Mockup Prompt: A hyper-realistic UI/UX mockup displayed on a slim modern laptop placed on a minimal wooden desk with soft natural daylight. The screen shows a clean SaaS dashboard with elegant typography, glassmorphism cards, smooth gradients, subtle drop shadows, and neatly spaced components. Visible charts, analytics panels, sidebar navigation, and micro-interactions. Realistic macOS-style window frame, soft reflections on the screen, shallow depth of field, cozy workspace atmosphere, shot in photorealistic product photography style, ultra-detailed.
+A hyper-realistic UI/UX mockup displayed on a slim modern laptop placed on a minimal wooden desk with soft natural daylight. The screen shows a clean SaaS dashboard with elegant typography, glassmorphism cards, smooth gradients, subtle drop shadows, and neatly spaced components. Visible charts, analytics panels, sidebar navigation, and micro-interactions. Realistic macOS-style window frame, soft reflections on the screen, shallow depth of field, cozy workspace atmosphere, shot in photorealistic product photography style, ultra-detailed.
 ```
 
 ---
 
-### #49 Magazine Travel Guide Feature
+### #257 Magazine Travel Guide Feature
 
 | View 1 | View 2 |
 | --- | --- |
@@ -900,12 +4667,12 @@ GPT Image 2 UI Mockup Prompt: A hyper-realistic UI/UX mockup displayed on a slim
 **Prompt:**
 
 ```text
-Nano Banana 2 vs. GPT Image 2. Ten sam prompt, dwa różne rezultaty. PROMPT: "Create image of Magazine feature article [travel] guide page, cute, information dense photo book style magazine feature article page. Add all necessary sections, tips, recommendations, information. add photos for any sections and recommendations if you like. Place the attached person at the precise location of [city, country]. Seamlessly blend the attached person as if they are sightseeing. Approach this task with the understanding that this is a critical, information rich page that will significantly influence visitor numbers, text accuracy is important. Fully use the entire [9:16] page. NEGATIVE PROMPT: coordinate texts" @swiat_ai @ProfitAII
+Create image of Magazine feature article [travel] guide page, cute, information dense photo book style magazine feature article page. Add all necessary sections, tips, recommendations, information. add photos for any sections and recommendations if you like. Place the attached person at the precise location of [city, country]. Seamlessly blend the attached person as if they are sightseeing. Approach this task with the understanding that this is a critical, information rich page that will significantly influence visitor numbers, text accuracy is important. Fully use the entire [9:16] page. NEGATIVE PROMPT: coordinate texts
 ```
 
 ---
 
-### #50 Minecraft Pink Piggy Ice Cream
+### #258 Minecraft Pink Piggy Ice Cream
 
 <img src="assets/gpt-image-2-x-discussions/minecraft-pink-piggy-ice-cream-1.jpg" alt="Minecraft Pink Piggy Ice Cream" width="440">
 
@@ -922,7 +4689,7 @@ William and Piggy shaped ice cream, pink square ice cream with pixel eyes and pi
 
 ---
 
-### #51 Modern Chinese Comic Story
+### #259 Modern Chinese Comic Story
 
 | View 1 | View 2 |
 | --- | --- |
@@ -931,17 +4698,17 @@ William and Piggy shaped ice cream, pink square ice cream with pixel eyes and pi
 - **Author:** [宝玉](https://x.com/dotey)
 - **Source:** [X](https://x.com/dotey/status/2047065819796930579)
 - **Published:** April 23, 2026
-- **Languages:** zh, en
+- **Languages:** zh
 
 **Prompt:**
 
 ```text
-还可以配合 GPT Image 2 生成漫画，Prompt： > 帮我把下面的故事画成 【4】 页【中式现代漫画】风格的漫画故事 打开 一次性可以生成多张图片
+帮我把下面的故事画成 【4】 页【中式现代漫画】风格的漫画故事 打开 一次性可以生成多张图片
 ```
 
 ---
 
-### #52 Moonlit Water Silver Gown Scene
+### #260 Moonlit Water Silver Gown Scene
 
 <img src="assets/gpt-image-2-x-discussions/moonlit-water-silver-gown-scene-1.jpg" alt="Moonlit Water Silver Gown Scene" width="620">
 
@@ -958,7 +4725,7 @@ Create a wide, cinematic, photorealistic night scene. A young Asian woman with s
 
 ---
 
-### #53 Noir Fedora Red Circle Poster
+### #261 Noir Fedora Red Circle Poster
 
 | View 1 | View 2 | View 3 |
 | --- | --- | --- |
@@ -978,7 +4745,7 @@ Subject & Composition: Central Figure: A sharp profile view of a man wearing a c
 
 ---
 
-### #54 Packaging Dieline Flat Net
+### #262 Packaging Dieline Flat Net
 
 | View 1 | View 2 |
 | --- | --- |
@@ -997,7 +4764,7 @@ Flatten 3D packaging into 2D net. Expand all panels and tabs. Orthographic proje
 
 ---
 
-### #55 Poster From Reference Image
+### #263 Poster From Reference Image
 
 <img src="assets/gpt-image-2-x-discussions/poster-from-reference-image-1.jpg" alt="Poster From Reference Image" width="440">
 
@@ -1014,7 +4781,7 @@ create a poster using this image
 
 ---
 
-### #56 Product Marketing Apple Style Ceo Announcement Poster
+### #264 Product Marketing Apple Style Ceo Announcement Poster
 
 <img src="assets/gpt-image-2-x-discussions/product-marketing-apple-style-ceo-announcement-poster-1.jpg" alt="Product Marketing Apple Style Ceo Announcement Poster" width="440">
 
@@ -1031,7 +4798,7 @@ A dramatic, ultra-polished Chinese corporate announcement poster in a premium Ap
 
 ---
 
-### #57 Product Marketing Luxury Publishing Branding Editorial Spread
+### #265 Product Marketing Luxury Publishing Branding Editorial Spread
 
 <img src="assets/gpt-image-2-x-discussions/product-marketing-luxury-publishing-branding-editorial-spread-1.jpg" alt="Product Marketing Luxury Publishing Branding Editorial Spread" width="620">
 
@@ -1048,7 +4815,7 @@ Create a luxurious Japanese magazine-style PR editorial spread for a publishing 
 
 ---
 
-### #58 Product Marketing Microsoft Powerwordex Promo Graphic
+### #266 Product Marketing Microsoft Powerwordex Promo Graphic
 
 <img src="assets/gpt-image-2-x-discussions/product-marketing-microsoft-powerwordex-promo-graphic-1.jpg" alt="Product Marketing Microsoft Powerwordex Promo Graphic" width="620">
 
@@ -1065,7 +4832,7 @@ A clean minimalist corporate promo graphic on a very light gray background, cent
 
 ---
 
-### #59 Product Marketing Openai Merch Poster Grid
+### #267 Product Marketing Openai Merch Poster Grid
 
 <img src="assets/gpt-image-2-x-discussions/product-marketing-openai-merch-poster-grid-1.jpg" alt="Product Marketing Openai Merch Poster Grid" width="440">
 
@@ -1082,7 +4849,7 @@ A clean, minimalist promotional poster on an off-white background in a modern te
 
 ---
 
-### #60 Rainy Noir Manga Alley Page
+### #268 Rainy Noir Manga Alley Page
 
 <img src="assets/gpt-image-2-x-discussions/rainy-noir-manga-alley-page-1.jpg" alt="Rainy Noir Manga Alley Page" width="440">
 
@@ -1094,12 +4861,12 @@ A clean, minimalist promotional poster on an off-white background in a modern te
 **Prompt:**
 
 ```text
-{"type":"black-and-white cinematic manga page","style":{"medium":"high-contrast inked graphic novel illustration","mood":"noir, tense, rainy, suspenseful","palette":"grayscale with deep blacks, silver highlights, wet reflections","rendering":"ultra-detailed rain, glossy pavement, realistic urban textures, dramatic rim lighting, soft film grain"},"setting":{"location":"narrow Japanese back alley at night","weather":"heavy rain","details":["wet asphalt reflecting streetlights","dense vertical buildings on both sides","telephone poles and pipes","graffiti-covered walls","parked scooter at right edge","distant city lights","Japanese street signs and lightbox shop signs"],"visible_signs_count":5,"visible_signs":["サンテル","サンライズ","花園通り 3丁目","夜霧 B1","small vertical wall text on the right-side pillar"]},"layout":{"page_format":"portrait comic page","panel_count":7,"reading_flow":"top wide establishing panel, two narrow middle rows, three panels in the bottom row","sections":[{"title":"top establishing panel","position":"top","count":1,"labels":["man seen from behind in foreground, woman waiting under a streetlight in the distance"]},{"title":"second row","position":"upper middle","count":2,"labels":["close-up of the man's wet face in profile with a speech bubble","full-body side view of the woman under rain"]},{"title":"third row","position":"middle","count":2,"labels":["tight crop of the man's ear and cheek","two centered speech bubbles between the characters with a close crop of the woman's face on the right"]},{"title":"bottom row","position":"bottom","count":3,"labels":["close-up of the woman's rain-soaked hair and shoulder with speech bubble","intense close-up of the man's eye and mouth with speech bubble","long shot of a lone figure in the alley with sound effect text"]}]},"characters":{"count":2,"subjects":[{"role":"male lead","appearance":"young adult man with messy dark hair, slim build, stubble-free face, wearing a dark trench coat over layered clothes","pose":"mostly shown from behind or in cropped close-up, shoulders hunched against the rain","expression":"serious, guarded, determined"},{"role":"female lead","appearance":"young adult woman with long dark wet hair, slim build, wearing a knee-length coat and dark heels","pose":"standing still beneath a cone of light, shown in side view and close-up fragments","expression":"calm, distant, urgent"}]},"text":{"speech_bubbles_count":5,"speech_bubbles":["WHO WAITS IN A PLACE LIKE THIS?","YOU CAME ALONE?","I HAD NO CHOICE.","WE DON'T HAVE MUCH TIME.","THEN GET TO THE POINT."],"sound_effects_count":1,"sound_effects":["DRIP"]},"composition":{"camera":"mix of wide establishing shot, profile close-ups, extreme close crops, and a final distant alley shot","lighting":"single overhead streetlamp on the woman, scattered neon and sign glow, strong reflections on the ground","tone":"cat-and-mouse meeting, secret exchange, urban loneliness"},"prompt":"Create a 7-panel black-and-white manga page in a gritty neo-noir style, set in a rain-soaked Japanese alley at night. Use dramatic cinematic framing, glossy reflections, heavy rainfall, dense urban detail, realistic wet textures, and high-contrast lighting. In the top wide panel, show a young man in a trench coat from behind approaching a lone woman standing under a streetlight in the distance. Include Japanese signs reading サンテル, サンライズ, 花園通り 3丁目, and 夜霧 B1, plus a parked scooter and graffiti. In the middle panels, alternate close-ups of the man's wet profile and the woman's side silhouette, then fragmented facial crops with dialogue bubbles. In the bottom row, show the woman's close-up saying 'WE DON'T HAVE MUCH TIME.', the man's close-up replying 'THEN GET TO THE POINT.', and a final long shot of a solitary figure in the alley with the large sound effect 'DRIP'. Keep the page entirely grayscale, moody, realistic, and suspenseful, like a mature seinen thriller manga."}
+Create a 7-panel black-and-white manga page in a gritty neo-noir style, set in a rain-soaked Japanese alley at night. Use dramatic cinematic framing, glossy reflections, heavy rainfall, dense urban detail, realistic wet textures, and high-contrast lighting. In the top wide panel, show a young man in a trench coat from behind approaching a lone woman standing under a streetlight in the distance. Include Japanese signs reading サンテル, サンライズ, 花園通り 3丁目, and 夜霧 B1, plus a parked scooter and graffiti. In the middle panels, alternate close-ups of the man's wet profile and the woman's side silhouette, then fragmented facial crops with dialogue bubbles. In the bottom row, show the woman's close-up saying 'WE DON'T HAVE MUCH TIME.', the man's close-up replying 'THEN GET TO THE POINT.', and a final long shot of a solitary figure in the alley with the large sound effect 'DRIP'. Keep the page entirely grayscale, moody, realistic, and suspenseful, like a mature seinen thriller manga.
 ```
 
 ---
 
-### #61 Sam Altman Openai Dancing Photo
+### #269 Sam Altman Openai Dancing Photo
 
 <img src="assets/gpt-image-2-x-discussions/sam-altman-openai-dancing-photo-1.jpg" alt="Sam Altman Openai Dancing Photo" width="540">
 
@@ -1116,7 +4883,7 @@ Generate a photorealistic image of Sam Altman dancing outside the OpenAI headqua
 
 ---
 
-### #62 Social Media Post Nostalgic 2003 Family Living Room Photo
+### #270 Social Media Post Nostalgic 2003 Family Living Room Photo
 
 <img src="assets/gpt-image-2-x-discussions/social-media-post-nostalgic-2003-family-living-room-photo-1.jpg" alt="Social Media Post Nostalgic 2003 Family Living Room Photo" width="540">
 
@@ -1133,7 +4900,7 @@ A candid indoor family snapshot styled like an early-2000s home photo from mainl
 
 ---
 
-### #63 Social Media Post Parody Microsoft Office Product Graphic
+### #271 Social Media Post Parody Microsoft Office Product Graphic
 
 <img src="assets/gpt-image-2-x-discussions/social-media-post-parody-microsoft-office-product-graphic-1.jpg" alt="Social Media Post Parody Microsoft Office Product Graphic" width="620">
 
@@ -1150,7 +4917,7 @@ A clean minimalist white-background promotional graphic styled like an official 
 
 ---
 
-### #64 Soft Poetic Childrens Book Conversation
+### #272 Soft Poetic Childrens Book Conversation
 
 <img src="assets/gpt-image-2-x-discussions/soft-poetic-childrens-book-conversation-1.jpg" alt="Soft Poetic Childrens Book Conversation" width="540">
 
@@ -1167,7 +4934,7 @@ Soft poetic children's book illustration with watercolor and gouache textures.Cl
 
 ---
 
-### #65 Song Dynasty Blue Landscape Illustration
+### #273 Song Dynasty Blue Landscape Illustration
 
 <img src="assets/gpt-image-2-x-discussions/song-dynasty-blue-landscape-illustration-1.jpg" alt="Song Dynasty Blue Landscape Illustration" width="360">
 
@@ -1184,7 +4951,7 @@ Soft poetic children's book illustration with watercolor and gouache textures.Cl
 
 ---
 
-### #66 Straw Hat Crew Golden Hour Deck
+### #274 Straw Hat Crew Golden Hour Deck
 
 <img src="assets/gpt-image-2-x-discussions/straw-hat-crew-golden-hour-deck-1.jpg" alt="Straw Hat Crew Golden Hour Deck" width="540">
 
@@ -1201,7 +4968,7 @@ the Straw Hat crew gathered on the deck of the Thousand Sunny at golden hour, ea
 
 ---
 
-### #67 Strawberry Soft Serve Product
+### #275 Strawberry Soft Serve Product
 
 <img src="assets/gpt-image-2-x-discussions/strawberry-soft-serve-product-1.jpg" alt="Strawberry Soft Serve Product" width="540">
 
@@ -1213,12 +4980,12 @@ the Straw Hat crew gathered on the deck of the Thousand Sunny at golden hour, ea
 **Prompt:**
 
 ```text
-GPT Image 2 Marketing Prompt: Ultra-realistic product photography of a rich strawberry soft-serve ice cream in a crispy waffle cone, styled with a clean, modern premium aesthetic. The soft serve is a vibrant natural pink, thick and creamy, sculpted into a smooth swirl with a softly curled peak, lightly topped with delicate strawberry dust or tiny fruit specks for a fresh, appetizing look. The cone has a rustic, crunchy texture with slightly uneven edges for an artisanal feel. The background is soft beige with natural sunlight casting subtle leaf shadows, creating a calm, organic atmosphere. Include softly blurred greenery in the foreground for depth. The composition is minimal, balanced, and uses negative space effectively, similar to high-end American food brand ads. On the left side, include modern English typography in a clean, elegant layout (not vertical). Main headline: “Sweet Strawberry Bliss.” Supporting line (smaller text): “Made with real strawberries. Smooth. Creamy. Irresistible.” Add a small circular badge showing the price: “$5.80”. Lighting: soft natural daylight, warm highlights, shallow depth of field, high-end commercial food photography style. Mood: fresh, premium, modern, and inviting — aligned with upscale U.S. dessert branding.
+Ultra-realistic product photography of a rich strawberry soft-serve ice cream in a crispy waffle cone, styled with a clean, modern premium aesthetic. The soft serve is a vibrant natural pink, thick and creamy, sculpted into a smooth swirl with a softly curled peak, lightly topped with delicate strawberry dust or tiny fruit specks for a fresh, appetizing look. The cone has a rustic, crunchy texture with slightly uneven edges for an artisanal feel. The background is soft beige with natural sunlight casting subtle leaf shadows, creating a calm, organic atmosphere. Include softly blurred greenery in the foreground for depth. The composition is minimal, balanced, and uses negative space effectively, similar to high-end American food brand ads. On the left side, include modern English typography in a clean, elegant layout (not vertical). Main headline: “Sweet Strawberry Bliss.” Supporting line (smaller text): “Made with real strawberries. Smooth. Creamy. Irresistible.” Add a small circular badge showing the price: “$5.80”. Lighting: soft natural daylight, warm highlights, shallow depth of field, high-end commercial food photography style. Mood: fresh, premium, modern, and inviting — aligned with upscale U.S. dessert branding.
 ```
 
 ---
 
-### #68 Studio Portrait Of A Fluffy Blue Eyed Kitten
+### #276 Studio Portrait Of A Fluffy Blue Eyed Kitten
 
 <img src="assets/gpt-image-2-x-discussions/studio-portrait-of-a-fluffy-blue-eyed-kitten-1.jpg" alt="Studio Portrait Of A Fluffy Blue Eyed Kitten" width="440">
 
@@ -1235,7 +5002,7 @@ A centered studio portrait of a fluffy {argument name="cat breed" default="ragdo
 
 ---
 
-### #69 Torn Paper Split Face Editorial Portrait
+### #277 Torn Paper Split Face Editorial Portrait
 
 <img src="assets/gpt-image-2-x-discussions/torn-paper-split-face-editorial-portrait-1.jpg" alt="Torn Paper Split Face Editorial Portrait" width="440">
 
@@ -1252,7 +5019,7 @@ The painting contains only one face: that of an elegant young female model with 
 
 ---
 
-### #70 Vintage Miami Art Date Comic Page
+### #278 Vintage Miami Art Date Comic Page
 
 <img src="assets/gpt-image-2-x-discussions/vintage-miami-art-date-comic-page-1.jpg" alt="Vintage Miami Art Date Comic Page" width="360">
 
@@ -1269,7 +5036,7 @@ A vintage American comic-book page in a faded 1950s romance-adventure style, pri
 
 ---
 
-### #71 Vintage Newspaper Front Page
+### #279 Vintage Newspaper Front Page
 
 | View 1 | View 2 | View 3 |
 | --- | --- | --- |
@@ -1284,12 +5051,12 @@ A vintage American comic-book page in a faded 1950s romance-adventure style, pri
 **Prompt:**
 
 ```text
-GPT Image 2 on @itsPolloAI GPT Image 2 is now live on the Pollo AI mobile app - available on iOS & Android. Create faster. Push boundaries. No excuses left. Prompt: Create the most realistic front page design of a vintage newspaper featuring the main character. The layout should be made in the style of a real printed newspaper with a cinematic black-and-white aesthetic. The main photo should be prominently placed in the center, framed, like the image in the title of the article. The subject in the photo should remain unchanged and clearly distinguishable in natural light and slightly increased contrast in order to match the spectacular editorial style. Create a bold, attention-grabbing headline at the top (create a unique title that matches the spirit of the photo - it can be romantic, mysterious, funny, or dramatic). Add a smaller subtitle under it, which will look like a real newspaper caption. Add realistic newspaper elements: Columns of small text (in the style of lorem ipsum, but framed like real news) At the top is the fictitious name of the publication (for example, “The Daily Prompts”, “AI Times” or similar - think creatively, according to the picture) Date, issue number and location Decorative lines, dividers, and vintage typography Small additional articles or captions to the main image Optional stamps, doodles, or editorial notes to add personality. Style: Black and white or slightly faded monochrome paper Fine paper texture, grain, and ink defects Small shadows and creases that mimic real printed paper The aesthetics of a clean but slightly worn vintage newspaper Mood: Give the design personality, expressiveness and plot, as if the plot is part of the main article. Aspect ratio: 4:5 or 1:1 High-detail, ultra-realistic hybrid of editorial photography and print design.
+Create the most realistic front page design of a vintage newspaper featuring the main character. The layout should be made in the style of a real printed newspaper with a cinematic black-and-white aesthetic. The main photo should be prominently placed in the center, framed, like the image in the title of the article. The subject in the photo should remain unchanged and clearly distinguishable in natural light and slightly increased contrast in order to match the spectacular editorial style. Create a bold, attention-grabbing headline at the top (create a unique title that matches the spirit of the photo - it can be romantic, mysterious, funny, or dramatic). Add a smaller subtitle under it, which will look like a real newspaper caption. Add realistic newspaper elements: Columns of small text (in the style of lorem ipsum, but framed like real news) At the top is the fictitious name of the publication (for example, “The Daily Prompts”, “AI Times” or similar - think creatively, according to the picture) Date, issue number and location Decorative lines, dividers, and vintage typography Small additional articles or captions to the main image Optional stamps, doodles, or editorial notes to add personality. Style: Black and white or slightly faded monochrome paper Fine paper texture, grain, and ink defects Small shadows and creases that mimic real printed paper The aesthetics of a clean but slightly worn vintage newspaper Mood: Give the design personality, expressiveness and plot, as if the plot is part of the main article. Aspect ratio: 4:5 or 1:1 High-detail, ultra-realistic hybrid of editorial photography and print design.
 ```
 
 ---
 
-### #72 Ai Development Efficiency Comic
+### #280 Ai Development Efficiency Comic
 
 <img src="assets/gpt-image-2-x-discussions/ai-development-efficiency-comic-1.jpg" alt="Ai Development Efficiency Comic" width="360">
 
@@ -1306,7 +5073,7 @@ Create an "Out the Window" meme-style four-panel comic titled "How to Improve De
 
 ---
 
-### #73 Anime Character Blueprint Sheet
+### #281 Anime Character Blueprint Sheet
 
 <img src="assets/gpt-image-2-x-discussions/anime-character-blueprint-sheet-1.jpg" alt="Anime Character Blueprint Sheet" width="440">
 
@@ -1323,7 +5090,7 @@ Create an "Out the Window" meme-style four-panel comic titled "How to Improve De
 
 ---
 
-### #74 Anime Girl Through A Peephole
+### #282 Anime Girl Through A Peephole
 
 <img src="assets/gpt-image-2-x-discussions/anime-girl-through-a-peephole-1.jpg" alt="Anime Girl Through A Peephole" width="440">
 
@@ -1340,7 +5107,7 @@ A hyper-detailed anime-style fisheye peephole portrait of a young woman leaning 
 
 ---
 
-### #75 Asian Fashion Portrait
+### #283 Asian Fashion Portrait
 
 <img src="assets/gpt-image-2-x-discussions/asian-fashion-portrait-1.jpg" alt="Asian Fashion Portrait" width="620">
 
@@ -1357,7 +5124,7 @@ a stunning asian woman, pale skin, minimalistic makeup, calm and distant express
 
 ---
 
-### #76 Baoyu Shonen Anime Character Sheet
+### #284 Baoyu Shonen Anime Character Sheet
 
 <img src="assets/gpt-image-2-x-discussions/baoyu-shonen-anime-character-sheet-1.jpg" alt="Baoyu Shonen Anime Character Sheet" width="440">
 
@@ -1374,7 +5141,7 @@ Based on everything you know about me, make a character sheet of shonen-style an
 
 ---
 
-### #77 Biological Life Cycle Diagram
+### #285 Biological Life Cycle Diagram
 
 <img src="assets/gpt-image-2-x-discussions/biological-life-cycle-diagram-1.jpg" alt="Biological Life Cycle Diagram" width="540">
 
@@ -1391,7 +5158,7 @@ the life cycle of {argument name="insect" default="house fly"} showing amazing e
 
 ---
 
-### #78 Boyfriend Pov Korean Idol Portrait
+### #286 Boyfriend Pov Korean Idol Portrait
 
 <img src="assets/gpt-image-2-x-discussions/boyfriend-pov-korean-idol-portrait-1.jpg" alt="Boyfriend Pov Korean Idol Portrait" width="360">
 
@@ -1408,7 +5175,7 @@ the life cycle of {argument name="insect" default="house fly"} showing amazing e
 
 ---
 
-### #79 Censored Samurai Engraving
+### #287 Censored Samurai Engraving
 
 <img src="assets/gpt-image-2-x-discussions/censored-samurai-engraving-1.jpg" alt="Censored Samurai Engraving" width="540">
 
@@ -1425,7 +5192,7 @@ A minimalist monochrome illustration of a Japanese samurai bust in three-quarter
 
 ---
 
-### #80 Chibi Rainbow Girl In Fantasy Cafe
+### #288 Chibi Rainbow Girl In Fantasy Cafe
 
 <img src="assets/gpt-image-2-x-discussions/chibi-rainbow-girl-in-fantasy-cafe-1.jpg" alt="Chibi Rainbow Girl In Fantasy Cafe" width="360">
 
@@ -1442,7 +5209,7 @@ A highly detailed, whimsical anime cafe illustration in a vertical composition, 
 
 ---
 
-### #81 Child Guitar Studio Rehearsal Portrait
+### #289 Child Guitar Studio Rehearsal Portrait
 
 <img src="assets/gpt-image-2-x-discussions/child-guitar-studio-rehearsal-portrait-1.jpg" alt="Child Guitar Studio Rehearsal Portrait" width="440">
 
@@ -1459,7 +5226,7 @@ Preserve the face, proportions, and external features of the model as in the ref
 
 ---
 
-### #82 Chinese Prompt Sheet For Gpt Image
+### #290 Chinese Prompt Sheet For Gpt Image
 
 <img src="assets/gpt-image-2-x-discussions/chinese-prompt-sheet-for-gpt-image-2-1.jpg" alt="Chinese Prompt Sheet For Gpt Image" width="620">
 
@@ -1476,7 +5243,7 @@ A clean screenshot-like image showing a dark charcoal rounded-rectangle panel fi
 
 ---
 
-### #83 Chuunibyou Anime Girl In Neon Lab
+### #291 Chuunibyou Anime Girl In Neon Lab
 
 <img src="assets/gpt-image-2-x-discussions/chuunibyou-anime-girl-in-neon-lab-1.jpg" alt="Chuunibyou Anime Girl In Neon Lab" width="620">
 
@@ -1493,7 +5260,7 @@ A dynamic anime illustration of a {argument name="character age vibe" default="t
 
 ---
 
-### #84 Cinematic Studio Portrait
+### #292 Cinematic Studio Portrait
 
 | View 1 | View 2 |
 | --- | --- |
@@ -1507,12 +5274,12 @@ A dynamic anime illustration of a {argument name="character age vibe" default="t
 **Prompt:**
 
 ```text
-{ "prompt": "Studio portrait of a young adult woman with long wavy red hair and fair freckled skin, wearing a black sequined strapless mini dress and thigh-high black boots. She is seated on the floor in a relaxed yet confident pose, facing forward with a soft, neutral expression. A black ribbon choker drapes loosely around her neck. The scene is lit with warm, golden studio lighting that creates a circular spotlight effect behind her, casting soft shadows and adding depth. Minimalist background, editorial fashion photography style, high detail, cinematic warmth, smooth gradients.", "negative_prompt": "lowres, blurry, bad anatomy, extra limbs, deformed hands, distorted face, harsh shadows, overexposed, underexposed, watermark, text, logo, jpeg artifacts, cartoon, CGI, 3D render", "style": "editorial fashion photography, photorealistic", "camera": { "angle": "eye-level", "framing": "three-quarter body portrait", "lens": "85mm", "aperture": "f/2.0" }, "lighting": { "type": "studio lighting", "setup": "warm spotlight with soft falloff", "mood": "cinematic and intimate" }, "setting": { "location": "studio", "background": "warm gradient backdrop with circular light vignette" }, "color_palette": [ "black", "warm gold", "amber", "soft beige" ], "size": "768x1152" }
+Studio portrait of a young adult woman with long wavy red hair and fair freckled skin, wearing a black sequined strapless mini dress and thigh-high black boots. She is seated on the floor in a relaxed yet confident pose, facing forward with a soft, neutral expression. A black ribbon choker drapes loosely around her neck. The scene is lit with warm, golden studio lighting that creates a circular spotlight effect behind her, casting soft shadows and adding depth. Minimalist background, editorial fashion photography style, high detail, cinematic warmth, smooth gradients.
 ```
 
 ---
 
-### #85 Cockatiel Owner Seed Spill Comic
+### #293 Cockatiel Owner Seed Spill Comic
 
 <img src="assets/gpt-image-2-x-discussions/cockatiel-owner-seed-spill-comic-1.jpg" alt="Cockatiel Owner Seed Spill Comic" width="440">
 
@@ -1529,7 +5296,7 @@ A single-panel Japanese comic-style illustration on a light wooden floor, drawn 
 
 ---
 
-### #86 Convex Mirror Neon Street Selfie
+### #294 Convex Mirror Neon Street Selfie
 
 <img src="assets/gpt-image-2-x-discussions/convex-mirror-neon-street-selfie-1.jpg" alt="Convex Mirror Neon Street Selfie" width="440">
 
@@ -1546,7 +5313,7 @@ A hyper-realistic nighttime street photo seen entirely through a large circular 
 
 ---
 
-### #87 Convex Mirror Night Street Selfie
+### #295 Convex Mirror Night Street Selfie
 
 <img src="assets/gpt-image-2-x-discussions/convex-mirror-night-street-selfie-1.jpg" alt="Convex Mirror Night Street Selfie" width="440">
 
@@ -1563,7 +5330,7 @@ A realistic nighttime street photo shot as a mirror selfie through a large roads
 
 ---
 
-### #88 Cyberpunk Girl With Giant Claw Arm
+### #296 Cyberpunk Girl With Giant Claw Arm
 
 <img src="assets/gpt-image-2-x-discussions/cyberpunk-girl-with-giant-claw-arm-1.jpg" alt="Cyberpunk Girl With Giant Claw Arm" width="440">
 
@@ -1580,7 +5347,7 @@ A dark cyberpunk anime illustration of a lone young woman with a massive mechani
 
 ---
 
-### #89 Cyberpunk Girl With Giant Mech Claw
+### #297 Cyberpunk Girl With Giant Mech Claw
 
 <img src="assets/gpt-image-2-x-discussions/cyberpunk-girl-with-giant-mech-claw-1.jpg" alt="Cyberpunk Girl With Giant Mech Claw" width="440">
 
@@ -1597,7 +5364,7 @@ A dark cyberpunk anime illustration of a small eerie girl standing in a narrow r
 
 ---
 
-### #90 Daily Snapshot Anime Figure
+### #298 Daily Snapshot Anime Figure
 
 | View 1 | View 2 |
 | --- | --- |
@@ -1616,7 +5383,7 @@ A dark cyberpunk anime illustration of a small eerie girl standing in a narrow r
 
 ---
 
-### #91 Dark Fantasy Stage Poster
+### #299 Dark Fantasy Stage Poster
 
 <img src="assets/gpt-image-2-x-discussions/dark-fantasy-stage-poster-1.jpg" alt="Dark Fantasy Stage Poster" width="360">
 
@@ -1633,7 +5400,7 @@ A dramatic vertical Japanese stage-play poster in luxurious dark fantasy anime s
 
 ---
 
-### #92 E Commerce Main Image 3D Product Box Dieline Visualization
+### #300 E Commerce Main Image 3D Product Box Dieline Visualization
 
 | View 1 | View 2 |
 | --- | --- |
@@ -1652,7 +5419,7 @@ Assemble the dieline into a flawless 3D box with accurate panels, clean folds, u
 
 ---
 
-### #93 E Commerce Main Image Child Cow Onesie Three View Sheet
+### #301 E Commerce Main Image Child Cow Onesie Three View Sheet
 
 <img src="assets/gpt-image-2-x-discussions/e-commerce-main-image-child-cow-onesie-three-view-sheet-1.jpg" alt="E Commerce Main Image Child Cow Onesie Three View Sheet" width="540">
 
@@ -1669,7 +5436,7 @@ Assemble the dieline into a flawless 3D box with accurate panels, clean folds, u
 
 ---
 
-### #94 E Commerce Main Image Child Three View Clothing Reference
+### #302 E Commerce Main Image Child Three View Clothing Reference
 
 <img src="assets/gpt-image-2-x-discussions/e-commerce-main-image-child-three-view-clothing-reference-1.jpg" alt="E Commerce Main Image Child Three View Clothing Reference" width="540">
 
@@ -1686,7 +5453,7 @@ Assemble the dieline into a flawless 3D box with accurate panels, clean folds, u
 
 ---
 
-### #95 E Commerce Main Image Cinematic Potato Chips Ad
+### #303 E Commerce Main Image Cinematic Potato Chips Ad
 
 <img src="assets/gpt-image-2-x-discussions/e-commerce-main-image-cinematic-potato-chips-ad-1.jpg" alt="E Commerce Main Image Cinematic Potato Chips Ad" width="620">
 
@@ -1703,7 +5470,7 @@ Create a high-impact commercial snack advertisement in a dramatic studio setting
 
 ---
 
-### #96 E Commerce Main Image Classical Literature Themed Phone Case
+### #304 E Commerce Main Image Classical Literature Themed Phone Case
 
 <img src="assets/gpt-image-2-x-discussions/e-commerce-main-image-classical-literature-themed-phone-case-1.jpg" alt="E Commerce Main Image Classical Literature Themed Phone Case" width="440">
 
@@ -1720,7 +5487,7 @@ Create a high-impact commercial snack advertisement in a dramatic studio setting
 
 ---
 
-### #97 E Commerce Main Image Dark Ancient Chinese Style Packaging
+### #305 E Commerce Main Image Dark Ancient Chinese Style Packaging
 
 <img src="assets/gpt-image-2-x-discussions/e-commerce-main-image-dark-ancient-chinese-style-packaging-1.jpg" alt="E Commerce Main Image Dark Ancient Chinese Style Packaging" width="540">
 
@@ -1737,7 +5504,7 @@ Create a high-impact commercial snack advertisement in a dramatic studio setting
 
 ---
 
-### #98 E Commerce Main Image Gourmet Burger Commercial Photography
+### #306 E Commerce Main Image Gourmet Burger Commercial Photography
 
 <img src="assets/gpt-image-2-x-discussions/e-commerce-main-image-gourmet-burger-commercial-photography-1.jpg" alt="E Commerce Main Image Gourmet Burger Commercial Photography" width="440">
 
@@ -1754,7 +5521,7 @@ A premium fast-food commercial product photograph of a gourmet cheeseburger cent
 
 ---
 
-### #99 E Commerce Main Image Japanese Auto Laundry Folder Ad
+### #307 E Commerce Main Image Japanese Auto Laundry Folder Ad
 
 <img src="assets/gpt-image-2-x-discussions/e-commerce-main-image-japanese-auto-laundry-folder-ad-1.jpg" alt="E Commerce Main Image Japanese Auto Laundry Folder Ad" width="360">
 
@@ -1771,7 +5538,7 @@ Create a clean Japanese lifestyle advertisement poster for a futuristic compact 
 
 ---
 
-### #100 E Commerce Main Image Luxury Handbag Sunset Ad
+### #308 E Commerce Main Image Luxury Handbag Sunset Ad
 
 <img src="assets/gpt-image-2-x-discussions/e-commerce-main-image-luxury-handbag-sunset-ad-1.jpg" alt="E Commerce Main Image Luxury Handbag Sunset Ad" width="440">
 
@@ -1788,7 +5555,7 @@ Luxury fashion advertisement, vertical editorial product ad shot at golden hour 
 
 ---
 
-### #101 E Commerce Main Image Luxury Skincare Product Page Mockup
+### #309 E Commerce Main Image Luxury Skincare Product Page Mockup
 
 <img src="assets/gpt-image-2-x-discussions/e-commerce-main-image-luxury-skincare-product-page-mockup-1.jpg" alt="E Commerce Main Image Luxury Skincare Product Page Mockup" width="620">
 
@@ -1805,7 +5572,7 @@ Luxury fashion advertisement, vertical editorial product ad shot at golden hour 
 
 ---
 
-### #102 E Commerce Main Image Minimal Analog Wall Clock At 05
+### #310 E Commerce Main Image Minimal Analog Wall Clock At 05
 
 <img src="assets/gpt-image-2-x-discussions/e-commerce-main-image-minimal-analog-wall-clock-at-05-29-1.jpg" alt="E Commerce Main Image Minimal Analog Wall Clock At 05" width="540">
 
@@ -1822,7 +5589,7 @@ A minimalist studio photograph of a round analog wall clock mounted on a smooth 
 
 ---
 
-### #103 E Commerce Main Image Minimalist Hydrating Serum Product Shot
+### #311 E Commerce Main Image Minimalist Hydrating Serum Product Shot
 
 <img src="assets/gpt-image-2-x-discussions/e-commerce-main-image-minimalist-hydrating-serum-product-shot-1.jpg" alt="E Commerce Main Image Minimalist Hydrating Serum Product Shot" width="540">
 
@@ -1839,7 +5606,7 @@ A minimalist luxury skincare product photograph of a frosted glass serum bottle 
 
 ---
 
-### #104 E Commerce Main Image New Chinese Aesthetics Style Chart
+### #312 E Commerce Main Image New Chinese Aesthetics Style Chart
 
 <img src="assets/gpt-image-2-x-discussions/e-commerce-main-image-new-chinese-aesthetics-style-chart-1.jpg" alt="E Commerce Main Image New Chinese Aesthetics Style Chart" width="360">
 
@@ -1856,7 +5623,7 @@ A minimalist luxury skincare product photograph of a frosted glass serum bottle 
 
 ---
 
-### #105 E Commerce Main Image Split Screen Athleisure Ad
+### #313 E Commerce Main Image Split Screen Athleisure Ad
 
 <img src="assets/gpt-image-2-x-discussions/e-commerce-main-image-split-screen-athleisure-ad-1.jpg" alt="E Commerce Main Image Split Screen Athleisure Ad" width="540">
 
@@ -1873,7 +5640,7 @@ Create a square split-screen e-commerce social ad with a clean, premium sportswe
 
 ---
 
-### #106 E Commerce Main Image Split Screen Athleisure Couch Ad
+### #314 E Commerce Main Image Split Screen Athleisure Couch Ad
 
 <img src="assets/gpt-image-2-x-discussions/e-commerce-main-image-split-screen-athleisure-couch-ad-1.jpg" alt="E Commerce Main Image Split Screen Athleisure Couch Ad" width="540">
 
@@ -1890,7 +5657,7 @@ Create a clean, square split-screen commercial image for athleisure clothing wit
 
 ---
 
-### #107 E Commerce Main Image Split Screen Product Ad Poster
+### #315 E Commerce Main Image Split Screen Product Ad Poster
 
 <img src="assets/gpt-image-2-x-discussions/e-commerce-main-image-split-screen-product-ad-poster-1.jpg" alt="E Commerce Main Image Split Screen Product Ad Poster" width="540">
 
@@ -1907,7 +5674,7 @@ Create a clean, square split-screen commercial image for athleisure clothing wit
 
 ---
 
-### #108 E Commerce Main Image Three View Hooded Fantasy Dress Sheet
+### #316 E Commerce Main Image Three View Hooded Fantasy Dress Sheet
 
 <img src="assets/gpt-image-2-x-discussions/e-commerce-main-image-three-view-hooded-fantasy-dress-sheet-1.jpg" alt="E Commerce Main Image Three View Hooded Fantasy Dress Sheet" width="540">
 
@@ -1924,7 +5691,7 @@ Create a clean, square split-screen commercial image for athleisure clothing wit
 
 ---
 
-### #109 E Commerce Main Image Vitamin C Skincare Ad
+### #317 E Commerce Main Image Vitamin C Skincare Ad
 
 <img src="assets/gpt-image-2-x-discussions/e-commerce-main-image-vitamin-c-skincare-ad-1.jpg" alt="E Commerce Main Image Vitamin C Skincare Ad" width="540">
 
@@ -1941,7 +5708,7 @@ Create a clean luxury skincare product advertisement in a square 1:1 layout with
 
 ---
 
-### #110 Eastern Fantasy Woman Portrait
+### #318 Eastern Fantasy Woman Portrait
 
 | View 1 | View 2 |
 | --- | --- |
@@ -1960,7 +5727,7 @@ Create a clean luxury skincare product advertisement in a square 1:1 layout with
 
 ---
 
-### #111 Find The Cigar Man In Madrid
+### #319 Find The Cigar Man In Madrid
 
 <img src="assets/gpt-image-2-x-discussions/find-the-cigar-man-in-madrid-1.jpg" alt="Find The Cigar Man In Madrid" width="360">
 
@@ -1977,7 +5744,7 @@ A highly detailed, colorful where’s-Waldo-style illustration of a crowded publ
 
 ---
 
-### #112 Flash Mirror Selfie In Red Restroom
+### #320 Flash Mirror Selfie In Red Restroom
 
 | View 1 | View 2 |
 | --- | --- |
@@ -1996,7 +5763,7 @@ A candid smartphone mirror selfie in a moody upscale restroom with deep {argumen
 
 ---
 
-### #113 Flash Mirror Selfie In Retro Bathroom
+### #321 Flash Mirror Selfie In Retro Bathroom
 
 | View 1 | View 2 |
 | --- | --- |
@@ -2015,7 +5782,7 @@ A candid flash mirror selfie in a small retro bathroom, shot vertically with a r
 
 ---
 
-### #114 Floating 3D Head In Blue Sky
+### #322 Floating 3D Head In Blue Sky
 
 <img src="assets/gpt-image-2-x-discussions/floating-3d-head-in-blue-sky-1.jpg" alt="Floating 3D Head In Blue Sky" width="440">
 
@@ -2032,7 +5799,7 @@ Using the provided reference image, isolate the same person’s head and recreat
 
 ---
 
-### #115 Food Lifecycle Infographic
+### #323 Food Lifecycle Infographic
 
 | View 1 | View 2 | View 3 |
 | --- | --- | --- |
@@ -2052,7 +5819,7 @@ An educational infographic themed "Life of {argument name="food name" default="G
 
 ---
 
-### #116 Forced Perspective Korean Idol Portrait
+### #324 Forced Perspective Korean Idol Portrait
 
 <img src="assets/gpt-image-2-x-discussions/forced-perspective-korean-idol-portrait-1.jpg" alt="Forced Perspective Korean Idol Portrait" width="360">
 
@@ -2069,7 +5836,7 @@ An educational infographic themed "Life of {argument name="food name" default="G
 
 ---
 
-### #117 Four Seasons Shanghai Bund Panorama
+### #325 Four Seasons Shanghai Bund Panorama
 
 <img src="assets/gpt-image-2-x-discussions/four-seasons-shanghai-bund-panorama-1.jpg" alt="Four Seasons Shanghai Bund Panorama" width="540">
 
@@ -2086,7 +5853,7 @@ Hyper-realistic digital illustration of {Scene}, presented as a single continuou
 
 ---
 
-### #118 French New Wave Gpt Image 2 Poster
+### #326 French New Wave Gpt Image 2 Poster
 
 <img src="assets/gpt-image-2-x-discussions/french-new-wave-gpt-image-2-poster-1.jpg" alt="French New Wave Gpt Image 2 Poster" width="440">
 
@@ -2103,7 +5870,7 @@ Hyper-realistic digital illustration of {Scene}, presented as a single continuou
 
 ---
 
-### #119 Fuji Couple 3X3 Grid Collage
+### #327 Fuji Couple 3X3 Grid Collage
 
 <img src="assets/gpt-image-2-x-discussions/fuji-couple-3x3-grid-collage-1.jpg" alt="Fuji Couple 3X3 Grid Collage" width="360">
 
@@ -2120,7 +5887,7 @@ Hyper-realistic digital illustration of {Scene}, presented as a single continuou
 
 ---
 
-### #120 Futuristic Desert Worldbuilding Set
+### #328 Futuristic Desert Worldbuilding Set
 
 <img src="assets/gpt-image-2-x-discussions/futuristic-desert-worldbuilding-set-1.jpg" alt="Futuristic Desert Worldbuilding Set" width="620">
 
@@ -2137,7 +5904,7 @@ Create a complete visual worldbuilding set for a futuristic desert civilization 
 
 ---
 
-### #121 Geographic Map Illustration
+### #329 Geographic Map Illustration
 
 <img src="assets/gpt-image-2-x-discussions/geographic-map-illustration-1.jpg" alt="Geographic Map Illustration" width="620">
 
@@ -2154,7 +5921,7 @@ an image on an {argument name="country" default="Indian"} physical map
 
 ---
 
-### #122 Gpt Image Case
+### #330 Gpt Image Case
 
 <img src="assets/gpt-image-2-x-discussions/gpt-image-case-1.jpg" alt="Gpt Image Case" width="620">
 
@@ -2171,7 +5938,7 @@ GPT-Image-2 的世界知识里，有些玩法真的很酷。 “在旧金山的�
 
 ---
 
-### #123 Hand Drawn Feynman Infographic Card
+### #331 Hand Drawn Feynman Infographic Card
 
 <img src="assets/gpt-image-2-x-discussions/hand-drawn-feynman-infographic-card-1.jpg" alt="Hand Drawn Feynman Infographic Card" width="360">
 
@@ -2188,7 +5955,7 @@ Create a hand-drawn style infographic card in a 9:16 vertical format. The card s
 
 ---
 
-### #124 Hand Drawn Infographic Card
+### #332 Hand Drawn Infographic Card
 
 <img src="assets/gpt-image-2-x-discussions/hand-drawn-infographic-card-1.jpg" alt="Hand Drawn Infographic Card" width="360">
 
@@ -2205,7 +5972,7 @@ Create a hand-drawn style infographic card with a 9:16 vertical ratio. The card 
 
 ---
 
-### #125 Hermes Agent Character Design Sheet
+### #333 Hermes Agent Character Design Sheet
 
 <img src="assets/gpt-image-2-x-discussions/hermes-agent-character-design-sheet-1.jpg" alt="Hermes Agent Character Design Sheet" width="440">
 
@@ -2222,7 +5989,7 @@ Create a character design sheet for Hermes Agent, with key info
 
 ---
 
-### #126 High End Cinematic Fashion Portrait
+### #334 High End Cinematic Fashion Portrait
 
 | View 1 | View 2 |
 | --- | --- |
@@ -2241,7 +6008,7 @@ Create a character design sheet for Hermes Agent, with key info
 
 ---
 
-### #127 Hooded Fantasy Figure With Obscured Face
+### #335 Hooded Fantasy Figure With Obscured Face
 
 <img src="assets/gpt-image-2-x-discussions/hooded-fantasy-figure-with-obscured-face-1.jpg" alt="Hooded Fantasy Figure With Obscured Face" width="540">
 
@@ -2258,7 +6025,7 @@ A minimalist fantasy character portrait centered on a plain light gray backgroun
 
 ---
 
-### #128 Japanese Business Slide On E Application
+### #336 Japanese Business Slide On E Application
 
 <img src="assets/gpt-image-2-x-discussions/japanese-business-slide-on-e-application-1.jpg" alt="Japanese Business Slide On E Application" width="620">
 
@@ -2275,7 +6042,7 @@ A minimalist fantasy character portrait centered on a plain light gray backgroun
 
 ---
 
-### #129 Japanese Character Relationship Chart Poster
+### #337 Japanese Character Relationship Chart Poster
 
 <img src="assets/gpt-image-2-x-discussions/japanese-character-relationship-chart-poster-1.jpg" alt="Japanese Character Relationship Chart Poster" width="440">
 
@@ -2292,7 +6059,7 @@ Using REFERENCE_0 as the cast reference, transform the simple lineup into an orn
 
 ---
 
-### #130 Japanese Corporate Scope Slide
+### #338 Japanese Corporate Scope Slide
 
 <img src="assets/gpt-image-2-x-discussions/japanese-corporate-scope-slide-1.jpg" alt="Japanese Corporate Scope Slide" width="620">
 
@@ -2309,7 +6076,7 @@ Using REFERENCE_0 as the cast reference, transform the simple lineup into an orn
 
 ---
 
-### #131 Japanese Shonen Manga Quill Page
+### #339 Japanese Shonen Manga Quill Page
 
 <img src="assets/gpt-image-2-x-discussions/japanese-shonen-manga-quill-page-1.jpg" alt="Japanese Shonen Manga Quill Page" width="360">
 
@@ -2326,7 +6093,7 @@ Make a sample page of a colorized Japanese shonen adventure manga. The page shou
 
 ---
 
-### #132 Kawaii Coffee Dog Vector Illustration
+### #340 Kawaii Coffee Dog Vector Illustration
 
 <img src="assets/gpt-image-2-x-discussions/kawaii-coffee-dog-vector-illustration-1.jpg" alt="Kawaii Coffee Dog Vector Illustration" width="620">
 
@@ -2343,7 +6110,7 @@ a cute kawaii cartoon {argument name="animal" default="dog"} holding a steaming 
 
 ---
 
-### #133 Latin American Tech Festival Poster
+### #341 Latin American Tech Festival Poster
 
 <img src="assets/gpt-image-2-x-discussions/latin-american-tech-festival-poster-1.jpg" alt="Latin American Tech Festival Poster" width="540">
 
@@ -2360,7 +6127,7 @@ Create a highly detailed, colorful isometric festival poster illustration of a b
 
 ---
 
-### #134 Luxury Watch Technical Poster
+### #342 Luxury Watch Technical Poster
 
 <img src="assets/gpt-image-2-x-discussions/luxury-watch-technical-poster-1.jpg" alt="Luxury Watch Technical Poster" width="360">
 
@@ -2377,7 +6144,7 @@ Create a highly detailed, colorful isometric festival poster illustration of a b
 
 ---
 
-### #135 Maple Personal Anime Infographic
+### #343 Maple Personal Anime Infographic
 
 <img src="assets/gpt-image-2-x-discussions/maple-personal-anime-infographic-1.jpg" alt="Maple Personal Anime Infographic" width="440">
 
@@ -2394,7 +6161,7 @@ Knowing everything you know about me, make an infographic of me. Make a cartoon 
 
 ---
 
-### #136 Maradona Boca Juniors Infographic Poster
+### #344 Maradona Boca Juniors Infographic Poster
 
 <img src="assets/gpt-image-2-x-discussions/maradona-boca-juniors-infographic-poster-1.jpg" alt="Maradona Boca Juniors Infographic Poster" width="360">
 
@@ -2411,7 +6178,7 @@ infographic poster of {argument name="player" default="Maradona"} at {argument n
 
 ---
 
-### #137 Marcus Rashford Inter Milan Wallpaper
+### #345 Marcus Rashford Inter Milan Wallpaper
 
 | View 1 | View 2 |
 | --- | --- |
@@ -2430,7 +6197,7 @@ Make an image, a {argument name="player" default="Marcus Rashford"} design for {
 
 ---
 
-### #138 Minimal Futuristic Anime Girl Portrait
+### #346 Minimal Futuristic Anime Girl Portrait
 
 <img src="assets/gpt-image-2-x-discussions/minimal-futuristic-anime-girl-portrait-1.jpg" alt="Minimal Futuristic Anime Girl Portrait" width="440">
 
@@ -2447,7 +6214,7 @@ A simple anime-style upper-body character illustration on a plain light gray bac
 
 ---
 
-### #139 Minimal Sci Fi Anime Girl Portrait
+### #347 Minimal Sci Fi Anime Girl Portrait
 
 <img src="assets/gpt-image-2-x-discussions/minimal-sci-fi-anime-girl-portrait-1.jpg" alt="Minimal Sci Fi Anime Girl Portrait" width="440">
 
@@ -2464,7 +6231,7 @@ A simple anime-style upper-body portrait of a futuristic young woman centered on
 
 ---
 
-### #140 Mirror Editorial Portrait
+### #348 Mirror Editorial Portrait
 
 <img src="assets/gpt-image-2-x-discussions/mirror-editorial-portrait-1.jpg" alt="Mirror Editorial Portrait" width="360">
 
@@ -2481,7 +6248,7 @@ Stunningly beautiful woman with a cool, aloof atmospheric vibe, exquisite and re
 
 ---
 
-### #141 Modern Indie Comic Page For Kids
+### #349 Modern Indie Comic Page For Kids
 
 <img src="assets/gpt-image-2-x-discussions/modern-indie-comic-page-for-kids-1.jpg" alt="Modern Indie Comic Page For Kids" width="440">
 
@@ -2498,7 +6265,7 @@ A page of a comic book in the style of modern indie comic topic: a story for 6 y
 
 ---
 
-### #142 Motocross Dirt Bike Action Portrait
+### #350 Motocross Dirt Bike Action Portrait
 
 <img src="assets/gpt-image-2-x-discussions/motocross-dirt-bike-action-portrait-1.jpg" alt="Motocross Dirt Bike Action Portrait" width="440">
 
@@ -2515,7 +6282,7 @@ A cinematic high resolution action portrait of a young man riding a modern motoc
 
 ---
 
-### #143 Neon Tattoo Side Profile Portrait
+### #351 Neon Tattoo Side Profile Portrait
 
 <img src="assets/gpt-image-2-x-discussions/neon-tattoo-side-profile-portrait-1.jpg" alt="Neon Tattoo Side Profile Portrait" width="440">
 
@@ -2532,7 +6299,7 @@ photorealistic portrait of a real person with facial features identical to the m
 
 ---
 
-### #144 Openai Livestream Rahul Cto Screenshot
+### #352 Openai Livestream Rahul Cto Screenshot
 
 <img src="assets/gpt-image-2-x-discussions/openai-livestream-rahul-cto-screenshot-1.jpg" alt="Openai Livestream Rahul Cto Screenshot" width="620">
 
@@ -2549,7 +6316,7 @@ Youtube screenshot of an openai livestream where sam altman and rahul gandhi ann
 
 ---
 
-### #145 Openai Researcher Chinese Comic
+### #353 Openai Researcher Chinese Comic
 
 <img src="assets/gpt-image-2-x-discussions/openai-researcher-chinese-comic-1.jpg" alt="Openai Researcher Chinese Comic" width="360">
 
@@ -2566,7 +6333,7 @@ Generate a full color Chinese-text manga about this OpenAI 研究科学家, 陈�
 
 ---
 
-### #146 Pascal B Comic Strip History
+### #354 Pascal B Comic Strip History
 
 | View 1 | View 2 | View 3 |
 | --- | --- | --- |
@@ -2586,7 +6353,7 @@ a comic about {argument name="subject" default="Pascal-B"}
 
 ---
 
-### #147 Personal Anime Infographic Template
+### #355 Personal Anime Infographic Template
 
 <img src="assets/gpt-image-2-x-discussions/personal-anime-infographic-template-1.jpg" alt="Personal Anime Infographic Template" width="360">
 
@@ -2603,7 +6370,7 @@ Knowing everything you know about me, make an infographic of me. Make a cartoon 
 
 ---
 
-### #148 Physical Exam Question Answer Set
+### #356 Physical Exam Question Answer Set
 
 | View 1 | View 2 | View 3 |
 | --- | --- | --- |
@@ -2623,7 +6390,7 @@ generate 4 images and each image is an answer of provided question
 
 ---
 
-### #149 Political Map Visualization
+### #357 Political Map Visualization
 
 <img src="assets/gpt-image-2-x-discussions/political-map-visualization-1.jpg" alt="Political Map Visualization" width="540">
 
@@ -2640,7 +6407,7 @@ an image on a {argument name="region" default="indian"} political map
 
 ---
 
-### #150 Product Marketing Elegant Japanese Divorce Law Lp Hero
+### #358 Product Marketing Elegant Japanese Divorce Law Lp Hero
 
 <img src="assets/gpt-image-2-x-discussions/product-marketing-elegant-japanese-divorce-law-lp-hero-1.jpg" alt="Product Marketing Elegant Japanese Divorce Law Lp Hero" width="620">
 
@@ -2657,7 +6424,7 @@ Create a polished Japanese landing page hero image for a fictional divorce-law f
 
 ---
 
-### #151 Product Marketing Hand Drawn Hermes Agent Poster
+### #359 Product Marketing Hand Drawn Hermes Agent Poster
 
 <img src="assets/gpt-image-2-x-discussions/product-marketing-hand-drawn-hermes-agent-poster-1.jpg" alt="Product Marketing Hand Drawn Hermes Agent Poster" width="440">
 
@@ -2674,7 +6441,7 @@ Generate a hand-drawn style promotional poster introducing {argument name="subje
 
 ---
 
-### #152 Product Marketing Hidden Engraved Rice Grain
+### #360 Product Marketing Hidden Engraved Rice Grain
 
 <img src="assets/gpt-image-2-x-discussions/product-marketing-hidden-engraved-rice-grain-1.jpg" alt="Product Marketing Hidden Engraved Rice Grain" width="620">
 
@@ -2691,7 +6458,7 @@ A photorealistic close-up tabletop scene showing a large mound of uncooked long-
 
 ---
 
-### #153 Product Marketing Japanese Eel Derby Logo
+### #361 Product Marketing Japanese Eel Derby Logo
 
 <img src="assets/gpt-image-2-x-discussions/product-marketing-japanese-eel-derby-logo-1.jpg" alt="Product Marketing Japanese Eel Derby Logo" width="540">
 
@@ -2708,7 +6475,7 @@ Create a bold Japanese logo on a clean light gray background for a fictional rac
 
 ---
 
-### #154 Product Marketing Japanese Inheritance Tax Lp Hero
+### #362 Product Marketing Japanese Inheritance Tax Lp Hero
 
 <img src="assets/gpt-image-2-x-discussions/product-marketing-japanese-inheritance-tax-lp-hero-1.jpg" alt="Product Marketing Japanese Inheritance Tax Lp Hero" width="620">
 
@@ -2725,7 +6492,7 @@ Create a clean, premium Japanese landing page hero image for a fictional tax acc
 
 ---
 
-### #155 Product Marketing Japanese Law Tax Services Lp Hero
+### #363 Product Marketing Japanese Law Tax Services Lp Hero
 
 <img src="assets/gpt-image-2-x-discussions/product-marketing-japanese-law-tax-services-lp-hero-1.jpg" alt="Product Marketing Japanese Law Tax Services Lp Hero" width="620">
 
@@ -2742,7 +6509,7 @@ Create a polished Japanese landing-page hero banner for a fictional combined law
 
 ---
 
-### #156 Product Marketing Surreal Cowboy Fashion Portrait
+### #364 Product Marketing Surreal Cowboy Fashion Portrait
 
 | View 1 | View 2 |
 | --- | --- |
@@ -2761,7 +6528,7 @@ A surreal fashion portrait of a mysterious cowboy figure centered in the frame, 
 
 ---
 
-### #157 Professional Automotive Technical Infographic
+### #365 Professional Automotive Technical Infographic
 
 <img src="assets/gpt-image-2-x-discussions/professional-automotive-technical-infographic-1.jpg" alt="Professional Automotive Technical Infographic" width="360">
 
@@ -2778,7 +6545,7 @@ Chinese infographic with clear layout, striking large titles, and organized para
 
 ---
 
-### #158 Psa 10 Pokemon Slab Method
+### #366 Psa 10 Pokemon Slab Method
 
 <img src="assets/gpt-image-2-x-discussions/psa-10-pokemon-slab-method-1.jpg" alt="Psa 10 Pokemon Slab Method" width="440">
 
@@ -2790,12 +6557,12 @@ Chinese infographic with clear layout, striking large titles, and organized para
 **Prompt:**
 
 ```text
-"PSA 10 Pokemon slab [insert image]"
+PSA 10 Pokemon slab [insert image]
 ```
 
 ---
 
-### #159 Rubber Duck Adventure Movie Poster
+### #367 Rubber Duck Adventure Movie Poster
 
 | View 1 | View 2 |
 | --- | --- |
@@ -2814,7 +6581,7 @@ A story about a cute rubber duck boy named "{argument name="character name" defa
 
 ---
 
-### #160 Satirical Expensive Supplements Cartoon
+### #368 Satirical Expensive Supplements Cartoon
 
 <img src="assets/gpt-image-2-x-discussions/satirical-expensive-supplements-cartoon-1.jpg" alt="Satirical Expensive Supplements Cartoon" width="540">
 
@@ -2831,7 +6598,7 @@ A clean, square editorial cartoon in flat vector style with soft shading and bol
 
 ---
 
-### #161 Semiconductor Chip Manufacturing Infographic
+### #369 Semiconductor Chip Manufacturing Infographic
 
 <img src="assets/gpt-image-2-x-discussions/semiconductor-chip-manufacturing-infographic-1.jpg" alt="Semiconductor Chip Manufacturing Infographic" width="360">
 
@@ -2843,12 +6610,12 @@ A clean, square editorial cartoon in flat vector style with soft shading and bol
 **Prompt:**
 
 ```text
-"Create the most detailed infographic ever made about how a modern semiconductor chip is manufactured, from quartz sand to a finished 3nm-class processor."
+Create the most detailed infographic ever made about how a modern semiconductor chip is manufactured, from quartz sand to a finished 3nm-class processor.
 ```
 
 ---
 
-### #162 Silicon Valley City Promo Poster
+### #370 Silicon Valley City Promo Poster
 
 <img src="assets/gpt-image-2-x-discussions/silicon-valley-city-promo-poster-1.jpg" alt="Silicon Valley City Promo Poster" width="360">
 
@@ -2860,12 +6627,12 @@ A clean, square editorial cartoon in flat vector style with soft shading and bol
 **Prompt:**
 
 ```text
-{A refined 2026 Silicon Valley city promotional poster with a futuristic yet elegant atmosphere. Double exposure composition, preserving an S-shaped sense of flowing movement. On a pure white textured background, in the lower-right corner, a miniature figure dressed in sleek modern techwear is releasing a long ribbon of luminous silver-blue light. The ribbon flows gracefully through the air, showing a soft silk-like texture, and as it drifts toward the upper-left, it magically transforms into a grand landscape of rolling hills, coastline, data streams, and illuminated urban terrain. Within this flowing “river of light,” overlay a hand-drawn panoramic map of Silicon Valley, blending technology, nature, innovation, and California sunlight. The scene feels visionary, expansive, sophisticated, and inspiring. Include iconic Silicon Valley and Bay Area elements: Stanford University arches, Apple Park, Google campus-inspired buildings, Meta-like glass offices, Tesla-style innovation imagery, venture capital offices on Sand Hill Road, Palo Alto tree-lined streets, San Jose skyline, the Santa Cruz Mountains, San Francisco Bay, highways, autonomous vehicles, startup labs, semiconductor patterns, AI data centers, and subtle circuit-board textures. Surrounded by soft mist, golden California light, floating clouds, and delicate digital particles. Rich colors, complex structure, highly detailed, grand and breathtaking, yet still fresh and minimal because of the large areas of white space. In the lower-left corner, elegant typography reads “SILICON VALLEY 2026” with a vertical promotional slogan: “Where Ideas Shape Tomorrow.” Beautiful editorial layout, graceful spacing, clear and complete lettering, premium city branding poster, cinematic lighting, sophisticated details, 9:16 aspect ratio.} #gptimage2
+{A refined 2026 Silicon Valley city promotional poster with a futuristic yet elegant atmosphere. Double exposure composition, preserving an S-shaped sense of flowing movement. On a pure white textured background, in the lower-right corner, a miniature figure dressed in sleek modern techwear is releasing a long ribbon of luminous silver-blue light. The ribbon flows gracefully through the air, showing a soft silk-like texture, and as it drifts toward the upper-left, it magically transforms into a grand landscape of rolling hills, coastline, data streams, and illuminated urban terrain. Within this flowing “river of light,” overlay a hand-drawn panoramic map of Silicon Valley, blending technology, nature, innovation, and California sunlight. The scene feels visionary, expansive, sophisticated, and inspiring. Include iconic Silicon Valley and Bay Area elements: Stanford University arches, Apple Park, Google campus-inspired buildings, Meta-like glass offices, Tesla-style innovation imagery, venture capital offices on Sand Hill Road, Palo Alto tree-lined streets, San Jose skyline, the Santa Cruz Mountains, San Francisco Bay, highways, autonomous vehicles, startup labs, semiconductor patterns, AI data centers, and subtle circuit-board textures. Surrounded by soft mist, golden California light, floating clouds, and delicate digital particles. Rich colors, complex structure, highly detailed, grand and breathtaking, yet still fresh and minimal because of the large areas of white space. In the lower-left corner, elegant typography reads “SILICON VALLEY 2026” with a vertical promotional slogan: “Where Ideas Shape Tomorrow.” Beautiful editorial layout, graceful spacing, clear and complete lettering, premium city branding poster, cinematic lighting, sophisticated details, 9:16 aspect ratio.}
 ```
 
 ---
 
-### #163 Social Media Post Absurd Purple Mofumofu Pachinko Machine
+### #371 Social Media Post Absurd Purple Mofumofu Pachinko Machine
 
 <img src="assets/gpt-image-2-x-discussions/social-media-post-absurd-purple-mofumofu-pachinko-machine-1.jpg" alt="Social Media Post Absurd Purple Mofumofu Pachinko Machine" width="440">
 
@@ -2882,7 +6649,7 @@ A hyper-detailed Japanese pachinko machine front view designed as a surreal cont
 
 ---
 
-### #164 Social Media Post Astronomical Orion Nebula Generation
+### #372 Social Media Post Astronomical Orion Nebula Generation
 
 | View 1 | View 2 |
 | --- | --- |
@@ -2901,7 +6668,7 @@ picture perfect image of the {argument name="celestial object" default="Great Or
 
 ---
 
-### #165 Social Media Post Chibi Catgirl At Yokohama Stadium
+### #373 Social Media Post Chibi Catgirl At Yokohama Stadium
 
 <img src="assets/gpt-image-2-x-discussions/social-media-post-chibi-catgirl-at-yokohama-stadium-1.jpg" alt="Social Media Post Chibi Catgirl At Yokohama Stadium" width="540">
 
@@ -2918,7 +6685,7 @@ A cute anime chibi girl walking toward the camera on the tree-lined pedestrian a
 
 ---
 
-### #166 Social Media Post Cinematic Ai Mood Board
+### #374 Social Media Post Cinematic Ai Mood Board
 
 <img src="assets/gpt-image-2-x-discussions/social-media-post-cinematic-ai-mood-board-1.jpg" alt="Social Media Post Cinematic Ai Mood Board" width="360">
 
@@ -2935,7 +6702,7 @@ Make a {argument name="format" default="mood board"} about {argument name="subje
 
 ---
 
-### #167 Social Media Post Japanese Legal Services Lp Banner
+### #375 Social Media Post Japanese Legal Services Lp Banner
 
 <img src="assets/gpt-image-2-x-discussions/social-media-post-japanese-legal-services-lp-banner-1.jpg" alt="Social Media Post Japanese Legal Services Lp Banner" width="620">
 
@@ -2952,7 +6719,7 @@ A Japanese listing-ad style landing page hero banner for a fictional law office 
 
 ---
 
-### #168 Social Media Post Kawaii Bunny Garden Neon Scene
+### #376 Social Media Post Kawaii Bunny Garden Neon Scene
 
 <img src="assets/gpt-image-2-x-discussions/social-media-post-kawaii-bunny-garden-neon-scene-1.jpg" alt="Social Media Post Kawaii Bunny Garden Neon Scene" width="540">
 
@@ -2969,7 +6736,7 @@ A dreamy kawaii 3D render in a lush flower garden at night, filled with glowing 
 
 ---
 
-### #169 Social Media Post Split Screen Time Travel Scene
+### #377 Social Media Post Split Screen Time Travel Scene
 
 | View 1 | View 2 |
 | --- | --- |
@@ -2988,7 +6755,7 @@ A horizontal split-screen cinematic shot of {argument name="scene" default="Time
 
 ---
 
-### #170 Social Media Post Sunlit Streetwear Jacket Portrait
+### #378 Social Media Post Sunlit Streetwear Jacket Portrait
 
 | View 1 | View 2 |
 | --- | --- |
@@ -3007,7 +6774,7 @@ A realistic lifestyle fashion photo of a woman standing indoors in a warm, sunli
 
 ---
 
-### #171 Social Media Post Transform Train Scene Into Vintage Diner
+### #379 Social Media Post Transform Train Scene Into Vintage Diner
 
 <img src="assets/gpt-image-2-x-discussions/social-media-post-transform-train-scene-into-vintage-diner-1.jpg" alt="Social Media Post Transform Train Scene Into Vintage Diner" width="540">
 
@@ -3024,7 +6791,7 @@ Using the provided reference image, completely replace the train interior scene 
 
 ---
 
-### #172 Social Media Post Vintage Bosphorus Bridge Ferry Scene
+### #380 Social Media Post Vintage Bosphorus Bridge Ferry Scene
 
 <img src="assets/gpt-image-2-x-discussions/social-media-post-vintage-bosphorus-bridge-ferry-scene-1.jpg" alt="Social Media Post Vintage Bosphorus Bridge Ferry Scene" width="440">
 
@@ -3041,7 +6808,7 @@ A dreamy vintage-style photograph of the Bosphorus in {argument name="city" defa
 
 ---
 
-### #173 Social Media Post Vintage Cruise Ship In Istanbul
+### #381 Social Media Post Vintage Cruise Ship In Istanbul
 
 <img src="assets/gpt-image-2-x-discussions/social-media-post-vintage-cruise-ship-in-istanbul-1.jpg" alt="Social Media Post Vintage Cruise Ship In Istanbul" width="440">
 
@@ -3058,7 +6825,7 @@ A front-facing photograph of a massive white cruise ship centered in the frame o
 
 ---
 
-### #174 Spanish Neon Ai Business Infographic
+### #382 Spanish Neon Ai Business Infographic
 
 | View 1 | View 2 |
 | --- | --- |
@@ -3077,7 +6844,7 @@ A front-facing photograph of a massive white cruise ship centered in the frame o
 
 ---
 
-### #175 Sportsperson Career Cinematic Poster Set
+### #383 Sportsperson Career Cinematic Poster Set
 
 | View 1 | View 2 | View 3 |
 | --- | --- | --- |
@@ -3097,7 +6864,7 @@ Create an epic poster showcasing the most iconic moments of (sportsperson name) 
 
 ---
 
-### #176 Studio Portrait From Train Photo
+### #384 Studio Portrait From Train Photo
 
 <img src="assets/gpt-image-2-x-discussions/studio-portrait-from-train-photo-1.jpg" alt="Studio Portrait From Train Photo" width="440">
 
@@ -3114,7 +6881,7 @@ Using the provided reference image, turn the candid train snapshot into a clean 
 
 ---
 
-### #177 Surreal Floating Head With Censor Block
+### #385 Surreal Floating Head With Censor Block
 
 <img src="assets/gpt-image-2-x-discussions/surreal-floating-head-with-censor-block-1.jpg" alt="Surreal Floating Head With Censor Block" width="440">
 
@@ -3131,7 +6898,7 @@ A surreal studio portrait of a floating human head seen straight-on, centered in
 
 ---
 
-### #178 Tifa Side Kick Action Shot
+### #386 Tifa Side Kick Action Shot
 
 <img src="assets/gpt-image-2-x-discussions/tifa-side-kick-action-shot-1.jpg" alt="Tifa Side Kick Action Shot" width="620">
 
@@ -3148,7 +6915,7 @@ Ultra-detailed photorealistic action shot of Tifa Lockhart from Final Fantasy VI
 
 ---
 
-### #179 Tokusatsu Hero Reference Sheet
+### #387 Tokusatsu Hero Reference Sheet
 
 <img src="assets/gpt-image-2-x-discussions/tokusatsu-hero-reference-sheet-1.jpg" alt="Tokusatsu Hero Reference Sheet" width="440">
 
@@ -3165,7 +6932,7 @@ Ultra-detailed photorealistic action shot of Tifa Lockhart from Final Fantasy VI
 
 ---
 
-### #180 Transformers Space Scenes
+### #388 Transformers Space Scenes
 
 | View 1 | View 2 |
 | --- | --- |
@@ -3184,7 +6951,7 @@ Image 1: All {argument name="faction A" default="Autobots"} assembled at the lun
 
 ---
 
-### #181 Translate Japanese Manual To Chinese
+### #389 Translate Japanese Manual To Chinese
 
 <img src="assets/gpt-image-2-x-discussions/translate-japanese-manual-to-chinese-1.jpg" alt="Translate Japanese Manual To Chinese" width="440">
 
@@ -3201,7 +6968,7 @@ Using the provided reference image, recreate the same product instruction sheet 
 
 ---
 
-### #182 Travel Journal Illustration
+### #390 Travel Journal Illustration
 
 <img src="assets/gpt-image-2-x-discussions/travel-journal-illustration-1.jpg" alt="Travel Journal Illustration" width="360">
 
@@ -3213,12 +6980,12 @@ Using the provided reference image, recreate the same product instruction sheet 
 **Prompt:**
 
 ```text
-手绘风格的《{城市名}旅行手账插画》 --- 提示词： 请绘制一张色彩鲜艳、竖版（9:16）手绘风格的《{城市名}旅行手账插画》，画风仿佛由一位充满好奇心的孩子用蜡笔创作，整体使用柔和温暖的浅色背景（如浅黄色），搭配红色、蓝色、绿色等明亮色调，营造温馨、童趣、满满旅行气息的氛围。 一、主画面：手账式旅行路线 在插画中央绘制一条“蜿蜒曲折的旅行路线”，路线用箭头 + 虚线连接多个地点，由 {天数} 日行程自动生成推荐景点： 示例格式（自动替换为{城市名}相关）： - “第 1 站：{景点 1 推荐 + 简短趣味描述}” - “第 2 站：{景点 2 推荐 + 简短趣味描述}” - “第 3 站：{景点 3 推荐 + 简短趣味描述}” - … - “最终站：{当地招牌美食/纪念品 + 温馨结束语}” > 旅程站点数量随天数自动生成： > 若用户未输入天数，则按默认 1 日 / 精华线路生成。 --- 二、周围趣味元素（全部根据城市自动替换） 在路线周围加入大量充满童趣的小元素，例如： - 可爱的旅行角色： “拿着当地特色小吃的小朋友”、 “背着旅行包的冒险小孩”等。 - 当地标志性建筑的童趣 Q 版手绘： 如 “{城市地标1}”、“{城市地标2}”、“{城市地标3}”。 - 有趣的提示牌： “小心迷路！”、“注意人流！”、“前方好吃的！”（可根据城市语境调整）。 - 贴纸式小标语： “{城市名}旅行记忆已解锁！” “{城市名}美食大冒险！” “下一站去哪儿？” - 当地美食的可爱小图标： 如 “{城市美食1}”、“{城市美食2}”、“{城市美食3}”。 - 感叹句（保持童真风）： “原来{城市名}这么好玩！” “我要再来一次！” --- 三、整体风格要求 - 手绘蜡笔风 / 儿童旅行日志风格 - 色彩鲜艳、构图饱满但温暖 - 强调旅行的欢乐与探索感 - 所有文字采用可爱的手写字体 - 让整个画面像一本童趣满满的旅行手账页面 --- “北京 7 日游”
+手绘风格的《{城市名}旅行手账插画》 --- 请绘制一张色彩鲜艳、竖版（9:16）手绘风格的《{城市名}旅行手账插画》，画风仿佛由一位充满好奇心的孩子用蜡笔创作，整体使用柔和温暖的浅色背景（如浅黄色），搭配红色、蓝色、绿色等明亮色调，营造温馨、童趣、满满旅行气息的氛围。 一、主画面：手账式旅行路线 在插画中央绘制一条“蜿蜒曲折的旅行路线”，路线用箭头 + 虚线连接多个地点，由 {天数} 日行程自动生成推荐景点： 示例格式（自动替换为{城市名}相关）： - “第 1 站：{景点 1 推荐 + 简短趣味描述}” - “第 2 站：{景点 2 推荐 + 简短趣味描述}” - “第 3 站：{景点 3 推荐 + 简短趣味描述}” - … - “最终站：{当地招牌美食/纪念品 + 温馨结束语}” 旅程站点数量随天数自动生成： 若用户未输入天数，则按默认 1 日 / 精华线路生成。 --- 二、周围趣味元素（全部根据城市自动替换） 在路线周围加入大量充满童趣的小元素，例如： - 可爱的旅行角色： “拿着当地特色小吃的小朋友”、 “背着旅行包的冒险小孩”等。 - 当地标志性建筑的童趣 Q 版手绘： 如 “{城市地标1}”、“{城市地标2}”、“{城市地标3}”。 - 有趣的提示牌： “小心迷路！”、“注意人流！”、“前方好吃的！”（可根据城市语境调整）。 - 贴纸式小标语： “{城市名}旅行记忆已解锁！” “{城市名}美食大冒险！” “下一站去哪儿？” - 当地美食的可爱小图标： 如 “{城市美食1}”、“{城市美食2}”、“{城市美食3}”。 - 感叹句（保持童真风）： “原来{城市名}这么好玩！” “我要再来一次！” --- 三、整体风格要求 - 手绘蜡笔风 / 儿童旅行日志风格 - 色彩鲜艳、构图饱满但温暖 - 强调旅行的欢乐与探索感 - 所有文字采用可爱的手写字体 - 让整个画面像一本童趣满满的旅行手账页面 --- “北京 7 日游”
 ```
 
 ---
 
-### #183 Ultra Woman Kaiju Battle Variations
+### #391 Ultra Woman Kaiju Battle Variations
 
 <img src="assets/gpt-image-2-x-discussions/ultra-woman-kaiju-battle-variations-1.jpg" alt="Ultra Woman Kaiju Battle Variations" width="360">
 
@@ -3235,7 +7002,7 @@ Using the provided reference image, recreate the same product instruction sheet 
 
 ---
 
-### #184 Upscaled Vintage Soccer Photo
+### #392 Upscaled Vintage Soccer Photo
 
 <img src="assets/gpt-image-2-x-discussions/upscaled-vintage-soccer-photo-1.jpg" alt="Upscaled Vintage Soccer Photo" width="620">
 
@@ -3252,7 +7019,7 @@ Using the provided reference image, upscale and restore the old soccer photograp
 
 ---
 
-### #185 Vintage Engraved Knight Helmet
+### #393 Vintage Engraved Knight Helmet
 
 <img src="assets/gpt-image-2-x-discussions/vintage-engraved-knight-helmet-1.jpg" alt="Vintage Engraved Knight Helmet" width="540">
 
@@ -3269,7 +7036,7 @@ A clean minimalist black-and-white ink illustration of a medieval knight helmet 
 
 ---
 
-### #186 Visual Polyglot Magazine Collage
+### #394 Visual Polyglot Magazine Collage
 
 <img src="assets/gpt-image-2-x-discussions/visual-polyglot-magazine-collage-1.jpg" alt="Visual Polyglot Magazine Collage" width="440">
 
@@ -3286,7 +7053,7 @@ I am creating a magazine page with the theme of "visual polyglot". The title in 
 
 ---
 
-### #187 Window Side Sweet Cool Beauty Portrait
+### #395 Window Side Sweet Cool Beauty Portrait
 
 <img src="assets/gpt-image-2-x-discussions/window-side-sweet-cool-beauty-portrait-1.jpg" alt="Window Side Sweet Cool Beauty Portrait" width="360">
 
@@ -3303,7 +7070,7 @@ Sweet-cool atmospheric beauty, soft alluring look, tall and slender figure Scene
 
 ---
 
-### #188 Youtube Thumbnail Cute Winter Anime Channel Poster
+### #396 Youtube Thumbnail Cute Winter Anime Channel Poster
 
 <img src="assets/gpt-image-2-x-discussions/youtube-thumbnail-cute-winter-anime-channel-poster-1.jpg" alt="Youtube Thumbnail Cute Winter Anime Channel Poster" width="620">
 
@@ -3320,7 +7087,7 @@ A cute pastel anime promotional poster in a dreamy idol-fanclub style, landscape
 
 ---
 
-### #189 Youtube Thumbnail Dark Fantasy Wizard Podcast Poster
+### #397 Youtube Thumbnail Dark Fantasy Wizard Podcast Poster
 
 <img src="assets/gpt-image-2-x-discussions/youtube-thumbnail-dark-fantasy-wizard-podcast-poster-1.jpg" alt="Youtube Thumbnail Dark Fantasy Wizard Podcast Poster" width="360">
 
@@ -3337,7 +7104,7 @@ A dramatic dark fantasy studio poster of two wizard-like figures posed like a pa
 
 ---
 
-### #190 Youtube Thumbnail Japanese Ai Design Webinar Thumbnail
+### #398 Youtube Thumbnail Japanese Ai Design Webinar Thumbnail
 
 <img src="assets/gpt-image-2-x-discussions/youtube-thumbnail-japanese-ai-design-webinar-thumbnail-1.jpg" alt="Youtube Thumbnail Japanese Ai Design Webinar Thumbnail" width="620">
 
@@ -3354,7 +7121,7 @@ Create a clean, modern Japanese webinar thumbnail in a wide 16:9 layout with a c
 
 ---
 
-### #191 Youtube Thumbnail Social Media Meme Cover
+### #399 Youtube Thumbnail Social Media Meme Cover
 
 <img src="assets/gpt-image-2-x-discussions/youtube-thumbnail-social-media-meme-cover-1.jpg" alt="Youtube Thumbnail Social Media Meme Cover" width="360">
 
@@ -3371,7 +7138,7 @@ Draw a {argument name="platform" default="Douyin"} short video cover. Large titl
 
 ---
 
-### #192 Youtube Thumbnail Steampunk Electrovid Homepage
+### #400 Youtube Thumbnail Steampunk Electrovid Homepage
 
 <img src="assets/gpt-image-2-x-discussions/youtube-thumbnail-steampunk-electrovid-homepage-1.jpg" alt="Youtube Thumbnail Steampunk Electrovid Homepage" width="360">
 
@@ -3388,7 +7155,7 @@ Create a full-page steampunk video platform homepage mockup in a dark antique br
 
 ---
 
-### #193 Youtube Thumbnail Streaming Scene Screenshot
+### #401 Youtube Thumbnail Streaming Scene Screenshot
 
 <img src="assets/gpt-image-2-x-discussions/youtube-thumbnail-streaming-scene-screenshot-1.jpg" alt="Youtube Thumbnail Streaming Scene Screenshot" width="620">
 
@@ -3405,7 +7172,7 @@ twitch screenshot of {argument name="person" default="tung tung sahur"} playing 
 
 ---
 
-### #194 Ai Image Generation Process Infographic
+### #402 Ai Image Generation Process Infographic
 
 <img src="assets/gpt-image-2-x-discussions/ai-image-generation-process-infographic-1.jpg" alt="Ai Image Generation Process Infographic" width="540">
 
@@ -3422,7 +7189,7 @@ Design a clean, modern infographic explaining how AI image generation models wor
 
 ---
 
-### #195 Ancient Arpg Mmo Screenshot
+### #403 Ancient Arpg Mmo Screenshot
 
 <img src="assets/gpt-image-2-x-discussions/ancient-arpg-mmo-screenshot-1.jpg" alt="Ancient Arpg Mmo Screenshot" width="540">
 
@@ -3439,7 +7206,7 @@ help me generate a screenshot of an ancient ARPG MMO open-world game themed arou
 
 ---
 
-### #196 Backpropagation Explainer Infographic
+### #404 Backpropagation Explainer Infographic
 
 <img src="assets/gpt-image-2-x-discussions/backpropagation-explainer-infographic-1.jpg" alt="Backpropagation Explainer Infographic" width="440">
 
@@ -3456,7 +7223,7 @@ help me generate a screenshot of an ancient ARPG MMO open-world game themed arou
 
 ---
 
-### #197 Barbecue Three Sword Style Portrait
+### #405 Barbecue Three Sword Style Portrait
 
 <img src="assets/gpt-image-2-x-discussions/barbecue-three-sword-style-portrait-1.jpg" alt="Barbecue Three Sword Style Portrait" width="440">
 
@@ -3473,7 +7240,7 @@ a stunning beauty with a cool, aloof atmosphere, delicate facial features, a col
 
 ---
 
-### #198 Black Myth Pan Jinlian Game Screen
+### #406 Black Myth Pan Jinlian Game Screen
 
 <img src="assets/gpt-image-2-x-discussions/black-myth-pan-jinlian-game-screen-1.jpg" alt="Black Myth Pan Jinlian Game Screen" width="620">
 
@@ -3490,7 +7257,7 @@ a stunning beauty with a cool, aloof atmosphere, delicate facial features, a col
 
 ---
 
-### #199 Cartoon Style Infographic
+### #407 Cartoon Style Infographic
 
 <img src="assets/gpt-image-2-x-discussions/cartoon-style-infographic-1.jpg" alt="Cartoon Style Infographic" width="620">
 
@@ -3507,7 +7274,7 @@ Please create a cartoon-style infographic based on the provided content, followi
 
 ---
 
-### #200 Chalkboard Style Infographic
+### #408 Chalkboard Style Infographic
 
 <img src="assets/gpt-image-2-x-discussions/chalkboard-style-infographic-1.jpg" alt="Chalkboard Style Infographic" width="620">
 
@@ -3524,7 +7291,7 @@ Please create an infographic based on the input content, highlighting key themes
 
 ---
 
-### #201 Creamy Garlic Mushroom Pasta Infographic
+### #409 Creamy Garlic Mushroom Pasta Infographic
 
 <img src="assets/gpt-image-2-x-discussions/creamy-garlic-mushroom-pasta-infographic-1.jpg" alt="Creamy Garlic Mushroom Pasta Infographic" width="360">
 
@@ -3541,7 +7308,7 @@ Create step-by-step recipe infographic for creamy garlic mushroom pasta, top-dow
 
 ---
 
-### #202 Data Science Machine Learning Landscape Infographic
+### #410 Data Science Machine Learning Landscape Infographic
 
 <img src="assets/gpt-image-2-x-discussions/data-science-machine-learning-landscape-infographic-1.jpg" alt="Data Science Machine Learning Landscape Infographic" width="620">
 
@@ -3558,7 +7325,7 @@ Generate somthing super complex and info dense…
 
 ---
 
-### #203 Demenigis Anatomy Color Guide
+### #411 Demenigis Anatomy Color Guide
 
 <img src="assets/gpt-image-2-x-discussions/demenigis-anatomy-color-guide-1.jpg" alt="Demenigis Anatomy Color Guide" width="440">
 
@@ -3575,7 +7342,7 @@ Generate somthing super complex and info dense…
 
 ---
 
-### #204 Early Heisei Shibuya Center Gai Street
+### #412 Early Heisei Shibuya Center Gai Street
 
 <img src="assets/gpt-image-2-x-discussions/early-heisei-shibuya-center-gai-street-1.jpg" alt="Early Heisei Shibuya Center Gai Street" width="360">
 
@@ -3592,7 +7359,7 @@ Generate somthing super complex and info dense…
 
 ---
 
-### #205 Family Disney Trip Manga Page
+### #413 Family Disney Trip Manga Page
 
 <img src="assets/gpt-image-2-x-discussions/family-disney-trip-manga-page-1.jpg" alt="Family Disney Trip Manga Page" width="440">
 
@@ -3609,7 +7376,7 @@ Using these images as reference can you make a MANGA of me, my wife, and our son
 
 ---
 
-### #206 Fourteenth Dimension Dusk Shindig
+### #414 Fourteenth Dimension Dusk Shindig
 
 <img src="assets/gpt-image-2-x-discussions/fourteenth-dimension-dusk-shindig-1.jpg" alt="Fourteenth Dimension Dusk Shindig" width="620">
 
@@ -3621,12 +7388,12 @@ Using these images as reference can you make a MANGA of me, my wife, and our son
 **Prompt:**
 
 ```text
-Chat gpt image 2? Prompt A dusk shindig with multiple fake imagination projections all aligned in the 14th dimensions
+A dusk shindig with multiple fake imagination projections all aligned in the 14th dimensions
 ```
 
 ---
 
-### #207 Fuji Couple Almost Kiss Portrait
+### #415 Fuji Couple Almost Kiss Portrait
 
 <img src="assets/gpt-image-2-x-discussions/fuji-couple-almost-kiss-portrait-1.jpg" alt="Fuji Couple Almost Kiss Portrait" width="360">
 
@@ -3643,7 +7410,7 @@ Chat gpt image 2? Prompt A dusk shindig with multiple fake imagination projectio
 
 ---
 
-### #208 Fuji Strawberry School Uniform Portrait
+### #416 Fuji Strawberry School Uniform Portrait
 
 <img src="assets/gpt-image-2-x-discussions/fuji-strawberry-school-uniform-portrait-1.jpg" alt="Fuji Strawberry School Uniform Portrait" width="360">
 
@@ -3660,7 +7427,7 @@ Chat gpt image 2? Prompt A dusk shindig with multiple fake imagination projectio
 
 ---
 
-### #209 Game Screenshot Prompt
+### #417 Game Screenshot Prompt
 
 <img src="assets/gpt-image-2-x-discussions/game-screenshot-prompt-1.jpg" alt="Game Screenshot Prompt" width="620">
 
@@ -3677,7 +7444,7 @@ Chat gpt image 2? Prompt A dusk shindig with multiple fake imagination projectio
 
 ---
 
-### #210 Gpt Image2 Revolution Game Promo
+### #418 Gpt Image2 Revolution Game Promo
 
 <img src="assets/gpt-image-2-x-discussions/gpt-image2-revolution-game-promo-1.jpg" alt="Gpt Image2 Revolution Game Promo" width="360">
 
@@ -3694,7 +7461,7 @@ Chat gpt image 2? Prompt A dusk shindig with multiple fake imagination projectio
 
 ---
 
-### #211 Gta 6 Cj Lucia Screenshot
+### #419 Gta 6 Cj Lucia Screenshot
 
 <img src="assets/gpt-image-2-x-discussions/gta-6-cj-lucia-screenshot-1.jpg" alt="Gta 6 Cj Lucia Screenshot" width="620">
 
@@ -3711,7 +7478,7 @@ generate a scene of GTA 6 screenshot where cj is with lucia
 
 ---
 
-### #212 Juliana Tokyo Bubble Era Dance Floor
+### #420 Juliana Tokyo Bubble Era Dance Floor
 
 <img src="assets/gpt-image-2-x-discussions/juliana-tokyo-bubble-era-dance-floor-1.jpg" alt="Juliana Tokyo Bubble Era Dance Floor" width="360">
 
@@ -3728,7 +7495,7 @@ generate a scene of GTA 6 screenshot where cj is with lucia
 
 ---
 
-### #213 Kids Crayon Travel Journal Illustration
+### #421 Kids Crayon Travel Journal Illustration
 
 <img src="assets/gpt-image-2-x-discussions/kids-crayon-travel-journal-illustration-1.jpg" alt="Kids Crayon Travel Journal Illustration" width="360">
 
@@ -3745,7 +7512,7 @@ Please create a vibrant, child-like crayon-style vertical (9:16) illustration ti
 
 ---
 
-### #214 Morning Fuji Homewear Portrait
+### #422 Morning Fuji Homewear Portrait
 
 <img src="assets/gpt-image-2-x-discussions/morning-fuji-homewear-portrait-1.jpg" alt="Morning Fuji Homewear Portrait" width="360">
 
@@ -3762,7 +7529,7 @@ Please create a vibrant, child-like crayon-style vertical (9:16) illustration ti
 
 ---
 
-### #215 Sam Altman Riding Bear Selfie
+### #423 Sam Altman Riding Bear Selfie
 
 <img src="assets/gpt-image-2-x-discussions/sam-altman-riding-bear-selfie-1.jpg" alt="Sam Altman Riding Bear Selfie" width="540">
 
@@ -3779,7 +7546,7 @@ generate image: Selfie of Sam Altman riding a bear
 
 ---
 
-### #216 Sam Altman Riding Bear Transparent Cutout
+### #424 Sam Altman Riding Bear Transparent Cutout
 
 <img src="assets/gpt-image-2-x-discussions/sam-altman-riding-bear-transparent-cutout-1.jpg" alt="Sam Altman Riding Bear Transparent Cutout" width="620">
 
@@ -3796,7 +7563,7 @@ Remove the background make it transparent
 
 ---
 
-### #217 Science Fiction Movie Poster Echoes
+### #425 Science Fiction Movie Poster Echoes
 
 <img src="assets/gpt-image-2-x-discussions/science-fiction-movie-poster-echoes-1.jpg" alt="Science Fiction Movie Poster Echoes" width="360">
 
@@ -3813,7 +7580,7 @@ Create a Science fiction movie poster
 
 ---
 
-### #218 Soft Black Mist Floor Portrait
+### #426 Soft Black Mist Floor Portrait
 
 <img src="assets/gpt-image-2-x-discussions/soft-black-mist-floor-portrait-1.jpg" alt="Soft Black Mist Floor Portrait" width="360">
 
@@ -3830,7 +7597,7 @@ Create a Science fiction movie poster
 
 ---
 
-### #219 Soft Black Mist Korean Idol Portrait
+### #427 Soft Black Mist Korean Idol Portrait
 
 <img src="assets/gpt-image-2-x-discussions/soft-black-mist-korean-idol-portrait-1.jpg" alt="Soft Black Mist Korean Idol Portrait" width="360">
 
@@ -3847,7 +7614,7 @@ Create a Science fiction movie poster
 
 ---
 
-### #220 Soten No Hekireki Anime Movie Poster
+### #428 Soten No Hekireki Anime Movie Poster
 
 <img src="assets/gpt-image-2-x-discussions/soten-no-hekireki-anime-movie-poster-1.jpg" alt="Soten No Hekireki Anime Movie Poster" width="440">
 
@@ -3864,7 +7631,7 @@ Create a Science fiction movie poster
 
 ---
 
-### #221 Tang Dynasty Queen Minion Squad
+### #429 Tang Dynasty Queen Minion Squad
 
 <img src="assets/gpt-image-2-x-discussions/tang-dynasty-queen-minion-squad-1.jpg" alt="Tang Dynasty Queen Minion Squad" width="620">
 
@@ -3881,7 +7648,7 @@ A traditional Chinese ink and color painting in Gongbi style on aged rice paper 
 
 ---
 
-### #222 Youtube Thumbnail Anime Romance Movie Poster
+### #430 Youtube Thumbnail Anime Romance Movie Poster
 
 | View 1 | View 2 |
 | --- | --- |
@@ -3900,7 +7667,7 @@ A Japanese theatrical romance movie poster in a tall smartphone-style vertical l
 
 ---
 
-### #223 Youtube Thumbnail Celestial Vtuber Livestream Overlay
+### #431 Youtube Thumbnail Celestial Vtuber Livestream Overlay
 
 <img src="assets/gpt-image-2-x-discussions/youtube-thumbnail-celestial-vtuber-livestream-overlay-1.jpg" alt="Youtube Thumbnail Celestial Vtuber Livestream Overlay" width="620">
 
@@ -3917,7 +7684,7 @@ A Japanese theatrical romance movie poster in a tall smartphone-style vertical l
 
 ---
 
-### #224 Youtube Thumbnail Chibi Shark Adventure Movie Poster
+### #432 Youtube Thumbnail Chibi Shark Adventure Movie Poster
 
 <img src="assets/gpt-image-2-x-discussions/youtube-thumbnail-chibi-shark-adventure-movie-poster-1.jpg" alt="Youtube Thumbnail Chibi Shark Adventure Movie Poster" width="440">
 
@@ -3934,7 +7701,7 @@ A bright, hyper-energetic Japanese movie poster illustration in a polished anime
 
 ---
 
-### #225 Youtube Thumbnail Explosive Anime Launch Thumbnail
+### #433 Youtube Thumbnail Explosive Anime Launch Thumbnail
 
 <img src="assets/gpt-image-2-x-discussions/youtube-thumbnail-explosive-anime-launch-thumbnail-1.jpg" alt="Youtube Thumbnail Explosive Anime Launch Thumbnail" width="620">
 
@@ -3951,7 +7718,7 @@ Create a flashy Japanese YouTube thumbnail in a high-impact anime promotional st
 
 ---
 
-### #226 Youtube Thumbnail Explosive Japanese X Monetization Thumbnail
+### #434 Youtube Thumbnail Explosive Japanese X Monetization Thumbnail
 
 <img src="assets/gpt-image-2-x-discussions/youtube-thumbnail-explosive-japanese-x-monetization-thumbnail-1.jpg" alt="Youtube Thumbnail Explosive Japanese X Monetization Thumbnail" width="620">
 
@@ -3968,7 +7735,7 @@ Create a flashy Japanese YouTube thumbnail in a high-impact anime marketing styl
 
 ---
 
-### #227 Youtube Thumbnail Flashy Japanese Ai Thumbnail
+### #435 Youtube Thumbnail Flashy Japanese Ai Thumbnail
 
 <img src="assets/gpt-image-2-x-discussions/youtube-thumbnail-flashy-japanese-ai-thumbnail-1.jpg" alt="Youtube Thumbnail Flashy Japanese Ai Thumbnail" width="620">
 
@@ -3985,7 +7752,7 @@ Create a hyper-saturated Japanese YouTube thumbnail in a flashy clickbait anime 
 
 ---
 
-### #228 Youtube Thumbnail Flashy X Monetization Youtube Thumbnail
+### #436 Youtube Thumbnail Flashy X Monetization Youtube Thumbnail
 
 <img src="assets/gpt-image-2-x-discussions/youtube-thumbnail-flashy-x-monetization-youtube-thumbnail-1.jpg" alt="Youtube Thumbnail Flashy X Monetization Youtube Thumbnail" width="620">
 
@@ -4002,7 +7769,7 @@ Create a high-impact Japanese YouTube thumbnail in a flashy internet-marketing s
 
 ---
 
-### #229 Youtube Thumbnail Japanese Four Panel Healing Ad Collage
+### #437 Youtube Thumbnail Japanese Four Panel Healing Ad Collage
 
 <img src="assets/gpt-image-2-x-discussions/youtube-thumbnail-japanese-four-panel-healing-ad-collage-1.jpg" alt="Youtube Thumbnail Japanese Four Panel Healing Ad Collage" width="540">
 
@@ -4019,7 +7786,7 @@ Create a high-impact Japanese YouTube thumbnail in a flashy internet-marketing s
 
 ---
 
-### #230 Youtube Thumbnail Japanese X Monetization Thumbnail
+### #438 Youtube Thumbnail Japanese X Monetization Thumbnail
 
 <img src="assets/gpt-image-2-x-discussions/youtube-thumbnail-japanese-x-monetization-thumbnail-1.jpg" alt="Youtube Thumbnail Japanese X Monetization Thumbnail" width="620">
 
@@ -4036,7 +7803,7 @@ Create a bold Japanese YouTube thumbnail in a flashy anime-business style, 16:9 
 
 ---
 
-### #231 Youtube Thumbnail Tech Tutorial Thumbnail With Ui Mockup
+### #439 Youtube Thumbnail Tech Tutorial Thumbnail With Ui Mockup
 
 <img src="assets/gpt-image-2-x-discussions/youtube-thumbnail-tech-tutorial-thumbnail-with-ui-mockup-1.jpg" alt="Youtube Thumbnail Tech Tutorial Thumbnail With Ui Mockup" width="620">
 
@@ -4053,7 +7820,7 @@ A clean modern YouTube thumbnail on a bright white background, split visually be
 
 ---
 
-### #232 Youtube Thumbnail Youtube Gaming Stream Despair Scene
+### #440 Youtube Thumbnail Youtube Gaming Stream Despair Scene
 
 <img src="assets/gpt-image-2-x-discussions/youtube-thumbnail-youtube-gaming-stream-despair-scene-1.jpg" alt="Youtube Thumbnail Youtube Gaming Stream Despair Scene" width="620">
 
@@ -4070,7 +7837,7 @@ A scene from a popular Japanese YouTuber's {argument name="content" default="gam
 
 ---
 
-### #233 Ai Self Perception Portrait
+### #441 Ai Self Perception Portrait
 
 <img src="assets/gpt-image-2-x-discussions/ai-self-perception-portrait-1.jpg" alt="Ai Self Perception Portrait" width="540">
 
@@ -4082,12 +7849,12 @@ A scene from a popular Japanese YouTuber's {argument name="content" default="gam
 **Prompt:**
 
 ```text
-ChatGPT prompt：“根据你对我的认知 给我生成一个“你认识的我”的 图片 ” 看起来是gpt-image-2？
+“根据你对我的认知 给我生成一个“你认识的我”的 图片 ” 看起来是gpt-image-2？
 ```
 
 ---
 
-### #234 Anime Martial Arts Battle Illustration
+### #442 Anime Martial Arts Battle Illustration
 
 <img src="assets/gpt-image-2-x-discussions/anime-martial-arts-battle-illustration-1.jpg" alt="Anime Martial Arts Battle Illustration" width="540">
 
@@ -4104,7 +7871,7 @@ An anime-style illustration of a {argument name="action type" default="high-impa
 
 ---
 
-### #235 Ccd Caught Off Guard Homewear Portrait
+### #443 Ccd Caught Off Guard Homewear Portrait
 
 <img src="assets/gpt-image-2-x-discussions/ccd-caught-off-guard-homewear-portrait-1.jpg" alt="Ccd Caught Off Guard Homewear Portrait" width="360">
 
@@ -4121,7 +7888,7 @@ An anime-style illustration of a {argument name="action type" default="high-impa
 
 ---
 
-### #236 Korean Idol 3X3 Grid Collage Portrait
+### #444 Korean Idol 3X3 Grid Collage Portrait
 
 <img src="assets/gpt-image-2-x-discussions/korean-idol-3x3-grid-collage-portrait-1.jpg" alt="Korean Idol 3X3 Grid Collage Portrait" width="360">
 
@@ -4138,7 +7905,7 @@ An anime-style illustration of a {argument name="action type" default="high-impa
 
 ---
 
-### #237 Mecha Girl Derelict Sea City Key Visual
+### #445 Mecha Girl Derelict Sea City Key Visual
 
 <img src="assets/gpt-image-2-x-discussions/mecha-girl-derelict-sea-city-key-visual-1.jpg" alt="Mecha Girl Derelict Sea City Key Visual" width="620">
 
@@ -4155,7 +7922,7 @@ A mecha girl mid-teens, pale skin smudged with soot and salt spray, sharp amber 
 
 ---
 
-### #238 Product Marketing Anime Character Brand Identity Merch Board
+### #446 Product Marketing Anime Character Brand Identity Merch Board
 
 <img src="assets/gpt-image-2-x-discussions/product-marketing-anime-character-brand-identity-merch-board-1.jpg" alt="Product Marketing Anime Character Brand Identity Merch Board" width="360">
 
@@ -4172,7 +7939,7 @@ A mecha girl mid-teens, pale skin smudged with soot and salt spray, sharp amber 
 
 ---
 
-### #239 Soft Airy 35Mm Portrait
+### #447 Soft Airy 35Mm Portrait
 
 <img src="assets/gpt-image-2-x-discussions/soft-airy-35mm-portrait-1.jpg" alt="Soft Airy 35Mm Portrait" width="360">
 
@@ -4189,7 +7956,7 @@ Analog 35mm film photography, soft airy Japanese-style aesthetic, gentle diffuse
 
 ---
 
-### #240 Soft Black Mist Korean Idol 3X3 Collage
+### #448 Soft Black Mist Korean Idol 3X3 Collage
 
 <img src="assets/gpt-image-2-x-discussions/soft-black-mist-korean-idol-3x3-collage-1.jpg" alt="Soft Black Mist Korean Idol 3X3 Collage" width="360">
 
@@ -4206,7 +7973,7 @@ Analog 35mm film photography, soft airy Japanese-style aesthetic, gentle diffuse
 
 ---
 
-### #241 Youtube Thumbnail Next Gen Voxel Game Screenshot
+### #449 Youtube Thumbnail Next Gen Voxel Game Screenshot
 
 <img src="assets/gpt-image-2-x-discussions/youtube-thumbnail-next-gen-voxel-game-screenshot-1.jpg" alt="Youtube Thumbnail Next Gen Voxel Game Screenshot" width="620">
 
@@ -4223,7 +7990,7 @@ A highly detailed, realistic first-person video game screenshot of a next-genera
 
 ---
 
-### #242 Youtube Thumbnail Vtuber Chat Stream Thumbnail
+### #450 Youtube Thumbnail Vtuber Chat Stream Thumbnail
 
 <img src="assets/gpt-image-2-x-discussions/youtube-thumbnail-vtuber-chat-stream-thumbnail-1.jpg" alt="Youtube Thumbnail Vtuber Chat Stream Thumbnail" width="540">
 
@@ -4240,7 +8007,7 @@ A highly detailed, realistic first-person video game screenshot of a next-genera
 
 ---
 
-### #243 Youtube Thumbnail Vtuber Stream Thumbnail
+### #451 Youtube Thumbnail Vtuber Stream Thumbnail
 
 <img src="assets/gpt-image-2-x-discussions/youtube-thumbnail-vtuber-stream-thumbnail-1.jpg" alt="Youtube Thumbnail Vtuber Stream Thumbnail" width="620">
 
@@ -4257,7 +8024,7 @@ An anime-style YouTube stream thumbnail featuring a cheerful female VTuber. She 
 
 ---
 
-### #244 3D Stone Staircase Evolution Infographic
+### #452 3D Stone Staircase Evolution Infographic
 
 <img src="assets/gpt-image-2-x-discussions/3d-stone-staircase-evolution-infographic-1.jpg" alt="3D Stone Staircase Evolution Infographic" width="360">
 
@@ -4274,7 +8041,7 @@ An anime-style YouTube stream thumbnail featuring a cheerful female VTuber. She 
 
 ---
 
-### #245 E Commerce Live Stream Ui Mockup
+### #453 E Commerce Live Stream Ui Mockup
 
 <img src="assets/gpt-image-2-x-discussions/e-commerce-live-stream-ui-mockup-1.jpg" alt="E Commerce Live Stream Ui Mockup" width="440">
 
@@ -4291,7 +8058,7 @@ An anime-style YouTube stream thumbnail featuring a cheerful female VTuber. She 
 
 ---
 
-### #246 Guangzhou City Impression Swallow Poster
+### #454 Guangzhou City Impression Swallow Poster
 
 | View 1 | View 2 |
 | --- | --- |
@@ -4310,7 +8077,7 @@ An anime-style YouTube stream thumbnail featuring a cheerful female VTuber. She 
 
 ---
 
-### #247 Momotaro Explainer Slide In Hybrid Style
+### #455 Momotaro Explainer Slide In Hybrid Style
 
 | View 1 | View 2 |
 | --- | --- |
@@ -4329,7 +8096,7 @@ Create an explanatory slide ({argument name="format" default="ponchi-e diagram"}
 
 ---
 
-### #248 Sam Altman Skatepark Snapshot
+### #456 Sam Altman Skatepark Snapshot
 
 <img src="assets/gpt-image-2-x-discussions/sam-altman-skatepark-snapshot-1.jpg" alt="Sam Altman Skatepark Snapshot" width="360">
 
@@ -4341,12 +8108,12 @@ Create an explanatory slide ({argument name="format" default="ponchi-e diagram"}
 **Prompt:**
 
 ```text
-"Sam Altman on a skateboard at a skatepark with no people."
+Sam Altman on a skateboard at a skatepark with no people.
 ```
 
 ---
 
-### #249 Social Media Post 4 Panel Japanese Digital Ad Banner Grid
+### #457 Social Media Post 4 Panel Japanese Digital Ad Banner Grid
 
 <img src="assets/gpt-image-2-x-discussions/social-media-post-4-panel-japanese-digital-ad-banner-grid-1.jpg" alt="Social Media Post 4 Panel Japanese Digital Ad Banner Grid" width="540">
 
@@ -4363,7 +8130,7 @@ Create an explanatory slide ({argument name="format" default="ponchi-e diagram"}
 
 ---
 
-### #250 Surreal Koi Nebula Illustration
+### #458 Surreal Koi Nebula Illustration
 
 <img src="assets/gpt-image-2-x-discussions/surreal-koi-nebula-illustration-1.jpg" alt="Surreal Koi Nebula Illustration" width="360">
 
@@ -4380,7 +8147,7 @@ Create an explanatory slide ({argument name="format" default="ponchi-e diagram"}
 
 ---
 
-### #251 Urban Turn Back Street Portrait
+### #459 Urban Turn Back Street Portrait
 
 <img src="assets/gpt-image-2-x-discussions/urban-turn-back-street-portrait-1.jpg" alt="Urban Turn Back Street Portrait" width="360">
 
@@ -4397,7 +8164,7 @@ gpt-image-2 的复杂提示词准确性测试 大家可以对比看看图像是�
 
 ---
 
-### #252 Vr Headset Exploded View Poster
+### #460 Vr Headset Exploded View Poster
 
 <img src="assets/gpt-image-2-x-discussions/vr-headset-exploded-view-poster-1.jpg" alt="Vr Headset Exploded View Poster" width="360">
 
@@ -4414,7 +8181,7 @@ gpt-image-2 的复杂提示词准确性测试 大家可以对比看看图像是�
 
 ---
 
-### #253 Boston Spring 2026 City Poster
+### #461 Boston Spring 2026 City Poster
 
 <img src="assets/gpt-image-2-x-discussions/boston-spring-2026-city-poster-1.jpg" alt="Boston Spring 2026 City Poster" width="360">
 
@@ -4431,7 +8198,7 @@ A striking Spring 2026 city poster for Boston with an elegant celebratory mood a
 
 ---
 
-### #254 Chengdu Food Map Illustration
+### #462 Chengdu Food Map Illustration
 
 <img src="assets/gpt-image-2-x-discussions/chengdu-food-map-illustration-1.jpg" alt="Chengdu Food Map Illustration" width="540">
 
@@ -4448,7 +8215,7 @@ A striking Spring 2026 city poster for Boston with an elegant celebratory mood a
 
 ---
 
-### #255 Chinese Minimalist S Shaped Poster
+### #463 Chinese Minimalist S Shaped Poster
 
 <img src="assets/gpt-image-2-x-discussions/chinese-minimalist-s-shaped-poster-1.jpg" alt="Chinese Minimalist S Shaped Poster" width="360">
 
@@ -4465,7 +8232,7 @@ A striking Spring 2026 city poster for Boston with an elegant celebratory mood a
 
 ---
 
-### #256 Futuristic Mandala Illustration
+### #464 Futuristic Mandala Illustration
 
 | View 1 | View 2 |
 | --- | --- |
@@ -4484,7 +8251,7 @@ A striking Spring 2026 city poster for Boston with an elegant celebratory mood a
 
 ---
 
-### #257 Guangzhou Dream Return City Poster
+### #465 Guangzhou Dream Return City Poster
 
 | View 1 | View 2 |
 | --- | --- |
@@ -4503,7 +8270,7 @@ A striking Spring 2026 city poster for Boston with an elegant celebratory mood a
 
 ---
 
-### #258 Museum Style Hanfu Breakdown Infographic
+### #466 Museum Style Hanfu Breakdown Infographic
 
 <img src="assets/gpt-image-2-x-discussions/museum-style-hanfu-breakdown-infographic-1.jpg" alt="Museum Style Hanfu Breakdown Infographic" width="440">
 
@@ -4520,7 +8287,7 @@ A striking Spring 2026 city poster for Boston with an elegant celebratory mood a
 
 ---
 
-### #259 Qiongqi Eastern Aesthetics Poster
+### #467 Qiongqi Eastern Aesthetics Poster
 
 | View 1 | View 2 |
 | --- | --- |
@@ -4539,7 +8306,7 @@ A striking Spring 2026 city poster for Boston with an elegant celebratory mood a
 
 ---
 
-### #260 Song Dynasty Social Media Feed
+### #468 Song Dynasty Social Media Feed
 
 <img src="assets/gpt-image-2-x-discussions/song-dynasty-social-media-feed-1.jpg" alt="Song Dynasty Social Media Feed" width="240">
 
@@ -4556,7 +8323,7 @@ A striking Spring 2026 city poster for Boston with an elegant celebratory mood a
 
 ---
 
-### #261 Spring Guangzhou City Poster
+### #469 Spring Guangzhou City Poster
 
 <img src="assets/gpt-image-2-x-discussions/spring-guangzhou-city-poster-1.jpg" alt="Spring Guangzhou City Poster" width="360">
 
@@ -4573,7 +8340,7 @@ A striking Spring 2026 city poster for Boston with an elegant celebratory mood a
 
 ---
 
-### #262 Spring Guangzhou City Poster
+### #470 Spring Guangzhou City Poster
 
 <img src="assets/gpt-image-2-x-discussions/spring-guangzhou-city-poster-2045332620352119274-1.jpg" alt="Spring Guangzhou City Poster" width="360">
 
@@ -4585,12 +8352,12 @@ A striking Spring 2026 city poster for Boston with an elegant celebratory mood a
 **Prompt:**
 
 ```text
-gpt image 2生成城市宣传海报。 提示词： 一张充满新春喜庆氛围但不失高雅格调的 2026 城市宣传海报。 双重曝光，构图延续了S型的流动感； 在纯白的纹理背景右下角，一个身穿中国传统服饰的微缩人物正在挥舞着一条长长的红色丝绸舞带，这条红绸在空中舞动，不仅展现出丝绸的柔顺质感，更在向左上方飘动的过程中，奇幻地变形成了一条壮丽的山脉河流。 在这条“河流”中，叠加了一个有山有海河的广州城市手绘图，国潮，景色尽在眼底，壮阔雄伟，令人震撼。 广州的地标建筑(广州塔，珠江新城建筑群，珠江, 广州城里古建筑，游轮，白云山）。 云雾环绕，仙气缥缈，色彩丰富，结构复杂，细节丰富，但因为大面积的留白，画面依然显得清新脱俗，左下角排版着“SPRING 2026”和竖排的宣传语，整体寓意“千年商都，魅力广州”。 文字排版优美，大方，字迹清晰完整，尺寸9:16。
+gpt image 2生成城市宣传海报。 一张充满新春喜庆氛围但不失高雅格调的 2026 城市宣传海报。 双重曝光，构图延续了S型的流动感； 在纯白的纹理背景右下角，一个身穿中国传统服饰的微缩人物正在挥舞着一条长长的红色丝绸舞带，这条红绸在空中舞动，不仅展现出丝绸的柔顺质感，更在向左上方飘动的过程中，奇幻地变形成了一条壮丽的山脉河流。 在这条“河流”中，叠加了一个有山有海河的广州城市手绘图，国潮，景色尽在眼底，壮阔雄伟，令人震撼。 广州的地标建筑(广州塔，珠江新城建筑群，珠江, 广州城里古建筑，游轮，白云山）。 云雾环绕，仙气缥缈，色彩丰富，结构复杂，细节丰富，但因为大面积的留白，画面依然显得清新脱俗，左下角排版着“SPRING 2026”和竖排的宣传语，整体寓意“千年商都，魅力广州”。 文字排版优美，大方，字迹清晰完整，尺寸9:16。
 ```
 
 ---
 
-### #263 35Mm Flash Editorial Portrait
+### #471 35Mm Flash Editorial Portrait
 
 <img src="assets/gpt-image-2-x-discussions/35mm-flash-editorial-portrait-1.jpg" alt="35Mm Flash Editorial Portrait" width="360">
 
@@ -4607,7 +8374,7 @@ gpt image 2生成城市宣传海报。 提示词： 一张充满新春喜庆氛�
 
 ---
 
-### #264 916 Cosplayer Portrait Screenshot
+### #472 916 Cosplayer Portrait Screenshot
 
 | View 1 | View 2 |
 | --- | --- |
@@ -4626,7 +8393,7 @@ gpt image 2生成城市宣传海报。 提示词： 一张充满新春喜庆氛�
 
 ---
 
-### #265 Cinematic Minimal Portrait
+### #473 Cinematic Minimal Portrait
 
 <img src="assets/gpt-image-2-x-discussions/cinematic-minimal-portrait-1.jpg" alt="Cinematic Minimal Portrait" width="360">
 
@@ -4643,7 +8410,7 @@ gpt image 2生成城市宣传海报。 提示词： 一张充满新春喜庆氛�
 
 ---
 
-### #266 Convenience Store Neon Portrait
+### #474 Convenience Store Neon Portrait
 
 <img src="assets/gpt-image-2-x-discussions/convenience-store-neon-portrait-1.jpg" alt="Convenience Store Neon Portrait" width="360">
 
@@ -4660,7 +8427,7 @@ gpt image 2生成城市宣传海报。 提示词： 一张充满新春喜庆氛�
 
 ---
 
-### #267 Creative Calligraphy Zong You Ji Feng Qi
+### #475 Creative Calligraphy Zong You Ji Feng Qi
 
 | View 1 | View 2 |
 | --- | --- |
@@ -4679,7 +8446,7 @@ gpt image 2生成城市宣传海报。 提示词： 一张充满新春喜庆氛�
 
 ---
 
-### #268 Doodle Sketch Ai Builder
+### #476 Doodle Sketch Ai Builder
 
 <img src="assets/gpt-image-2-x-discussions/doodle-sketch-ai-builder-1.jpg" alt="Doodle Sketch Ai Builder" width="620">
 
@@ -4696,7 +8463,7 @@ gpt image 2生成城市宣传海报。 提示词： 一张充满新春喜庆氛�
 
 ---
 
-### #269 Douyin Tiktok Convenience Store Portrait
+### #477 Douyin Tiktok Convenience Store Portrait
 
 <img src="assets/gpt-image-2-x-discussions/douyin-tiktok-convenience-store-portrait-1.jpg" alt="Douyin Tiktok Convenience Store Portrait" width="620">
 
@@ -4713,7 +8480,7 @@ A 22-year-old East Asian girl, round youthful face, large bright doe eyes with n
 
 ---
 
-### #270 Japanese Onsen Ryokan Portrait
+### #478 Japanese Onsen Ryokan Portrait
 
 <img src="assets/gpt-image-2-x-discussions/japanese-onsen-ryokan-portrait-1.jpg" alt="Japanese Onsen Ryokan Portrait" width="360">
 
@@ -4730,7 +8497,7 @@ A 22-year-old East Asian girl, round youthful face, large bright doe eyes with n
 
 ---
 
-### #271 Mirror Selfie Bedroom Portrait
+### #479 Mirror Selfie Bedroom Portrait
 
 <img src="assets/gpt-image-2-x-discussions/mirror-selfie-bedroom-portrait-1.jpg" alt="Mirror Selfie Bedroom Portrait" width="440">
 
@@ -4747,7 +8514,7 @@ A stunning 18-year-old Chinese girl with a youthful, pure face and realistic ski
 
 ---
 
-### #272 Modern Saas Homepage Design Boards
+### #480 Modern Saas Homepage Design Boards
 
 | View 1 | View 2 | View 3 |
 | --- | --- | --- |
@@ -4766,7 +8533,7 @@ modern SaaS website homepage, figma style, clean navigation bar, hero section wi
 
 ---
 
-### #273 Mona Lisa Drinking Cola Oil Painting
+### #481 Mona Lisa Drinking Cola Oil Painting
 
 <img src="assets/gpt-image-2-x-discussions/mona-lisa-drinking-cola-oil-painting-1.jpg" alt="Mona Lisa Drinking Cola Oil Painting" width="440">
 
@@ -4783,7 +8550,7 @@ modern SaaS website homepage, figma style, clean navigation bar, hero section wi
 
 ---
 
-### #274 Product Marketing Dark Mode Marketing Case Study Ui
+### #482 Product Marketing Dark Mode Marketing Case Study Ui
 
 <img src="assets/gpt-image-2-x-discussions/product-marketing-dark-mode-marketing-case-study-ui-1.jpg" alt="Product Marketing Dark Mode Marketing Case Study Ui" width="360">
 
@@ -4800,7 +8567,7 @@ modern SaaS website homepage, figma style, clean navigation bar, hero section wi
 
 ---
 
-### #275 Super Famicom Retro Poster
+### #483 Super Famicom Retro Poster
 
 <img src="assets/gpt-image-2-x-discussions/super-famicom-retro-poster-1.jpg" alt="Super Famicom Retro Poster" width="620">
 
@@ -4817,7 +8584,7 @@ modern SaaS website homepage, figma style, clean navigation bar, hero section wi
 
 ---
 
-### #276 Uesugi Kenshin Japanese X Profile Page
+### #484 Uesugi Kenshin Japanese X Profile Page
 
 <img src="assets/gpt-image-2-x-discussions/uesugi-kenshin-japanese-x-profile-page-1.jpg" alt="Uesugi Kenshin Japanese X Profile Page" width="540">
 
@@ -4834,7 +8601,7 @@ modern SaaS website homepage, figma style, clean navigation bar, hero section wi
 
 ---
 
-### #277 Analog 35Mm Police Fashion Portrait
+### #485 Analog 35Mm Police Fashion Portrait
 
 <img src="assets/gpt-image-2-x-discussions/analog-35mm-police-fashion-portrait-1.jpg" alt="Analog 35Mm Police Fashion Portrait" width="440">
 
@@ -4851,7 +8618,7 @@ Analog 35mm film photography, high-fashion editorial portrait with intense on-ca
 
 ---
 
-### #278 Capless Perfume Bottle
+### #486 Capless Perfume Bottle
 
 <img src="assets/gpt-image-2-x-discussions/capless-perfume-bottle-1.jpg" alt="Capless Perfume Bottle" width="540">
 
@@ -4868,7 +8635,7 @@ PHASE 1 — FORM: A solid [MATERIAL] glass teardrop, no cap, no nozzle, no visib
 
 ---
 
-### #279 Crownless Watch Sealed Case
+### #487 Crownless Watch Sealed Case
 
 <img src="assets/gpt-image-2-x-discussions/crownless-watch-sealed-case-1.jpg" alt="Crownless Watch Sealed Case" width="540">
 
@@ -4885,7 +8652,7 @@ PHASE 1 — FORM: A [WATCH STYLE] with a perfectly smooth sealed case — no cro
 
 ---
 
-### #280 Eclipse Android Spaceship Character Sheet
+### #488 Eclipse Android Spaceship Character Sheet
 
 <img src="assets/gpt-image-2-x-discussions/eclipse-android-spaceship-character-sheet-1.jpg" alt="Eclipse Android Spaceship Character Sheet" width="440">
 
@@ -4902,7 +8669,7 @@ PHASE 1 — FORM: A [WATCH STYLE] with a perfectly smooth sealed case — no cro
 
 ---
 
-### #281 Gorilla Knowledge Worker Movie Poster
+### #489 Gorilla Knowledge Worker Movie Poster
 
 <img src="assets/gpt-image-2-x-discussions/gorilla-knowledge-worker-movie-poster-1.jpg" alt="Gorilla Knowledge Worker Movie Poster" width="440">
 
@@ -4919,7 +8686,7 @@ PHASE 1 — FORM: A [WATCH STYLE] with a perfectly smooth sealed case — no cro
 
 ---
 
-### #282 King Taejo Yi Seong Gye X Page
+### #490 King Taejo Yi Seong Gye X Page
 
 <img src="assets/gpt-image-2-x-discussions/king-taejo-yi-seong-gye-x-page-1.jpg" alt="King Taejo Yi Seong Gye X Page" width="360">
 
@@ -4936,7 +8703,7 @@ PHASE 1 — FORM: A [WATCH STYLE] with a perfectly smooth sealed case — no cro
 
 ---
 
-### #283 Luxury Glam Beauty Portrait
+### #491 Luxury Glam Beauty Portrait
 
 | View 1 | View 2 |
 | --- | --- |
@@ -4950,12 +8717,12 @@ PHASE 1 — FORM: A [WATCH STYLE] with a perfectly smooth sealed case — no cro
 **Prompt:**
 
 ```text
-Midjourney 8.1 vs GPT Image 2 Hard to say which image is objectively better here, but personally, the one from GPT Image 2 speaks to me more. It just feels more natural. Prompt in comments
+in comments
 ```
 
 ---
 
-### #284 Oda Nobunaga X Post Page
+### #492 Oda Nobunaga X Post Page
 
 <img src="assets/gpt-image-2-x-discussions/oda-nobunaga-x-post-page-1.jpg" alt="Oda Nobunaga X Post Page" width="540">
 
@@ -4972,7 +8739,7 @@ Midjourney 8.1 vs GPT Image 2 Hard to say which image is objectively better here
 
 ---
 
-### #285 Open Notebook Black Ballpoint Notes
+### #493 Open Notebook Black Ballpoint Notes
 
 <img src="assets/gpt-image-2-x-discussions/open-notebook-black-ballpoint-notes-1.jpg" alt="Open Notebook Black Ballpoint Notes" width="540">
 
@@ -4989,7 +8756,7 @@ Amateur photo of an open notebook lying flat, filled with handwritten notes in b
 
 ---
 
-### #286 Product Marketing 18 Panel Mascot Brand Identity Document
+### #494 Product Marketing 18 Panel Mascot Brand Identity Document
 
 <img src="assets/gpt-image-2-x-discussions/product-marketing-18-panel-mascot-brand-identity-document-1.jpg" alt="Product Marketing 18 Panel Mascot Brand Identity Document" width="360">
 
@@ -5006,7 +8773,7 @@ Amateur photo of an open notebook lying flat, filled with handwritten notes in b
 
 ---
 
-### #287 Ryoma Future Of Japan X Post Page
+### #495 Ryoma Future Of Japan X Post Page
 
 <img src="assets/gpt-image-2-x-discussions/ryoma-future-of-japan-x-post-page-1.jpg" alt="Ryoma Future Of Japan X Post Page" width="360">
 
@@ -5023,7 +8790,7 @@ Amateur photo of an open notebook lying flat, filled with handwritten notes in b
 
 ---
 
-### #288 Seamless Jacket Flatlay
+### #496 Seamless Jacket Flatlay
 
 <img src="assets/gpt-image-2-x-discussions/seamless-jacket-flatlay-1.jpg" alt="Seamless Jacket Flatlay" width="540">
 
@@ -5040,7 +8807,7 @@ PHASE 1 — FORM: A [GARMENT TYPE] with no visible zip, buttons, or fastening of
 
 ---
 
-### #289 Seamless Wallet Single Piece
+### #497 Seamless Wallet Single Piece
 
 <img src="assets/gpt-image-2-x-discussions/seamless-wallet-single-piece-1.jpg" alt="Seamless Wallet Single Piece" width="540">
 
@@ -5057,7 +8824,7 @@ PHASE 1 — FORM: A [MATERIAL] wallet — no visible stitching, clasp, or openin
 
 ---
 
-### #290 Tim Cook Apple Park Keynote
+### #498 Tim Cook Apple Park Keynote
 
 <img src="assets/gpt-image-2-x-discussions/tim-cook-apple-park-keynote-1.jpg" alt="Tim Cook Apple Park Keynote" width="540">
 
@@ -5074,7 +8841,7 @@ Amateur iPhone photo at Apple Park during the iPhone 20 keynote, Tim Cook presen
 
 ---
 
-### #291 White Studio Tennis Editorial Portrait
+### #499 White Studio Tennis Editorial Portrait
 
 <img src="assets/gpt-image-2-x-discussions/white-studio-tennis-editorial-portrait-1.jpg" alt="White Studio Tennis Editorial Portrait" width="360">
 
@@ -5091,7 +8858,7 @@ Professional studio fashion photography, ultra-clean high-end digital editorial 
 
 ---
 
-### #292 Amalfi Coast Vintage Travel Poster
+### #500 Amalfi Coast Vintage Travel Poster
 
 <img src="assets/gpt-image-2-x-discussions/amalfi-coast-vintage-travel-poster-1.jpg" alt="Amalfi Coast Vintage Travel Poster" width="360">
 
@@ -5108,7 +8875,7 @@ Modern pencil illustration of Vintage travel poster illustration of the Amalfi C
 
 ---
 
-### #293 Anime Rival Girls
+### #501 Anime Rival Girls
 
 <img src="assets/gpt-image-2-x-discussions/anime-rival-girls-1.jpg" alt="Anime Rival Girls" width="620">
 
@@ -5125,7 +8892,7 @@ Modern pencil illustration of Vintage travel poster illustration of the Amalfi C
 
 ---
 
-### #294 Lego Poster Every Us President By Year
+### #502 Lego Poster Every Us President By Year
 
 <img src="assets/gpt-image-2-x-discussions/lego-poster-every-us-president-by-year-1.jpg" alt="Lego Poster Every Us President By Year" width="360">
 
@@ -5142,7 +8909,7 @@ Lego poster showing every president of the USA by year.
 
 ---
 
-### #295 Refracted Sans Crystal Typeface
+### #503 Refracted Sans Crystal Typeface
 
 <img src="assets/gpt-image-2-x-discussions/refracted-sans-crystal-typeface-1.jpg" alt="Refracted Sans Crystal Typeface" width="540">
 
@@ -5159,7 +8926,7 @@ PHASE 1 — LETTERFORM: Render [LETTER] as a faceted crystal prism, [THICKNESS]m
 
 ---
 
-### #296 Scrambled Rubiks Cube Mirror Reflection
+### #504 Scrambled Rubiks Cube Mirror Reflection
 
 <img src="assets/gpt-image-2-x-discussions/scrambled-rubiks-cube-mirror-reflection-1.jpg" alt="Scrambled Rubiks Cube Mirror Reflection" width="540">
 
@@ -5176,7 +8943,7 @@ A validly scrambled Rubik's cube placed by a mirror, clearly showing its mirror 
 
 ---
 
-### #297 Snapshot From Actual Anime
+### #505 Snapshot From Actual Anime
 
 <img src="assets/gpt-image-2-x-discussions/snapshot-from-actual-anime-1.jpg" alt="Snapshot From Actual Anime" width="540">
 
@@ -5193,7 +8960,7 @@ Show me the attached image as a snapshot from an actual anime
 
 ---
 
-### #298 Average Engineers Screen
+### #506 Average Engineers Screen
 
 | View 1 | View 2 | View 3 |
 | --- | --- | --- |
@@ -5212,7 +8979,7 @@ average engineer's screen
 
 ---
 
-### #299 Pov Biker Stanford Campus
+### #507 Pov Biker Stanford Campus
 
 | View 1 | View 2 | View 3 |
 | --- | --- | --- |
@@ -5231,7 +8998,7 @@ POV from a biker riding around the Stanford campus
 
 ---
 
-### #300 A16Z Podcast Youtube Screengrab
+### #508 A16Z Podcast Youtube Screengrab
 
 | View 1 | View 2 | View 3 |
 | --- | --- | --- |
@@ -5250,7 +9017,7 @@ screen grab of a16z podcast on YouTube
 
 ---
 
-### #301 Handwritten Medical Notes Notebook
+### #509 Handwritten Medical Notes Notebook
 
 | View 1 | View 2 | View 3 |
 | --- | --- | --- |
@@ -5269,7 +9036,7 @@ A top-down, photorealistic close-up shot of a single page in a spiral-bound note
 
 ---
 
-### #302 Handwritten Notebook Notes
+### #510 Handwritten Notebook Notes
 
 | View 1 | View 2 |
 | --- | --- |
@@ -5288,7 +9055,7 @@ A realistic photo of an open dotted notebook lying flat, filled with dense handw
 
 ---
 
-### #303 Ikea Storefront At Twilight
+### #511 Ikea Storefront At Twilight
 
 | View 1 | View 2 | View 3 |
 | --- | --- | --- |
@@ -5307,7 +9074,7 @@ A high-resolution, photorealistic photograph taken at twilight (blue hour) of an
 
 ---
 
-### #304 Yahoo Homepage Screenshot
+### #512 Yahoo Homepage Screenshot
 
 <img src="assets/gpt-image-2-x-discussions/yahoo-homepage-screenshot-1.jpg" alt="Yahoo Homepage Screenshot" width="620">
 
@@ -5324,7 +9091,7 @@ Screenshot of the Yahoo homepage.
 
 ---
 
-### #305 Gta 6 Ingame Footage Monitor Shot
+### #513 Gta 6 Ingame Footage Monitor Shot
 
 | View 1 | View 2 |
 | --- | --- |
@@ -5343,7 +9110,7 @@ GTA 6 in-game footage, very detailed, very realistic. Close-up shot taken from a
 
 ---
 
-### #306 Raw Iphone Subway Hugging Couple
+### #514 Raw Iphone Subway Hugging Couple
 
 | View 1 | View 2 |
 | --- | --- |
@@ -5362,7 +9129,7 @@ Create a completely RAW quality, unprocessed, unedited image with full iPhone ca
 
 ---
 
-### #307 Ea Fc 26 Icon Neymar Pack
+### #515 Ea Fc 26 Icon Neymar Pack
 
 | View 1 | View 2 |
 | --- | --- |
@@ -5381,7 +9148,7 @@ EA FC 26 Icon Neymar pack. NO ps plus. Rating: 96. LW. NEYMAR JR. PAC 94 SHO 91 
 
 ---
 
-### #308 Jesus In Modern World
+### #516 Jesus In Modern World
 
 | View 1 | View 2 | View 3 |
 | --- | --- | --- |
@@ -5400,7 +9167,7 @@ Jesus in modern world
 
 ---
 
-### #309 Ccd Finger Gun Korean Idol Portrait
+### #517 Ccd Finger Gun Korean Idol Portrait
 
 <img src="assets/gpt-image-2-x-discussions/ccd-finger-gun-korean-idol-portrait-1.jpg" alt="Ccd Finger Gun Korean Idol Portrait" width="360">
 
@@ -5417,7 +9184,7 @@ CCD compact camera direct on-camera flash, full-body portrait, eye-level straigh
 
 ---
 
-### #310 F1 Ferrari Progression Infographic
+### #518 F1 Ferrari Progression Infographic
 
 <img src="assets/gpt-image-2-x-discussions/f1-ferrari-progression-infographic-1.jpg" alt="F1 Ferrari Progression Infographic" width="620">
 
@@ -5434,7 +9201,7 @@ Infographic which shows the progression of F1 Ferrari cars from old to latest ne
 
 ---
 
-### #311 Zelda Totk Link E531 Train
+### #519 Zelda Totk Link E531 Train
 
 <img src="assets/gpt-image-2-x-discussions/zelda-totk-link-e531-train-1.jpg" alt="Zelda Totk Link E531 Train" width="620">
 
@@ -5451,7 +9218,7 @@ In the game Zelda totk link is in a e531 series train made by him
 
 ---
 
-### #312 Gothic Twin Tail Lisa Comic Page
+### #520 Gothic Twin Tail Lisa Comic Page
 
 <img src="assets/gpt-image-2-x-discussions/gothic-twin-tail-lisa-comic-page-1.jpg" alt="Gothic Twin Tail Lisa Comic Page" width="360">
 
@@ -5468,7 +9235,7 @@ In the game Zelda totk link is in a e531 series train made by him
 
 ---
 
-### #313 Young Woman Taking Selfie With Sam Altman
+### #521 Young Woman Taking Selfie With Sam Altman
 
 <img src="assets/gpt-image-2-x-arena-likely/young-woman-taking-selfie-with-sam-altman-1.jpg" alt="Young Woman Taking Selfie With Sam Altman" width="440">
 
@@ -5485,7 +9252,7 @@ young woman taking selfie with Sam Altman
 
 ---
 
-### #314 Fully Labeled Human Cell
+### #522 Fully Labeled Human Cell
 
 | View 1 | View 2 |
 | --- | --- |
@@ -5504,7 +9271,7 @@ Create a fully labeled diagram of a human cell with at least 10 labeled elements
 
 ---
 
-### #315 Front Page Of A Newspaper
+### #523 Front Page Of A Newspaper
 
 <img src="assets/gpt-image-2-x-discussions/front-page-of-a-newspaper-1.jpg" alt="Front Page Of A Newspaper" width="360">
 
@@ -5517,183 +9284,6 @@ Create a fully labeled diagram of a human cell with at least 10 labeled elements
 
 ```text
 Generate an image of the front page of a newspaper for today that includes today's top news headlines.
-```
-
----
-
-### #316 Anti Gravity Gymnastics Myth
-
-<img src="assets/gpt-image-2-x-discussions/anti-gravity-gymnastics-myth-1.webp" alt="Anti Gravity Gymnastics Myth" width="440">
-
-- **Author:** [GPTIMG2 AI](https://x.com/gptimg2-ai)
-- **Source:** [X](local-user-reference)
-- **Published:** April 27, 2026
-- **Languages:** zh, en
-
-**Prompt:**
-
-```text
-以我的人像参考为蓝本，创作一张收藏级史诗叙事风关于一位身形紧凑有力、动作轻盈、具有反重力气质的体操冠军的海报，不要做成常规奖牌肖像。以超大尺寸的脸部侧影剪影作为外轮廓，线条紧凑、有力量、优雅，并呈现反重力感。剪影内部，自然融合构建一位改变难度与回归意义的运动员世界观：漂浮在黑暗中的平衡木、像星尘一样的镁粉、体操馆聚光灯、不可能旋转中的身体剪影、跳马助跑线、手写训练笔记、奖牌如柔和倒影、一段助跑前的安静呼吸、展示旋转与落地的抽象几何，以及午夜后空无一人的训练馆。加入象征参考图中人物真实故事的细节：以她命名的动作、无人能及的难度、回归勇气、心理健康坦诚、暂停的权利，以及一种重力不得不与她协商的画面感。剪影内部世界必须无缝融入脸部轮廓，不要粘贴奥运图像。整体构图采用高级剪影叙事融合风格，营造双重曝光、电影级体育史诗、油画肌理、梦幻水彩雾感、柔和大气透视、纸张颗粒、干刷笔触边缘、神圣聚光、留白墨色缝隙和大面积极简留白。配色方案：镁粉白、深靛蓝、球馆金、哑红、冷银、柔黑。整体基调：力量、亲密、不可能、勇敢、优雅、神圣。如需添加文字，仅使用英文。主标题建议：GRAVITY HAD TO NEGOTIATE。副标题：The Quiet Before Flight。字体选用极简优雅衬线体或现代无衬线字体，遵循电影级排版逻辑。避雷要求：禁止出现奥运 logo、协会 logo、赞助商标识、错误文字、多余人像、畸形身体、廉价闪光特效、杂乱球馆背景、消费痛苦式戏剧化。
-```
-
----
-### #317 Discipline And Legend
-
-<img src="assets/gpt-image-2-x-discussions/discipline-and-legend-1.webp" alt="Discipline And Legend" width="440">
-
-- **Author:** [GPTIMG2 AI](https://x.com/gptimg2-ai)
-- **Source:** [X](local-user-reference)
-- **Published:** April 27, 2026
-- **Languages:** zh, en
-
-**Prompt:**
-
-```text
-以我的人像参考为蓝本，创作一张收藏级史诗叙事风关于一位轮廓锐利、雕塑感强、自律气质明显的葡萄牙足球传奇的海报，不要做成普通足球明星宣传图。以超大尺寸的脸部侧影剪影作为外轮廓，线条锐利、雕塑感强、骄傲，并且极具辨识度。剪影内部，自然融合构建 参考图中人物的完整传奇世界观：马德拉岛面向大西洋的悬崖、少年在粗糙场地上训练、离开故乡的远航意象、里斯本训练场阴影、雨夜曼彻斯特灯光、马德里式纯白球场光线但不出现任何 logo、都灵石质建筑作为职业章节、职业后期边疆感的沙漠夜色、不可思议高度的头球滞空、弧线任意球轨迹、钉鞋压进湿草的痕迹、掌声化作海浪、五个金色球体作为抽象成就符号，以及一条由自律、执念、身体雕刻、宿敌关系和不断重塑构成的长路。隐藏一些代表他公众形象的小细节：高高跃起的剪影、非直接复制的庆祝动作氛围、永不熄灯的训练室、全球职业生涯像机场跑道一样延伸，以及追求完美背后的孤独代价。剪影内部世界必须与脸部轮廓自然融合，不要硬边拼贴。整体构图采用高级剪影叙事融合风格，营造双重曝光、电影级英雄海报设计、诗意氛围、油画肌理、梦幻水彩插画、古典雕塑光影、柔和透视、纸张颗粒、干刷笔触边缘、留白墨色缝隙和大面积克制留白。配色方案：大西洋深蓝、雕塑白、冠军金、深红、夜赛黑、暖沙金。整体基调：执念、野心、自律、孤独、华丽、传奇。如需添加文字，仅使用英文。主标题建议：MADE BY OBSESSION。副标题：A Life Scored In Gold。字体选用极简优雅衬线体或现代无衬线字体，遵循电影级排版逻辑。避雷要求：禁止出现俱乐部 logo、国家队 logo、赞助商标识、错误球衣文字、廉价健身海报感、夸张肌肉、多余人像、畸形手部、杂乱拼贴、低质特效。
-```
-
----
-### #318 Esports Dynasty
-
-<img src="assets/gpt-image-2-x-discussions/esports-dynasty-1.webp" alt="Esports Dynasty" width="440">
-
-- **Author:** [GPTIMG2 AI](https://x.com/gptimg2-ai)
-- **Source:** [X](local-user-reference)
-- **Published:** April 27, 2026
-- **Languages:** zh, en
-
-**Prompt:**
-
-```text
-以我的人像参考为蓝本，创作一张收藏级史诗叙事风关于一位神情冷静、克制、像战略家一样专注的韩国电竞王者的海报，不要做成普通电竞选手平面图。以超大尺寸的脸部侧影剪影作为外轮廓，线条冷静、精准、战略感强，并带有安静的王者气质。剪影内部，自然融合构建 参考图中的人物 的电竞王朝世界观：首尔夜色、玻璃高楼上的霓虹倒影、由显示器照亮的安静训练室、发光键盘、鼠标移动轨迹、没有官方标识的世界赛级巨型舞台、红金交错的舞台光、抽象几何化的中路线战场、像钟表一样推进的兵线节奏、技能轨迹、远处发光的奖杯剪影、队友化作细小阴影碎片、观众席变成星海、深夜 VOD 复盘笔记、所有人离开后仍亮着的台灯，以及十多年一直站在时代中心的压力。加入象征参考图中人物真实背景的细节：不直接画怪物而通过氛围表达“不可杀的魔王”神话、克制表情、对中路的控制、反复夺冠、回归压力和精通带来的孤独。剪影内部世界必须融入脸部轮廓，不要粘贴游戏截图。整体构图采用高级剪影叙事融合风格，营造双重曝光、电影级赛博诗意海报、油画肌理、水彩雾感、纸张颗粒、屏幕噪点质感、干刷笔触边缘、玻璃反射、大面积黑色留白和克制高级排版。配色方案：深黑、冷白、王朝红、冠军金、电子蓝、玻璃灰。整体基调：沉默、专注、统治力、神圣、孤独、东方赛博感。如需添加文字，仅使用英文。主标题建议：THE MID LANE NEVER FORGOT。副标题：A Kingdom Built In Silence。字体选用极简优雅衬线体或现代无衬线字体，遵循电影级排版逻辑。避雷要求：禁止出现战队 logo、游戏 logo、赛事 logo、赞助商标识、复制游戏 UI、可读的虚假 UI 文字、多余人像、畸形手部、廉价赛博模板、杂乱拼贴。
-```
-
----
-### #319 Gpu Era Architect
-
-<img src="assets/gpt-image-2-x-discussions/gpu-era-architect-1.webp" alt="Gpu Era Architect" width="440">
-
-- **Author:** [GPTIMG2 AI](https://x.com/gptimg2-ai)
-- **Source:** [X](local-user-reference)
-- **Published:** April 27, 2026
-- **Languages:** zh, en
-
-**Prompt:**
-
-```text
-以我的人像参考为蓝本，创作一张收藏级史诗叙事风关于一位沉稳、精准、架构师气质鲜明的 AI 硬件时代领导者的海报，不要做成发布会截图。以超大尺寸的脸部侧影剪影作为外轮廓，线条精准、沉稳、像架构师一样，并具备高级辨识度。剪影内部，自然融合构建加速计算时代的完整世界观：不带品牌标识的发光 GPU 板、数据中心通道、绿色电路光、硅晶圆、服务器机架、供应链货轮、AI 模型图谱、发布会舞台光束、抽象黑色皮革质感、工厂规模的计算、由无形推理能力点亮的城市，以及数据流化作建筑光线。加入象征真实公众叙事的细节：CUDA 时代、AI 基础设施热潮、GPU 稀缺、数据中心规模、开发者生态、皮衣发布会神话，以及现代 AI 运行在隐藏物理机器之上的感觉。剪影内部世界必须自然融入脸部轮廓，不要像电路板拼贴。整体构图采用高级剪影叙事融合风格，营造双重曝光、电影级基础设施海报设计、油画肌理、梦幻水彩雾感、纸张颗粒、干刷笔触边缘、深色负空间、锋利祖母绿高光、柔和大气透视和留白墨色缝隙。配色方案：祖母绿、石墨黑、硅银、珍珠白、服务器蓝、暖金。整体基调：架构感、精准、强大、基础设施化、决断、高级。如需添加文字，仅使用英文。主标题建议：THE AGE RAN ON SILICON。副标题：Compute Became Destiny。字体选用极简优雅衬线体或现代无衬线字体，遵循电影级排版逻辑。避雷要求：禁止出现公司 logo、产品名称、股票图表、虚假声明、多余人像、畸形手部、通用机器人图像、杂乱电路板背景、廉价科技发布会设计。
-```
-
----
-### #320 K Pop Cool Elegance
-
-<img src="assets/gpt-image-2-x-discussions/k-pop-cool-elegance-1.webp" alt="K Pop Cool Elegance" width="440">
-
-- **Author:** [GPTIMG2 AI](https://x.com/gptimg2-ai)
-- **Source:** [X](local-user-reference)
-- **Published:** April 27, 2026
-- **Languages:** zh, en
-
-**Prompt:**
-
-```text
-以我的人像参考为蓝本，创作一张收藏级史诗叙事风关于一位冷感优雅、时尚编辑气质强、舞台存在感克制的韩国流行歌手的海报，不要做成普通 K-pop 时尚拼贴。以超大尺寸的脸部侧影剪影作为外轮廓，线条精致、冷感、有磁性、偏高级时装编辑风，并高度可辨识。剪影内部，自然融合构建一位现代韩国流行与时尚 icon 的世界观：首尔傍晚街道、柔和摄影棚光、没有品牌 logo 的高级面料纹理、麦克风剪影、相机闪光尘埃、黑色丝绸、珍珠高光、编舞线条、钢琴房阴影、私密城市记忆、像秀场一样延伸的走廊，以及公共华丽与私人克制之间的反差。加入象征参考图中人物真实故事的细节：偶像训练纪律、solo 身份、时尚世界引力、冷感克制、舞台存在感，以及在巨大 spotlight 内仍显得私密的声音。剪影内部世界必须自然流入脸部轮廓，不要像明星 moodboard。整体构图采用高级剪影叙事融合风格，营造双重曝光、电影级时尚编辑氛围、油画肌理、梦幻水彩雾感、克制光泽、纸张颗粒、干刷笔触边缘、柔和过渡、留白墨色缝隙和大面积高级留白。配色方案：深黑、珍珠白、雾玫瑰、香槟金、烟灰、冷蓝。整体基调：安静、昂贵感、锋利、受控、优雅、现代。如需添加文字，仅使用英文。主标题建议：SOFT LIGHT, SHARP SILENCE。副标题：A City Learned Her Rhythm。字体选用极简优雅衬线体或现代无衬线字体，遵循电影级排版逻辑。避雷要求：禁止出现团体 logo、品牌 logo、官方服装、复制 MV 画面、多余人像、畸形手部、错误文字、杂乱拼贴、低质粉丝修图感。
-```
-
----
-### #321 Marathon Sub Two History
-
-<img src="assets/gpt-image-2-x-discussions/marathon-sub-two-history-1.webp" alt="Marathon Sub Two History" width="440">
-
-- **Author:** [GPTIMG2 AI](https://x.com/gptimg2-ai)
-- **Source:** [X](local-user-reference)
-- **Published:** April 27, 2026
-- **Languages:** zh, en
-
-**Prompt:**
-
-```text
-以我的人像参考为蓝本，创作一张收藏级史诗叙事风关于一位身形瘦削、表情坚毅、来自东非高原的历史级马拉松跑者的海报，主题聚焦正式比赛马拉松破二的历史瞬间。以超大尺寸的脸部侧影剪影作为外轮廓，线条安静、瘦削、坚韧，像被耐力雕刻出来。剪影内部，自然融合构建他在伦敦马拉松创造历史的完整世界观：潮湿的伦敦清晨街道、泰晤士河雾气、远处发光的 The Mall 终点、像发光记忆丝线一样贯穿画面的 42.195 公里路线、消散在雾里的分段计时标记、肯尼亚红土训练道路、高原破晓、日出前漫长孤独的训练、跑鞋击打雨水的瞬间、身后被历史模糊化的第二名选手、观众化作白色声浪，以及以极简神圣时间戳形式出现的 1:59:30。加入象征不可能屏障被打破的细节：裂开的两小时钟面、冷空气中的呼吸、终点带化作地平线、金色晨光进入城市，人类极限在那一刻发生位移。剪影内部场景必须诗意且无缝，拒绝体育广告式拼贴。整体构图采用高级剪影叙事融合风格，营造双重曝光、电影级体育史纪录片氛围、油画肌理、梦幻水彩雾感、柔和大气透视、纸张颗粒、干刷笔触边缘、留白墨色缝隙和大面积极简留白。配色方案：伦敦雾灰、黎明金、肯尼亚红土、墨黑、珍珠白、冷青蓝。整体基调：神圣、历史性、安静、不可能、人类感、史诗感。如需添加文字，仅使用英文。主标题建议：THE FIRST MAN UNDER TWO。副标题：London, 1:59:30。字体选用极简优雅衬线体或现代无衬线字体，遵循克制的电影级排版逻辑。避雷要求：禁止出现赛事 logo、赞助商标识、错误国旗、错误成绩、廉价速度线、多余人像、畸形肢体、拥挤的马拉松广告构图、低质感海报排版。
-```
-
----
-### #322 New Era Womens Basketball
-
-<img src="assets/gpt-image-2-x-discussions/new-era-womens-basketball-1.webp" alt="New Era Womens Basketball" width="440">
-
-- **Author:** [GPTIMG2 AI](https://x.com/gptimg2-ai)
-- **Source:** [X](local-user-reference)
-- **Published:** April 27, 2026
-- **Languages:** zh, en
-
-**Prompt:**
-
-```text
-以我的人像参考为蓝本，创作一张收藏级史诗叙事风关于一位年轻、专注、投射感强、带有新时代女子篮球气质的后卫的海报，不要做成普通篮球宣传图。以超大尺寸的脸部侧影剪影作为外轮廓，线条专注、带电、年轻、精准。剪影内部，自然融合构建一位改变女子篮球关注度的球员世界观：不出现 logo 的 Iowa 大学校园球馆氛围、像地平线一样发光的超远三分弧线、篮球从手中飞出并来自不可思议的距离、满座球馆、客场爆满、反射灯光的木地板、闪光灯、作为抽象纹理的报纸碎片、场边注视她的年轻女孩、转向新星的电视摄像机，以及职业舞台灯光像新章节一样打开。加入象征参考图中人物真实故事的细节：超远投射、得分纪录讨论、从大学到职业的过渡、巨大关注带来的压力，以及一项运动突然发现自己拥有更大房间的瞬间。剪影内部世界必须自然融入脸部轮廓，不要堆砌标题。整体构图采用高级剪影叙事融合风格，营造双重曝光、电影级新时代体育海报、水彩光感、油画肌理、纸张颗粒、干刷笔触边缘、柔和大气透视、留白墨色缝隙和大胆留白。配色方案：电光橙、午夜海军蓝、象牙白、球馆金、球场木棕、冷银。整体基调：带电、颠覆、年轻、自信、干净、上升。如需添加文字，仅使用英文。主标题建议：THE RANGE CHANGED THE ROOM。副标题：A New Crowd Found The Game。字体选用极简优雅衬线体或现代无衬线字体，遵循克制电影级排版逻辑。避雷要求：禁止出现联赛 logo、球队 logo、赞助商标识、错误球衣文字、多余人像、畸形手部、小报式设计、虚假标题、嘈杂粉丝拼贴。
-```
-
----
-### #323 New Generation Tennis
-
-<img src="assets/gpt-image-2-x-discussions/new-generation-tennis-1.webp" alt="New Generation Tennis" width="440">
-
-- **Author:** [GPTIMG2 AI](https://x.com/gptimg2-ai)
-- **Source:** [X](local-user-reference)
-- **Published:** April 27, 2026
-- **Languages:** zh, en
-
-**Prompt:**
-
-```text
-以我的人像参考为蓝本，创作一张收藏级史诗叙事风关于一位年轻、优雅、充满上升感的新生代网球冠军的海报，不要做成普通网球肖像。以超大尺寸的脸部侧影剪影作为外轮廓，线条优雅、专注、年轻、向上。剪影内部，自然融合构建新生代网球冠军的世界观：雨后的蓝色硬地球场、暖光中的红土尘埃、像小太阳一样被抛起的发球球影、发光记忆线般的球拍线、纽约夜赛灯光、少年突破的气息、安静的更衣室便签、人群阴影、化作纹理的发布会麦克风、以温暖剪影呈现的家庭支持，以及一位年轻冠军克制地走进历史。加入象征参考图中人物真实故事的细节：早熟天赋、大满贯到来、压力下的耐心、速度、防守、成熟和时尚跨界感，但不要变成广告。剪影内部世界必须像连续记忆一样自然融入脸部轮廓，拒绝赛事拼贴。整体构图采用高级剪影叙事融合风格，营造双重曝光、电影级体育优雅、油画肌理、梦幻水彩雾感、纸张颗粒、干刷笔触边缘、柔和大气透视、留白墨色缝隙和精致负空间。配色方案：球场蓝、红土橙、珍珠白、深藏青、网球青柠绿、柔金。整体基调：年轻、优雅、耐心、全球化、沉着、面向未来。如需添加文字，仅使用英文。主标题建议：THE FUTURE LEARNED TO WAIT。副标题：Then It Served。字体选用极简优雅衬线体或现代无衬线字体，遵循克制电影级排版逻辑。避雷要求：禁止出现赛事 logo、赞助商标识、错误文字、多余人像、畸形手部、复制转播图形、时尚广告式杂乱、网球拼贴感。
-```
-
----
-### #324 Nordic Football Myth
-
-<img src="assets/gpt-image-2-x-discussions/nordic-football-myth-1.webp" alt="Nordic Football Myth" width="440">
-
-- **Author:** [GPTIMG2 AI](https://x.com/gptimg2-ai)
-- **Source:** [X](local-user-reference)
-- **Published:** April 27, 2026
-- **Languages:** zh, en
-
-**Prompt:**
-
-```text
-以我的人像参考为蓝本，创作一张收藏级史诗叙事风关于一位金色长发、身形高大、爆发力极强的北欧强力中锋的海报，不要做成普通球星肖像。以超大尺寸的脸部侧影剪影作为外轮廓，线条冷峻、锋利、北欧感强、充满力量，并且具备高辨识度。剪影内部，自然融合构建参考图中人物的成长与爆发的完整世界观：挪威 Bryne 小镇训练场、冰冷的北欧海岸线、蓝灰色暴风云下的峡湾、少年中锋穿越欧洲夜赛的路径、萨尔茨堡时期的红色冬夜光感、多特时期的黄色雷霆氛围、雨夜曼彻斯特球场灯光但不出现任何官方标识、高大前锋冲过湿滑草皮、足球像陨石一样射向球网、前场压迫箭头、冲刺数据轨迹、后防线被撕开的瞬间、雾气中若隐若现的父子足球传承。加入能象征他公众形象的小众细节：冷酷终结、机械般重复训练、雨中飘动的金色长发、捕食者一样反越位前插、欧冠夜晚气息，以及一种由北方天气锻造出来的进球机器感。剪影内部场景必须与脸部轮廓自然融合，拒绝贴纸感和拼贴感。整体构图采用高级剪影叙事融合风格，营造双重曝光视觉质感，兼具电影级体育纪录片张力、诗意氛围、油画肌理、梦幻水彩插画、柔和大气透视、雾感过渡、纸张颗粒、干刷笔触边缘、留白墨色缝隙和大面积极简留白。配色方案：冰川蓝、深海黑、冷白、哑光金、湿润球场绿、雨水银灰。整体基调：冷冽野心、身体统治力、北欧神话感、未来中锋气质、克制奢华。如需添加文字，仅使用英文。主标题建议：THE MACHINE FROM THE NORTH。副标题：Built In Rain, Finished In Silence。字体选用极简优雅衬线体或现代无衬线字体，遵循电影级海报排版逻辑。避雷要求：禁止出现俱乐部官方 logo、国家队 logo、赞助商标识、错误球衣文字、多余人像、畸形手部、廉价火焰特效、随机幻想怪物、杂乱拼贴、模板化体育背景、低质感海报设计。
-```
-
----
-### #325 Stage Queen Power
-
-<img src="assets/gpt-image-2-x-discussions/stage-queen-power-1.webp" alt="Stage Queen Power" width="440">
-
-- **Author:** [GPTIMG2 AI](https://x.com/gptimg2-ai)
-- **Source:** [X](local-user-reference)
-- **Published:** April 27, 2026
-- **Languages:** zh, en
-
-**Prompt:**
-
-```text
-以我的人像参考为蓝本，创作一张收藏级史诗叙事风关于一位气场强大、舞台统御力极强、女王感鲜明的全球音乐表演者的海报，不要复制巡演视觉或专辑风格。以超大尺寸的脸部侧影剪影作为外轮廓，线条女王感、发光、具有统御力和雕塑感。剪影内部，自然融合构建一位把舞台艺术变成帝国的表演者世界观：温暖聚光雾气、铬银反射、巨型场馆、像合唱团一样的光束、舞者阵型阴影、南方根源、黑胶唱片纹路、银色织物波浪、化作金色建筑的歌声、麦克风剪影、反射灯光的黑色舞台地面，以及不复制具体巡演视觉但能暗示强大入场的抽象动态。加入象征参考图中人物真实故事的细节：声乐控制、表演完美主义、文化作者身份、Houston 根源、舞蹈纪律、母亲身份与掌控力，以及舞台可以成为王国的感觉。剪影内部世界必须自然融入脸部轮廓，不要像华丽拼贴。整体构图采用高级剪影叙事融合风格，营造双重曝光、电影级奢华音乐海报、油画肌理、梦幻水彩光晕、柔和大气透视、纸张颗粒、干刷笔触边缘、克制奢华、留白墨色缝隙和大面积高级留白。配色方案：铬银、深黑、蜂蜜金、珍珠白、暖青铜、电光蓝。整体基调：王者、强大、精致、神圣、华丽、受控。如需添加文字，仅使用英文。主标题建议：THE STAGE BECAME A KINGDOM。副标题：Built From Voice And Light。字体选用极简优雅衬线体或现代无衬线字体，遵循电影级排版逻辑。避雷要求：禁止出现官方巡演 logo、专辑封面、赞助商标识、复制舞台服装、多余人像、畸形手部、廉价亮片、过度设计的粉丝海报感、虚假活动文字。
-```
-
----
-### #326 Super Bowl Calm Leader
-
-<img src="assets/gpt-image-2-x-discussions/super-bowl-calm-leader-1.webp" alt="Super Bowl Calm Leader" width="440">
-
-- **Author:** [GPTIMG2 AI](https://x.com/gptimg2-ai)
-- **Source:** [X](local-user-reference)
-- **Published:** April 27, 2026
-- **Languages:** zh, en
-
-**Prompt:**
-
-```text
-以我的人像参考为蓝本，创作一张收藏级史诗叙事风关于一位眼神冷静、动作灵活、具备逆转气质的美式橄榄球四分卫的海报，不要做成普通四分卫动作海报。以超大尺寸的脸部侧影剪影作为外轮廓，线条冷静、锋利、经历风暴，并具备电影感。剪影内部，自然融合构建现代第四节四分卫神话：不出现官方标识的红色球场灯光、寒冷季后赛天气、雨中的草皮、螺旋飞行的橄榄球轨迹、破碎战术中的逃逸路径、战术板图形、no-look 传球路线、第四节时钟碎片、被处理成远处记忆的彩带、护肩阴影、被冠军压力抽象化的城市天际线、边线耳机微光，以及最后一攻出手前的寂静。加入象征参考图中人物真实职业特征的细节：超级碗压力、即兴创造、特殊出手角度、混乱中的冷静、逆转能量，以及时钟仿佛成为他进攻体系的一部分。剪影内部场景必须有机融合，不要像橄榄球照片拼贴。整体构图采用高级剪影叙事融合风格，营造双重曝光、电影级体育戏剧光影、油画肌理、梦幻水彩雾感、纸张颗粒、干刷笔触边缘、紧张大气透视、深色阴影、金色轮廓光和克制留白。配色方案：深红、黑色、象牙白、草皮绿、风暴灰、冠军金。整体基调：关键时刻、戏剧性、韧性、美式、高压、冷静。如需添加文字，仅使用英文。主标题建议：THE CLOCK NEVER SCARED HIM。副标题：Fourth Quarter Weather。字体选用极简优雅衬线体或现代无衬线字体，遵循电影级排版逻辑。避雷要求：禁止出现 NFL logo、球队 logo、赞助商标识、虚假比分牌文字、错误文字、多余人像、畸形手部、混乱动作拼贴、廉价体育图形。
 ```
 
 ---

@@ -7,6 +7,8 @@ from pathlib import Path
 
 from PIL import Image
 
+from prompt_cleaning import clean_social_prompt_shell
+
 
 ROOT = Path(__file__).resolve().parent.parent
 PAIRS_PATH = ROOT / "data" / "gpt-image-2" / "x-prompt-image-pairs.json"
@@ -25,6 +27,10 @@ FEATURED_COVER_SLUGS = [
 
 def load_pairs() -> list[dict]:
     pairs = json.loads(PAIRS_PATH.read_text())
+    for item in pairs:
+        prompt = item.get("prompt")
+        if isinstance(prompt, str):
+            item["prompt"] = clean_social_prompt_shell(prompt)
     pairs.sort(key=lambda item: item.get("slug", ""))
     pairs.sort(key=lambda item: item.get("published_at", ""), reverse=True)
     return pairs
@@ -62,6 +68,16 @@ def image_dimensions(local_image: str) -> tuple[int, int]:
 def image_aspect_ratio(local_image: str) -> float:
     width, height = image_dimensions(local_image)
     return width / height
+
+
+def image_dimension_record(local_image: str) -> dict[str, str | int]:
+    width, height = image_dimensions(local_image)
+    return {
+        "image": local_image,
+        "width": width,
+        "height": height,
+        "aspect_ratio": f"{width} / {height}",
+    }
 
 
 def group_slug(slug: str) -> str:
@@ -281,6 +297,10 @@ def build_prompt_blocks(items: list[dict], depth: int = 0) -> str:
 def export_prompts_json(items: list[dict]) -> None:
     exported = []
     for index, item in enumerate(items, start=1):
+        image_dimensions = [
+            image_dimension_record(local_image) for local_image in item["local_images"]
+        ]
+        primary_dimensions = image_dimensions[0]
         exported.append(
             {
                 "index": index,
@@ -291,6 +311,10 @@ def export_prompts_json(items: list[dict]) -> None:
                 "image": item["primary_image"],
                 "images": item["local_images"],
                 "image_count": item["image_count"],
+                "image_width": primary_dimensions["width"],
+                "image_height": primary_dimensions["height"],
+                "image_aspect_ratio": primary_dimensions["aspect_ratio"],
+                "image_dimensions": image_dimensions,
                 "model": "gpt-image-2",
                 "date": item["published_at"],
                 "published": format_published_date(item["published_at"]),

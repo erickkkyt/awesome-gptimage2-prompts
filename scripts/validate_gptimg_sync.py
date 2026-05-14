@@ -8,9 +8,15 @@ import sys
 from pathlib import Path
 
 
+ROOT = Path(__file__).resolve().parent.parent
 SITE_REPO = Path("/Users/kkkk/Desktop/gptimg")
 ENV_PATH = SITE_REPO / ".env.local"
+SOURCE_EXPORT = ROOT / "prompts" / "prompts.json"
 MAIN_GENERATED = SITE_REPO / "src/lib/generated/awesome-gptimage2-prompts.json"
+SITE_ADDITIONS_GENERATED = SITE_REPO / "src/lib/generated/awesome-gptimage2-site-additions.json"
+IMAGE_DIMENSIONS_GENERATED = (
+    SITE_REPO / "src/lib/generated/gpt-image-2-prompt-image-dimensions.json"
+)
 LOCALE_FILES = [
     SITE_REPO / "src/lib/generated/awesome-gptimage2-prompts.i18n.zh.json",
     SITE_REPO / "src/lib/generated/awesome-gptimage2-prompts.i18n.fr.json",
@@ -65,6 +71,106 @@ def validate_generated_dataset(path: Path) -> tuple[int, list[str]]:
     return len(data), errors
 
 
+def validate_source_export_dimensions(path: Path) -> tuple[int, list[str]]:
+    data = json.loads(path.read_text())
+    errors: list[str] = []
+    image_count = 0
+
+    if not isinstance(data, list) or not data:
+        return 0, [f"source export is empty or not a list: {path}"]
+
+    for index, item in enumerate(data, start=1):
+        if not isinstance(item, dict):
+            errors.append(f"source entry {index} is not an object")
+            continue
+
+        images = item.get("images")
+        if not isinstance(images, list) or not all(isinstance(image, str) for image in images):
+            errors.append(f"source entry {index} missing images")
+            continue
+
+        dimensions = item.get("image_dimensions")
+        if not isinstance(dimensions, list):
+            errors.append(f"source entry {index} missing image_dimensions")
+            continue
+
+        by_image = {
+            dimension.get("image"): dimension
+            for dimension in dimensions
+            if isinstance(dimension, dict)
+        }
+
+        for image in images:
+            image_count += 1
+            dimension = by_image.get(image)
+            if not isinstance(dimension, dict):
+                errors.append(f"source entry {index} missing dimensions for {image}")
+                continue
+
+            width = dimension.get("width")
+            height = dimension.get("height")
+            if not isinstance(width, int) or width <= 0:
+                errors.append(f"source entry {index} invalid width for {image}")
+            if not isinstance(height, int) or height <= 0:
+                errors.append(f"source entry {index} invalid height for {image}")
+
+            expected_aspect_ratio = f"{width} / {height}"
+            if dimension.get("aspect_ratio") != expected_aspect_ratio:
+                errors.append(f"source entry {index} invalid aspect_ratio for {image}")
+
+    return image_count, errors
+
+
+def load_generated_image_urls(*paths: Path) -> set[str]:
+    urls: set[str] = set()
+    for path in paths:
+        if not path.exists():
+            continue
+        data = json.loads(path.read_text())
+        if not isinstance(data, list):
+            continue
+        for item in data:
+            if not isinstance(item, dict):
+                continue
+            images = item.get("images")
+            if not isinstance(images, list):
+                continue
+            urls.update(image for image in images if isinstance(image, str) and image)
+    return urls
+
+
+def validate_generated_image_dimensions(path: Path, image_urls: set[str]) -> list[str]:
+    if not path.exists():
+        return [f"missing image dimensions dataset: {path}"]
+
+    data = json.loads(path.read_text())
+    errors: list[str] = []
+    if not isinstance(data, dict) or not data:
+        return [f"image dimensions dataset is empty or not an object: {path}"]
+
+    missing_urls = sorted(url for url in image_urls if url not in data)
+    if missing_urls:
+        preview = ", ".join(missing_urls[:5])
+        errors.append(
+            f"missing image dimensions for {len(missing_urls)} generated urls: {preview}"
+        )
+
+    for url in sorted(image_urls):
+        dimension = data.get(url)
+        if not isinstance(dimension, dict):
+            continue
+        width = dimension.get("width")
+        height = dimension.get("height")
+        if not isinstance(width, int) or width <= 0:
+            errors.append(f"invalid generated width for {url}")
+        if not isinstance(height, int) or height <= 0:
+            errors.append(f"invalid generated height for {url}")
+        if dimension.get("aspectRatio") != f"{width} / {height}":
+            errors.append(f"invalid generated aspectRatio for {url}")
+
+    return errors
+
+
 def detect_unstable_additions_key(path: Path) -> bool:
     text = path.read_text()
     return bool(re.search(r"site-additions/.+sourceOrder|padStart\(3,\s*['\"]0['\"]\)", text))
@@ -89,12 +195,30 @@ def main() -> int:
     if missing_env:
         errors.append(f"missing env names: {', '.join(missing_env)}")
 
+    if not SOURCE_EXPORT.exists():
+        errors.append(f"missing source export: {SOURCE_EXPORT}")
+        source_image_count = 0
+    else:
+        source_image_count, source_dimension_errors = validate_source_export_dimensions(
+            SOURCE_EXPORT
+        )
+        errors.extend(source_dimension_errors)
+
     if not MAIN_GENERATED.exists():
         errors.append(f"missing generated dataset: {MAIN_GENERATED}")
         entry_count = 0
     else:
         entry_count, dataset_errors = validate_generated_dataset(MAIN_GENERATED)
         errors.extend(dataset_errors)
+
+    generated_image_urls = load_generated_image_urls(
+        MAIN_GENERATED, SITE_ADDITIONS_GENERATED
+    )
+    errors.extend(
+        validate_generated_image_dimensions(
+            IMAGE_DIMENSIONS_GENERATED, generated_image_urls
+        )
+    )
 
     missing_locale_files = [str(path) for path in LOCALE_FILES if not path.exists()]
     if missing_locale_files:
@@ -115,7 +239,7 @@ def main() -> int:
         return 1
 
     print(
-        f"ok generated_entries={entry_count} locales={len(LOCALE_FILES)} env_names={len(REQUIRED_ENV_NAMES)}"
+        f"ok generated_entries={entry_count} source_images={source_image_count} generated_image_dimensions={len(generated_image_urls)} locales={len(LOCALE_FILES)} env_names={len(REQUIRED_ENV_NAMES)}"
     )
     return 0
 
