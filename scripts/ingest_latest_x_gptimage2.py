@@ -32,6 +32,7 @@ PAIRS_PATH = DATA_DIR / "x-prompt-image-pairs.json"
 ASSET_DIR = ROOT / "assets" / "gpt-image-2-x-discussions"
 SUMMARY_PATH = ROOT / "tmp" / "gptimage2-latest-ingest-summary.json"
 SEARCH_ENDPOINT = "https://api.twitterapi.io/twitter/tweet/advanced_search"
+TWEETS_ENDPOINT = "https://api.twitterapi.io/twitter/tweets"
 DEFAULT_QUERIES = [
     '"GPT Image 2" "Prompt:" filter:images -filter:retweets',
     '"GPT-Image-2" prompt filter:images -filter:retweets',
@@ -64,6 +65,10 @@ def parse_args() -> argparse.Namespace:
         type=int,
         default=60,
         help="Reject extracted prompts shorter than this value.",
+    )
+    parser.add_argument(
+        "--tweet-ids",
+        help="Comma- or space-separated tweet IDs to ingest before search queries.",
     )
     return parser.parse_args()
 
@@ -155,6 +160,16 @@ def extract_prompt(text: str) -> tuple[str | None, str]:
         prompt = clean_social_prompt_shell(prompt)
         if prompt:
             return prompt, "marker"
+
+    do_this_match = re.search(
+        r"\bdo this for [^:\n]{1,120}:\s*",
+        clean_text,
+        flags=re.IGNORECASE,
+    )
+    if do_this_match:
+        prompt = clean_social_prompt_shell(clean_text[do_this_match.start() :])
+        if prompt:
+            return prompt, "do_this_prompt"
 
     if re.search(r"\b(create|generate|make|design|draw|render)\b", clean_text, re.I):
         prompt = re.sub(
@@ -286,6 +301,24 @@ def request_json(query: str, cursor: str | None, api_key: str) -> dict[str, Any]
         return json.loads(response.read().decode("utf-8"))
 
 
+def parse_tweet_ids(value: str | None) -> list[str]:
+    if not value:
+        return []
+    return [item for item in re.split(r"[\s,]+", value.strip()) if item]
+
+
+def request_tweets_by_ids(tweet_ids: list[str], api_key: str) -> list[dict[str, Any]]:
+    if not tweet_ids:
+        return []
+    params = {"tweet_ids": ",".join(tweet_ids)}
+    url = f"{TWEETS_ENDPOINT}?{urllib.parse.urlencode(params)}"
+    req = urllib.request.Request(url, headers={"X-API-Key": api_key})
+    with urllib.request.urlopen(req, timeout=45) as response:
+        data = json.loads(response.read().decode("utf-8"))
+    tweets = data.get("tweets") or []
+    return tweets if isinstance(tweets, list) else []
+
+
 def download(url: str, path: Path) -> None:
     req = urllib.request.Request(
         url,
@@ -341,7 +374,137 @@ def main() -> int:
 
     ASSET_DIR.mkdir(parents=True, exist_ok=True)
 
+    def process_tweet(tweet: dict[str, Any]) -> None:
+        nonlocal inspected
+        inspected += 1
+        post_url = tweet_to_post_url(tweet)
+        created_at = tweet_created_at(tweet.get("createdAt") or "")
+        if since_date:
+            if not created_at:
+                rejected.append({"url": post_url, "reason": "missing_created_at_for_since_filter"})
+                return
+            if created_at < since_date:
+                rejected.append({"url": post_url, "reason": "older_than_since_date"})
+                return
+        if post_url in seen_urls or post_url in accepted_urls:
+            rejected.append({"url": post_url, "reason": "duplicate_post_url"})
+            return
+
+        prompt, prompt_reason = extract_prompt(tweet.get("text") or "")
+        if not prompt or len(prompt) < args.min_prompt_chars:
+            rejected.append({"url": post_url, "reason": prompt_reason})
+            return
+        low_value_reason = reject_low_value_prompt(prompt)
+        if low_value_reason:
+            rejected.append({"url": post_url, "reason": low_value_reason})
+            return
+
+        prompt_key = prompt_dedupe_key(prompt)
+        if prompt_key in seen_prompt_keys:
+            rejected.append({"url": post_url, "reason": "duplicate_prompt"})
+            return
+
+        media = media_items(tweet)
+        if not media:
+            rejected.append({"url": post_url, "reason": "missing_photo_media"})
+            return
+
+        status_id = str(tweet["id"])
+        author = tweet.get("author") if isinstance(tweet.get("author"), dict) else {}
+        author_handle = author.get("userName") or post_url.split("/")[3]
+        author_name = author.get("name") or author_handle
+        group_id = f"x-{status_id}"
+        base_slug = slugify(prompt, f"gpt-image-2-{status_id}")
+        image_urls: list[str] = []
+        local_images: list[str] = []
+        image_dimensions: list[dict[str, str | int]] = []
+        pair_records: list[dict[str, Any]] = []
+
+        for image_index, media_item in enumerate(media, start=1):
+            pair_id = f"{group_id}-{image_index}"
+            if pair_id in seen_pair_ids:
+                continue
+            image_url = best_media_url(media_item)
+            extension = Path(urllib.parse.urlparse(media_item["media_url_https"]).path).suffix or ".jpg"
+            pair_slug = f"{base_slug}-{image_index}"
+            local_image = f"assets/gpt-image-2-x-discussions/{pair_slug}{extension}"
+            if local_image in seen_local_images:
+                rejected.append({"url": post_url, "reason": "duplicate_local_image_path"})
+                continue
+            local_path = ROOT / local_image
+            dimensions: dict[str, str | int] | None = None
+            if not args.dry_run:
+                download(image_url, local_path)
+                dimensions = local_image_dimensions(local_image)
+            image_urls.append(image_url)
+            local_images.append(local_image)
+            if dimensions:
+                image_dimensions.append(dimensions)
+            pair_record = {
+                "id": pair_id,
+                "slug": pair_slug,
+                "source_group": group_id,
+                "source_type": "x",
+                "post_url": post_url,
+                "author_name": author_name,
+                "author_handle": author_handle,
+                "published_at": published_date(tweet.get("createdAt") or ""),
+                "prompt": prompt,
+                "prompt_visibility": "visible_in_post",
+                "mapping_confidence": "high",
+                "model_confidence": "high",
+                "notes": "Prompt and media recovered from the source X post via twitterapi.io search.",
+                "image_url": image_url,
+                "local_image": local_image,
+            }
+            if dimensions:
+                pair_record.update(
+                    {
+                        "image_width": dimensions["width"],
+                        "image_height": dimensions["height"],
+                        "image_aspect_ratio": dimensions["aspect_ratio"],
+                    }
+                )
+            pair_records.append(pair_record)
+
+        if not pair_records:
+            rejected.append({"url": post_url, "reason": "no_new_image_pairs"})
+            return
+
+        group_record = {
+            "id": group_id,
+            "slug": base_slug,
+            "source_type": "x",
+            "post_url": post_url,
+            "author_name": author_name,
+            "author_handle": author_handle,
+            "published_at": published_date(tweet.get("createdAt") or ""),
+            "prompt": prompt,
+            "prompt_visibility": "visible_in_post",
+            "mapping_confidence": "high",
+            "model_confidence": "high",
+            "notes": "Prompt and media recovered from the source X post via twitterapi.io search.",
+            "image_urls": image_urls,
+            "local_images": local_images,
+        }
+        if image_dimensions:
+            group_record["image_dimensions"] = image_dimensions
+        accepted_groups.append(group_record)
+        accepted_pairs.extend(pair_records)
+        accepted_urls.add(post_url)
+        seen_urls.add(post_url)
+        seen_prompt_keys.add(prompt_key)
+        seen_pair_ids.update(item["id"] for item in pair_records)
+        seen_local_images.update(item["local_image"] for item in pair_records)
+
+    for tweet in request_tweets_by_ids(parse_tweet_ids(args.tweet_ids), api_key):
+        if len(accepted_groups) >= args.target:
+            break
+        process_tweet(tweet)
+
     for base_query in DEFAULT_QUERIES:
+        if len(accepted_groups) >= args.target:
+            break
         query = (
             f"{base_query} since:{since_search_operator}"
             if since_search_operator and " since:" not in base_query
@@ -357,126 +520,7 @@ def main() -> int:
                 break
 
             for tweet in tweets:
-                inspected += 1
-                post_url = tweet_to_post_url(tweet)
-                created_at = tweet_created_at(tweet.get("createdAt") or "")
-                if since_date:
-                    if not created_at:
-                        rejected.append({"url": post_url, "reason": "missing_created_at_for_since_filter"})
-                        continue
-                    if created_at < since_date:
-                        rejected.append({"url": post_url, "reason": "older_than_since_date"})
-                        continue
-                if post_url in seen_urls or post_url in accepted_urls:
-                    rejected.append({"url": post_url, "reason": "duplicate_post_url"})
-                    continue
-
-                prompt, prompt_reason = extract_prompt(tweet.get("text") or "")
-                if not prompt or len(prompt) < args.min_prompt_chars:
-                    rejected.append({"url": post_url, "reason": prompt_reason})
-                    continue
-                low_value_reason = reject_low_value_prompt(prompt)
-                if low_value_reason:
-                    rejected.append({"url": post_url, "reason": low_value_reason})
-                    continue
-
-                prompt_key = prompt_dedupe_key(prompt)
-                if prompt_key in seen_prompt_keys:
-                    rejected.append({"url": post_url, "reason": "duplicate_prompt"})
-                    continue
-
-                media = media_items(tweet)
-                if not media:
-                    rejected.append({"url": post_url, "reason": "missing_photo_media"})
-                    continue
-
-                status_id = str(tweet["id"])
-                author = tweet.get("author") if isinstance(tweet.get("author"), dict) else {}
-                author_handle = author.get("userName") or post_url.split("/")[3]
-                author_name = author.get("name") or author_handle
-                group_id = f"x-{status_id}"
-                base_slug = slugify(prompt, f"gpt-image-2-{status_id}")
-                image_urls: list[str] = []
-                local_images: list[str] = []
-                image_dimensions: list[dict[str, str | int]] = []
-                pair_records: list[dict[str, Any]] = []
-
-                for image_index, media_item in enumerate(media, start=1):
-                    pair_id = f"{group_id}-{image_index}"
-                    if pair_id in seen_pair_ids:
-                        continue
-                    image_url = best_media_url(media_item)
-                    extension = Path(urllib.parse.urlparse(media_item["media_url_https"]).path).suffix or ".jpg"
-                    pair_slug = f"{base_slug}-{image_index}"
-                    local_image = f"assets/gpt-image-2-x-discussions/{pair_slug}{extension}"
-                    if local_image in seen_local_images:
-                        rejected.append({"url": post_url, "reason": "duplicate_local_image_path"})
-                        continue
-                    local_path = ROOT / local_image
-                    dimensions: dict[str, str | int] | None = None
-                    if not args.dry_run:
-                        download(image_url, local_path)
-                        dimensions = local_image_dimensions(local_image)
-                    image_urls.append(image_url)
-                    local_images.append(local_image)
-                    if dimensions:
-                        image_dimensions.append(dimensions)
-                    pair_record = {
-                        "id": pair_id,
-                        "slug": pair_slug,
-                        "source_group": group_id,
-                        "source_type": "x",
-                        "post_url": post_url,
-                        "author_name": author_name,
-                        "author_handle": author_handle,
-                        "published_at": published_date(tweet.get("createdAt") or ""),
-                        "prompt": prompt,
-                        "prompt_visibility": "visible_in_post",
-                        "mapping_confidence": "high",
-                        "model_confidence": "high",
-                        "notes": "Prompt and media recovered from the source X post via twitterapi.io search.",
-                        "image_url": image_url,
-                        "local_image": local_image,
-                    }
-                    if dimensions:
-                        pair_record.update(
-                            {
-                                "image_width": dimensions["width"],
-                                "image_height": dimensions["height"],
-                                "image_aspect_ratio": dimensions["aspect_ratio"],
-                            }
-                        )
-                    pair_records.append(pair_record)
-
-                if not pair_records:
-                    rejected.append({"url": post_url, "reason": "no_new_image_pairs"})
-                    continue
-
-                group_record = {
-                    "id": group_id,
-                    "slug": base_slug,
-                    "source_type": "x",
-                    "post_url": post_url,
-                    "author_name": author_name,
-                    "author_handle": author_handle,
-                    "published_at": published_date(tweet.get("createdAt") or ""),
-                    "prompt": prompt,
-                    "prompt_visibility": "visible_in_post",
-                    "mapping_confidence": "high",
-                    "model_confidence": "high",
-                    "notes": "Prompt and media recovered from the source X post via twitterapi.io search.",
-                    "image_urls": image_urls,
-                    "local_images": local_images,
-                }
-                if image_dimensions:
-                    group_record["image_dimensions"] = image_dimensions
-                accepted_groups.append(group_record)
-                accepted_pairs.extend(pair_records)
-                accepted_urls.add(post_url)
-                seen_urls.add(post_url)
-                seen_prompt_keys.add(prompt_key)
-                seen_pair_ids.update(item["id"] for item in pair_records)
-                seen_local_images.update(item["local_image"] for item in pair_records)
+                process_tweet(tweet)
 
                 if len(accepted_groups) >= args.target:
                     break

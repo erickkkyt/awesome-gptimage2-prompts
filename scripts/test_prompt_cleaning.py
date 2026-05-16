@@ -200,6 +200,45 @@ class PromptCleaningTests(unittest.TestCase):
             "Create a luxury magazine cover portrait with macro-lens detail.",
         )
 
+    def test_cleaning_strips_trailing_handle_plus_social_hashtags(self) -> None:
+        prompt = clean_social_prompt_shell(
+            "Create a moody cinematic portrait with soft film grain.\n\n"
+            "@itsPolloAI #PolloAI #PolloAICPP"
+        )
+
+        self.assertEqual(
+            prompt,
+            "Create a moody cinematic portrait with soft film grain.",
+        )
+
+    def test_cleaning_strips_paste_prompt_add_image_shell(self) -> None:
+        prompt = clean_social_prompt_shell(
+            "Paste my prompt Add your image\n\n"
+            "Prompt 🔻\n\n"
+            "Design a 4:5 conceptual engagement ring campaign poster."
+        )
+
+        self.assertEqual(
+            prompt,
+            "Design a 4:5 conceptual engagement ring campaign poster.",
+        )
+
+    def test_detects_prompt_below_comment_bait_without_body(self) -> None:
+        self.assertTrue(
+            is_unrecoverable_social_caption(
+                "I asked Gemini to write a prompt for a city of my choice. "
+                "prompt below↓ Give it a try and drop your results in the comments!"
+            )
+        )
+
+    def test_detects_storyboard_caption_without_actual_prompt(self) -> None:
+        self.assertTrue(
+            is_unrecoverable_social_caption(
+                "then I gave it Image prompt to create story board image with "
+                "reference image of my character for my video and created an Image"
+            )
+        )
+
     def test_cleaning_keeps_color_hex_values(self) -> None:
         prompt = clean_social_prompt_shell(
             "Create a sketchnote card with background #F5F0E8 and accent #A8D8EA."

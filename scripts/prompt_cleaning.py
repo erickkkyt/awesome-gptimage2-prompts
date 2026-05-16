@@ -4,7 +4,7 @@ import json
 import re
 
 
-PROMPT_POINTERS = "\U0001f447\u2b07\u2935"
+PROMPT_POINTERS = "\U0001f447\U0001f53b\u2b07\u2935"
 PROMPT_MODIFIERS = "\ufe0e\ufe0f\U0001f3fb\U0001f3fc\U0001f3fd\U0001f3fe\U0001f3ff"
 PROMPT_MARKER_RE = re.compile(
     rf"(?:^|\n)\s*(?:"
@@ -52,6 +52,15 @@ PROMPT_BELOW_INTRO_RE = re.compile(
     r"^\s*(?:just\s+upload\b[\s\S]{0,240}?\bprompt\s+below\.?|use\s+the\s+prompt\s+below\.?)\s*",
     re.IGNORECASE,
 )
+LEADING_PASTE_PROMPT_RE = re.compile(
+    rf"^\s*paste\s+my\s+prompt\s+add\s+your\s+image\s+prompt\s*"
+    rf"(?:[:\uFF1A;\uFF1B.\-]*|[{PROMPT_POINTERS}{PROMPT_MODIFIERS}\s]+)\s*",
+    re.IGNORECASE,
+)
+LEADING_PASTE_ADD_IMAGE_RE = re.compile(
+    r"^\s*paste\s+my\s+prompt\s+add\s+your\s+image\s*",
+    re.IGNORECASE,
+)
 LEADING_VIRAL_RE = re.compile(
     r"^\s*(?:this\s+)?(?:prompt\s+)?is\s+going\s+insanely\s+viral\s+right\s+now\.?\s*",
     re.IGNORECASE,
@@ -87,6 +96,8 @@ TRAILING_SHELL_PATTERNS = [
     re.compile(r"\n\s*The gap is not small\..*$", re.IGNORECASE | re.DOTALL),
     re.compile(r"\n\s*Try it yourself\..*$", re.IGNORECASE | re.DOTALL),
     re.compile(r"\n\s*Repost\b.*$", re.IGNORECASE | re.DOTALL),
+    re.compile(r"\s+And got these\s*$", re.IGNORECASE),
+    re.compile(r"\n\s*(?:@\w+\s*)+(?:#[^\s#]+\s*){1,12}$", re.IGNORECASE),
     re.compile(r"\n\s*(?:@\w+\s*)+$", re.IGNORECASE),
     re.compile(r"\n\s*#[^\n]*#chatgpt[^\n]*$", re.IGNORECASE),
 ]
@@ -181,6 +192,8 @@ def _strip_leading_shell(value: str) -> str:
         current = LEADING_PLATFORM_RE.sub("", current, count=1)
         current = LEADING_VIRAL_RE.sub("", current, count=1)
         current = LEADING_OUTPUTS_CONTEXT_RE.sub("PYTHON_SCENE_GRAPH", current, count=1)
+        current = LEADING_PASTE_ADD_IMAGE_RE.sub("", current, count=1)
+        current = LEADING_PASTE_PROMPT_RE.sub("", current, count=1)
         current = PROMPT_BELOW_INTRO_RE.sub("", current, count=1)
         current = LEADING_PROMPT_RE.sub("", current, count=1)
         current = LEADING_POINTER_RE.sub("", current, count=1)
@@ -281,6 +294,12 @@ def is_unrecoverable_social_caption(value: str) -> bool:
         return True
 
     if re.search(r"\bfull\s+(?:negative\s+)?prompt\s+in\s+(?:the\s+)?comments?\b", compact):
+        return True
+
+    if "prompt below" in compact and "drop your results" in compact:
+        return True
+
+    if compact.startswith("then i gave it image prompt") and "created an image" in compact:
         return True
 
     return False
