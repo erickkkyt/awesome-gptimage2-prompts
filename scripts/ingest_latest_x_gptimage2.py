@@ -131,6 +131,7 @@ def tweet_to_post_url(tweet: dict[str, Any]) -> str:
 PROMPT_MARKERS = [
     r"gpt[-_ ]?image[-_ ]?2(?:\.\d+)?\s+(?:storyboard\s+)?prompt\s*(?:[:\uFF1A;\uFF1B]|[\U0001F447\u2B07\u2935][\uFE0E\uFE0F\U0001F3FB-\U0001F3FF]*)",
     r"(?<![\"'])\bprompt\s*(?:[:\uFF1A;\uFF1B]|[\U0001F447\u2B07\u2935][\uFE0E\uFE0F\U0001F3FB-\U0001F3FF]*)",
+    r"(?:提示词(?:如下)?|プロンプト|프롬프트)\s*(?:[:\uFF1A;\uFF1B]|[\U0001F447\u2B07\u2935][\uFE0E\uFE0F\U0001F3FB-\U0001F3FF]*)",
     r"here'?s the exact prompt\s*(?:[:\uFF1A;\uFF1B]|[\U0001F447\u2B07\u2935][\uFE0E\uFE0F\U0001F3FB-\U0001F3FF]*)",
     r"exact prompt\s*(?:[:\uFF1A;\uFF1B]|[\U0001F447\u2B07\u2935][\uFE0E\uFE0F\U0001F3FB-\U0001F3FF]*)",
 ]
@@ -192,6 +193,23 @@ def reject_low_value_prompt(prompt: str) -> str | None:
         return "sensitive_identity_document_prompt"
 
     if "comment" in compact and "full prompt" in compact:
+        return "full_prompt_not_present"
+
+    if "link in the comments below" in compact or "link in comments below" in compact:
+        return "full_prompt_not_present"
+
+    if re.fullmatch(r"(?:in\s+)?comments?\.?", compact):
+        return "full_prompt_not_present"
+
+    if "prompts are already divided into many groups" in compact:
+        return "discussion_not_prompt"
+
+    if re.search(r"\bchatgpt\s+prompts?\b", compact) and re.search(
+        r"\b(?:free|guide|links?|comments?)\b", compact
+    ):
+        return "prompt_collection_promo_not_reusable"
+
+    if re.search(r"\bfull\s+(?:original\s+)?prompt\s+below\s*$", compact):
         return "full_prompt_not_present"
 
     if re.search(r"paste your prom[p]?t.*storyboard", compact):

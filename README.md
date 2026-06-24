@@ -4,12 +4,12 @@
 # Awesome GPT-Image-2 Prompts
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-![Pairs](https://img.shields.io/badge/Pairs-818-black)
+![Pairs](https://img.shields.io/badge/Pairs-877-black)
 ![Model](https://img.shields.io/badge/Model-GPT--Image--2-black)
 
-> Scroll through 544 source-post cards and 818 curated GPT-Image-2 results, open any card, and copy the prompt directly into your own image workflow.
+> Scroll through 572 source-post cards and 877 curated GPT-Image-2 results, open any card, and copy the prompt directly into your own image workflow.
 
-Gallery build date: 2026-05-15. Latest source post date: 2026-05-15.
+Gallery build date: 2026-06-24. Latest source post date: 2026-05-16.
 
 [Browse Collection](./collections/gpt-image-2-prompt/README.md) • [Download JSON](./prompts/prompts.json)
 
@@ -29,17 +29,17 @@ The homepage is intentionally long and visual so GitHub visitors can keep scroll
 
 | Metric | Count |
 | --- | ---: |
-| Source-post cards | 544 |
-| Prompt-image pairs | 818 |
+| Source-post cards | 572 |
+| Prompt-image pairs | 877 |
 
 ## Recent Highlights
 
-- `Design 4 5 Premium Collectible Postal Stamp`: Design a ‘4:5’ premium collectible postal-stamp poster for [daraa] blending modern philatelic design with handcrafted travel-art illustra...
-- `Do This Anti Gravity Drive Root Invention`: do this for an anti-gravity drive: :root { --invention: "$groundbreaking_technology"; /* e.g., "A Nuclear Battery", "An Anti-Gravity Driv...
-- `Ultra Realistic Cinematic Portrait Mysterious Young Alternative`: Ultra realistic cinematic portrait of a mysterious young alternative girl sitting in a dark foggy pine forest beside a massive Bengal tig...
-- `Create Clean 4X4 Emotional Performance Grid Using`: Create a clean 4x4 emotional performance grid using the provided character as the fixed identity reference. Visual style: Clean modern gr...
-- `Create Funny Geometric Cubist Style Vector Caricature`: Create a funny geometric cubist-style vector caricature portrait inspired by modern minimalist editorial illustrations. The artwork shoul...
-- `Create Moody Cinematic Portrait Daenarys Targaren One`: Create a moody cinematic portrait of {daenarys targaren}, one of the heroines from game of thrones, seated indoors in an ancient targarye...
+- `Cinematic Night Time Selfie Young Woman Riding`: Cinematic night-time selfie of a young woman riding through a city, shot from a low wide-angle perspective. Soft, dreamy motion blur with...
+- `Cozy Aesthetic Girl Park Aesthetic Lifestyle Photography`: (Cozy Aesthetic Girl in Park) Aesthetic lifestyle photography of a cute young woman sitting on a wooden park bench during autumn morning,...
+- `Create Premium Square Reference Style Consumer Technology`: Create a premium square “reference-style consumer technology infographic” centered around a futuristic flagship smartphone called the {SM...
+- `Create Stylized Illustration Anime Character Name Franchise`: Create a stylized illustration of {anime character name} from {franchise}. Character Analysis: Derive the character’s core personality ar...
+- `Dont Alter My Facial Feature Create Me`: Don’t alter my facial feature. Create me a wide editorial shot of a girl leaning dramatically across a cluttered floor/desk in a chaotic...
+- `Dreamy Watercolor Travel Illustration Peaceful Korean City`: Dreamy watercolor travel illustration of a peaceful Korean city street, hand-painted urban sketchbook style, delicate ink linework mixed...
 
 ## Cover Gallery
 
@@ -51,7 +51,562 @@ The homepage is intentionally long and visual so GitHub visitors can keep scroll
 
 ## Browse Prompts
 
-### #1 Design 4 5 Premium Collectible Postal Stamp
+### #1 Cinematic Night Time Selfie Young Woman Riding
+
+<img src="assets/gpt-image-2-x-discussions/cinematic-night-time-selfie-young-woman-riding-1.jpg" alt="Cinematic Night Time Selfie Young Woman Riding" width="360">
+
+- **Author:** [Aijaz](https://x.com/iamsofiaijaz)
+- **Source:** [X](https://x.com/iamsofiaijaz/status/2055490135488336199)
+- **Published:** May 16, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+Cinematic night-time selfie of a young woman riding through a city, shot from a low wide-angle perspective. Soft, dreamy motion blur with long light trails from streetlights and traffic creating a cyberpunk glow. Neon blue, teal, and warm amber lights streak across the background. Shallow depth of field, slightly grainy film texture, subtle chromatic aberration. Natural makeup, loose hair flowing in the wind, calm and introspective expression. Urban nightlife atmosphere, moody and ethereal, analog photography feel, high contrast lighting, artistic street photography, 35mm film look.
+```
+
+---
+
+### #2 Cozy Aesthetic Girl Park Aesthetic Lifestyle Photography
+
+| View 1 | View 2 |
+| --- | --- |
+| <img src="assets/gpt-image-2-x-discussions/cozy-aesthetic-girl-park-aesthetic-lifestyle-photography-1.jpg" alt="Cozy Aesthetic Girl Park Aesthetic Lifestyle Photography 1" width="220"> | <img src="assets/gpt-image-2-x-discussions/cozy-aesthetic-girl-park-aesthetic-lifestyle-photography-2.jpg" alt="Cozy Aesthetic Girl Park Aesthetic Lifestyle Photography 2" width="220"> |
+
+- **Author:** [Sairah](https://x.com/Sairah_0)
+- **Source:** [X](https://x.com/Sairah_0/status/2055500670564991079)
+- **Published:** May 16, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+(Cozy Aesthetic Girl in Park) Aesthetic lifestyle photography of a cute young woman sitting on a wooden park bench during autumn morning, wearing an oversized beige hoodie, white pants, and cream baseball cap, holding a takeaway coffee cup with eyes closed and peaceful smile, soft natural lighting, warm earthy tones, tote bag with kawaii face design beside her, bouquet of baby’s breath flowers, cozy calm vibe, cinematic depth of field, Pinterest aesthetic, soft brown and beige color palette. Add hand-drawn white doodles around the image including hearts, sparkles, arrows, clouds, smiley faces, and handwritten text like “coffee = my love”, “good morning”, “little things”, “Focus Believe Achieve”. Whimsical scrapbook style overlay, dreamy cozy mood, ultra detailed, realistic photography, Instagram aesthetic, soft shadows, candid composition. (Cozy Reading & Coffee Setup) Warm cozy morning aesthetic near a window, open book being read beside a cup of coffee and lit candle, soft sunlight entering through the window, baby’s breath flowers in glass vase, beige and cream minimal decor, calming self-care atmosphere, soft fabric textures, neutral warm tones, peaceful hygge mood, cinematic lifestyle photography, Pinterest-inspired cozy setup, realistic details, shallow depth of field. Add cute white hand-drawn doodles and kawaii faces on the mug, candle, and vase, with handwritten notes like “Take time to make your soul happy”, “Cozy mood”, “little things”, “Book + coffee = perfect day”, plus hearts, arrows, sparkles, and cloud doodles. Dreamy soft aesthetic, warm natural glow, highly detailed, relaxing cozy-core vibe.
+```
+
+---
+
+### #3 Create Premium Square Reference Style Consumer Technology
+
+<img src="assets/gpt-image-2-x-discussions/create-premium-square-reference-style-consumer-technology-1.jpg" alt="Create Premium Square Reference Style Consumer Technology" width="540">
+
+- **Author:** [Jack](https://x.com/j_smeaton99)
+- **Source:** [X](https://x.com/j_smeaton99/status/2055485138080014769)
+- **Published:** May 16, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+Create a premium square “reference-style consumer technology infographic” centered around a futuristic flagship smartphone called the {SMARTPHONE_NAME}, designed as a beautifully curated product-engineering handbook page rather than a generic commercial advertisement. The composition should feel like a modern visual encyclopedia mixed with an elite consumer-electronics field guide and high-end editorial infographic system. Visual Direction: • 1:1 square composition • Dark premium tech background with subtle circuit-board textures, holographic UI overlays, and futuristic blueprint schematics • Elegant muted palette using matte black, titanium gray, electric blue accents, graphite silver, and soft neon highlights • Refined editorial typography hierarchy • Rounded modular information cards with clean spacing • Gentle realistic reflections and premium HUD-style dividers • Minimal modern technology iconography • Extremely detailed central smartphone render viewed in dramatic three-quarter perspective with floating studio-style lighting • Thin precision annotation lines pointing toward hardware systems and smart features • Clean, organized “knowledge-first” layout with high information density but breathable spacing Main Subject Presentation: A stunning ultra-detailed realistic render of the {SMARTPHONE_NAME} placed at the center, featuring edge-to-edge AMOLED display, premium metallic frame, realistic glass reflections, advanced camera modules, glowing UI screen graphics, ultra-thin bezels, and high-end consumer-tech realism. Surround the smartphone with scientific and engineering callouts explaining: • AI processor architecture • advanced camera system • AMOLED display technology • battery and fast charging system • cooling and thermal management • connectivity systems (5G/Wi-Fi/Bluetooth) • operating system and AI assistant • audio and speaker technology • durability and water resistance • sustainable material engineering Include modular infographic sections such as: • Smartphone Overview • Technical Specifications • Dimensions & Design • Camera System Breakdown • Display Technology • Processor & Performance • Battery & Charging • Connectivity Features • Cooling & Durability • Storage & Memory Configurations • Audio Experience • Smart OS & AI Features • Sustainability & Eco Design • Benchmark Performance Charts • “Top 5 Reasons to Choose” section • Accessories & Included Box Contents • Ideal User Profiles Add small premium visualization modules like: • chipset architecture diagrams • camera lens cutaways • battery charging-speed charts • UI/OS interface mockups • connectivity icons & network visuals • thermal cooling illustrations • benchmark comparison graphs • exploded hardware views • smartphone blueprint dimensions • accessory ecosystem visuals Style Keywords: “premium consumer-tech encyclopedia” “editorial smartphone handbook” “high-end electronics infographic” “scientific product poster” “museum-quality smartphone reference page” “modular technology knowledge system” “clean futuristic editorial design” “ultra-detailed gadget visualization” Avoid: • cluttered commercial advertisement aesthetics • cartoon futuristic styling • unrealistic sci-fi hologram overload • cheap e-commerce layouts • excessive neon cyberpunk chaos • low-detail generic phone renders The final result should resemble a professionally published consumer-technology reference-book page created for tech enthusiasts, industrial designers, engineers, collectors, reviewers, and educational product-design archives.
+```
+
+---
+
+### #4 Create Stylized Illustration Anime Character Name Franchise
+
+| View 1 | View 2 | View 3 |
+| --- | --- | --- |
+| <img src="assets/gpt-image-2-x-discussions/create-stylized-illustration-anime-character-name-franchise-1.jpg" alt="Create Stylized Illustration Anime Character Name Franchise 1" width="220"> | <img src="assets/gpt-image-2-x-discussions/create-stylized-illustration-anime-character-name-franchise-2.jpg" alt="Create Stylized Illustration Anime Character Name Franchise 2" width="220"> | <img src="assets/gpt-image-2-x-discussions/create-stylized-illustration-anime-character-name-franchise-3.jpg" alt="Create Stylized Illustration Anime Character Name Franchise 3" width="220"> |
+| <img src="assets/gpt-image-2-x-discussions/create-stylized-illustration-anime-character-name-franchise-4.jpg" alt="Create Stylized Illustration Anime Character Name Franchise 4" width="220"> |   |   |
+
+- **Author:** [Shore Lyn](https://x.com/Shorelyn_)
+- **Source:** [X](https://x.com/Shorelyn_/status/2055511800834334829)
+- **Published:** May 16, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+Create a stylized illustration of {anime character name} from {franchise}. Character Analysis: Derive the character’s core personality archetype based on canon portrayal (e.g., heroic, calm, mysterious, aggressive). Identify the signature color from the original design and use it as the primary visual accent. Pose & Body Language: Generate an iconic pose that reflects the personality archetype: Energetic / Heroic: dynamic action, wide stance, explosive movement Calm / Confident: balanced, relaxed posture, minimal motion Dark / Mysterious: low stance, subtle movement, sharp or hidden gaze Aggressive / Intense: forward-leaning attack stance, visible tension, clenched fists Facial Expression: Match expression precisely to the character’s personality and emotional tone. Art Style: Anime × streetwear × graphic poster hybrid Clean lineart, semi-flat shading, high contrast Modern, minimal, and visually striking Composition: Vertical format 3:4 Off-center subject placement Strong diagonal visual flow Layered depth for a dynamic poster feel Outfit Design: Reimagine the original costume as modern streetwear / techwear Preserve recognizable identity elements of the character Color Palette: Dominant clean white background Use signature color as the primary accent Add one secondary accent (complementary or analogous tone) Keep palette minimal, bold, and high-contrast Background: Abstract geometric poster layout Use negative space effectively Integrate subtle accents using the character’s color theme Effects: Energy strokes, paint lines, and motion accents Effects should follow the character’s energy and color identity Lighting: Sharp directional lighting Crisp shadows Subtle glow using the signature color Rendering Quality: Ultra-clean vector-style finish Poster-quality composition 4K resolution, high detail
+```
+
+---
+
+### #5 Dont Alter My Facial Feature Create Me
+
+| View 1 | View 2 |
+| --- | --- |
+| <img src="assets/gpt-image-2-x-discussions/dont-alter-my-facial-feature-create-me-1.jpg" alt="Dont Alter My Facial Feature Create Me 1" width="220"> | <img src="assets/gpt-image-2-x-discussions/dont-alter-my-facial-feature-create-me-2.jpg" alt="Dont Alter My Facial Feature Create Me 2" width="220"> |
+
+- **Author:** [Noor](https://x.com/noorlewisx)
+- **Source:** [X](https://x.com/noorlewisx/status/2055507148541493282)
+- **Published:** May 16, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+Don’t alter my facial feature. Create me a wide editorial shot of a girl leaning dramatically across a cluttered floor/desk in a chaotic Y2K cyber-pop room, low front-facing angle with cinematic framing. Moody cool-toned lighting mixed with warm highlights, glossy flash photography feel, dreamy magazine-editorial atmosphere. Long sleek jet-black hair with center part, soft pale glam makeup, subtle blush, glossy gradient red lips, large doll-like eyes with soft eyeliner and lashes. Red fitted tank top and dark mini skirt, colorful manicure, slightly messy dramatic pose with arms stretched forward, intense direct gaze at camera. Surrounding scene filled with scattered random objects, cables, gadgets, accessories, glittery props, and bedroom clutter for a chaotic pop-girl aesthetic. Collage-style edit layered with floating heart gems, cut-out eyes, sticker elements, scrapbook graphics, fake text-message popups, polaroid frames, magazine cutout of the girl, bold typography overlays, hyperpop/K-pop editorial vibe, nostalgic Y2K internet aesthetic, glossy fashion-campaign energy. Scale ratio 4:3
+```
+
+---
+
+### #6 Dreamy Watercolor Travel Illustration Peaceful Korean City
+
+| View 1 | View 2 | View 3 |
+| --- | --- | --- |
+| <img src="assets/gpt-image-2-x-discussions/dreamy-watercolor-travel-illustration-peaceful-korean-city-1.jpg" alt="Dreamy Watercolor Travel Illustration Peaceful Korean City 1" width="220"> | <img src="assets/gpt-image-2-x-discussions/dreamy-watercolor-travel-illustration-peaceful-korean-city-2.jpg" alt="Dreamy Watercolor Travel Illustration Peaceful Korean City 2" width="220"> | <img src="assets/gpt-image-2-x-discussions/dreamy-watercolor-travel-illustration-peaceful-korean-city-3.jpg" alt="Dreamy Watercolor Travel Illustration Peaceful Korean City 3" width="220"> |
+
+- **Author:** [Taaruk](https://x.com/Taaruk_)
+- **Source:** [X](https://x.com/Taaruk_/status/2055492435862773978)
+- **Published:** May 16, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+Dreamy watercolor travel illustration of a peaceful Korean city street, hand-painted urban sketchbook style, delicate ink linework mixed with soft watercolor washes, cozy café storefronts, warm bakery lights glowing through windows, quiet morning atmosphere after light rain, reflective wet pavement, pedestrians with umbrellas and tote bags, bicycles parked along narrow streets, traditional Korean signs and typography, subtle Korean text labels, soft beige paper texture background, architectural sketch aesthetic, calm everyday city life, muted earthy palette with warm browns, faded greens, cream whites and soft blue accents, highly detailed pen-and-ink drawing, loose expressive brush strokes, travel journal composition, editorial postcard layout, elegant serif title text at top (“SEOUL”, “JEONJU”, “DAEJEON”), handwritten notes and date stamps, vintage travel diary aesthetic, cozy East Asian urban scenery, cinematic slice-of-life mood, watercolor bleeding edges, natural perspective, atmospheric depth, peaceful storytelling illustration, minimalist negative space, ultra detailed watercolor texture, sketchbook traveler aesthetic, nostalgic café culture vibes, Studio Ghibli-inspired realism, European urban sketching style mixed with Korean street scenery, soft daylight, calm and poetic composition, vertical poster design, premium art print quality.
+```
+
+---
+
+### #7 Edit Uploaded Photo Male Model Into Semi
+
+<img src="assets/gpt-image-2-x-discussions/edit-uploaded-photo-male-model-into-semi-1.jpg" alt="Edit Uploaded Photo Male Model Into Semi" width="440">
+
+- **Author:** [Zar⭕on](https://x.com/Xaroon_x)
+- **Source:** [X](https://x.com/Xaroon_x/status/2055513132643303935)
+- **Published:** May 16, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+Edit the uploaded photo of a male model into a semi-illustrated street fashion look. Keep the pose, camera angle, and framing exactly the same. Illustrate only the jacket and sneakers in bold red, blue, green, yellow, and black color-pop style with clean black outlines. Add colorful doodle motion strokes. Face and background remain realistic. Not full cartoon.
+```
+
+---
+
+### #8 Generate Archival Epic Narrative Poster Automatically Based
+
+| View 1 | View 2 |
+| --- | --- |
+| <img src="assets/gpt-image-2-x-discussions/generate-archival-epic-narrative-poster-automatically-based-1.jpg" alt="Generate Archival Epic Narrative Poster Automatically Based 1" width="220"> | <img src="assets/gpt-image-2-x-discussions/generate-archival-epic-narrative-poster-automatically-based-2.jpg" alt="Generate Archival Epic Narrative Poster Automatically Based 2" width="220"> |
+
+- **Author:** [George Wu](https://x.com/GeorgeWuAI)
+- **Source:** [X](https://x.com/GeorgeWuAI/status/2055490925778936044)
+- **Published:** May 16, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+Generate an archival epic narrative poster automatically based on {Daenerys Targaryen}, featuring a massive, elegant silhouette of the {Daenerys Targaryen} character in profile as the outer contour, with the interior of the silhouette automatically growing into a complete worldview, iconic scenes, character relationships, symbolic icons, key architecture, creatures, props, and atmosphere that best fit the theme. The overall composition is not a mere collage, but an advanced silhouette-contour-filled narrative synthesis, incorporating double-exposure-style associations, yet intensified into cinematic-level narrative expression and spatial orchestration. Cinematic poster style fused with realist aesthetics, emphasizing authentic physical lighting and shadows, cinematographic language, spatial depth, and narrative layering. Lighting and shadows employ cinematic sidelight and reverse light with localized warm light accents, maintaining restrained realism through cool-warm contrasts, incorporating volumetric light and light mist to enhance spatial depth. Material rendering features authentic textures (architecture, silk, skin, stone), avoiding purely painterly brushstroke effects, retaining soft aerial perspective, but optimized for cinematic depth of field and focus control. Subtle film grain, with edge feathering and brush marks transformed into cinematic soft fusion transitions, extensive use of negative space, with a restrained and sophisticated layout, evoking a quiet, grand, restrained, and fateful cinematic narrative. All elements must be strongly tied to the theme for instant recognition, avoiding clutter, forced collages, templated backgrounds, or cheap fantasy assets.
+```
+
+---
+
+### #9 High Angle Editorial Street Style Photograph Taken
+
+| View 1 | View 2 |
+| --- | --- |
+| <img src="assets/gpt-image-2-x-discussions/high-angle-editorial-street-style-photograph-taken-1.jpg" alt="High Angle Editorial Street Style Photograph Taken 1" width="220"> | <img src="assets/gpt-image-2-x-discussions/high-angle-editorial-street-style-photograph-taken-2.jpg" alt="High Angle Editorial Street Style Photograph Taken 2" width="220"> |
+
+- **Author:** [𝗦𝗮𝗻𝗶𝗮](https://x.com/saniaspeaks_)
+- **Source:** [X](https://x.com/saniaspeaks_/status/2055494387686355363)
+- **Published:** May 16, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+High-angle editorial street-style photograph, taken from a balcony or upper-floor viewpoint looking down at a stylish young woman standing on sunlit asphalt. Composition: subject centered slightly left, full body visible, with lots of negative space around her; the right edge shows the front corner of a glossy black boxy luxury SUV with a round headlight and horizontal chrome grille cropped into frame. Ground details include rough grey asphalt with faint tire scuffs and dust, a diagonal strip of small cobblestones near the top of the frame, and soft tree-branch shadows cast across the road. Subject: young adult woman with light skin, relaxed confident expression, looking up toward the camera. She wears a brown baseball cap with white embroidered monogram letters, chunky black rectangular sunglasses, an oversized black leather jacket with visible tan contrast stitching and wide lapels, a white open-collar shirt underneath slightly unbuttoned, a beige knit V-neck buttoned vest/cardigan with four buttons, very wide grey pleated trousers, and white shoes with dark toe detail. Pose: left hand holding a white takeaway coffee cup with lid and beige sleeve, right hand raised naturally touching the side of her cap or sunglasses. Lighting: warm late-afternoon sunlight coming from the upper left, creating crisp highlights on the leather jacket and SUV paint with natural shadows and gentle falloff. Color grading features warm cinematic browns and greys, slightly desaturated tones, subtle film grain, sharp focus on the subject with mild background softness, realistic textures, no extra people, and no text.
+```
+
+---
+
+### #10 High Impact Cinematic Sports Advertising Poster Featuring
+
+| View 1 | View 2 | View 3 |
+| --- | --- | --- |
+| <img src="assets/gpt-image-2-x-discussions/high-impact-cinematic-sports-advertising-poster-featuring-1.jpg" alt="High Impact Cinematic Sports Advertising Poster Featuring 1" width="220"> | <img src="assets/gpt-image-2-x-discussions/high-impact-cinematic-sports-advertising-poster-featuring-2.jpg" alt="High Impact Cinematic Sports Advertising Poster Featuring 2" width="220"> | <img src="assets/gpt-image-2-x-discussions/high-impact-cinematic-sports-advertising-poster-featuring-3.jpg" alt="High Impact Cinematic Sports Advertising Poster Featuring 3" width="220"> |
+
+- **Author:** [ShaHid WaNii](https://x.com/meng_dagg695)
+- **Source:** [X](https://x.com/meng_dagg695/status/2055491388310237685)
+- **Published:** May 16, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+A high-impact, cinematic sports advertising poster featuring a young Asian female athlete crouching dynamically on a professional red running track inside a large open-air stadium. She is wearing a bold yellow Adidas tracksuit with iconic white three-stripe detailing on the sleeves and pants, paired with a black smartwatch. Her expression is confident and composed, gazing directly into the camera with a slight forward lean. The hero product — a vibrant yellow Adidas ZoomX-style high-performance running shoe with a chunky foam midsole, dark olive Adidas trefoil/stripe logo on the side, and a multicolored gradient (magenta, purple, dark blue) on the sole unit — is placed in extreme foreground close-up, dominating the lower half of the frame in sharp focus, while the athlete is rendered in medium depth behind it. Background features a wide athletic stadium with tiered concrete bleachers, tall stadium floodlights, a partly cloudy dramatic sky with soft sunlight, and faint background figures of athletes on the track. Typography overlaid on the image reads: - Large bold white italic serif headline: "Own the Track" - Elegant italic script accent word: "the" - Bottom-left subtext: "Engineered for speed, built to dominate every stride." - Bottom feature pills: "Lightweight · Track Grip · Breathable Mesh · Speed Design" - Top-right corner: Adidas logo in white Lighting: Natural bright daylight with soft fill light on subject, high contrast, vibrant color grading with warm yellow tones dominating. Style: Commercial product photography meets athletic lifestyle campaign, hyper-realistic, ultra-sharp, 4K resolution, shallow depth of field on shoe. Aspect ratio: 3:4 portrait poster format.
+```
+
+---
+
+### #11 Illustrated Japanese Magazine Prompt Japanese Lifestyle Magazine
+
+| View 1 | View 2 |
+| --- | --- |
+| <img src="assets/gpt-image-2-x-discussions/illustrated-japanese-magazine-prompt-japanese-lifestyle-magazine-1.jpg" alt="Illustrated Japanese Magazine Prompt Japanese Lifestyle Magazine 1" width="220"> | <img src="assets/gpt-image-2-x-discussions/illustrated-japanese-magazine-prompt-japanese-lifestyle-magazine-2.jpg" alt="Illustrated Japanese Magazine Prompt Japanese Lifestyle Magazine 2" width="220"> |
+
+- **Author:** [Synthia](https://x.com/AIwithSynthia)
+- **Source:** [X](https://x.com/AIwithSynthia/status/2055495610363761009)
+- **Published:** May 16, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+Illustrated Japanese Magazine Prompt Japanese lifestyle magazine journaling illustration, cute Japanese girl with messy bun hairstyle wearing an oversized white button-up shirt and black pleated skirt, sitting inside a cozy Tokyo ramen café enjoying steaming noodles with chopsticks, aesthetic watercolor and ink sketch style, hand-drawn Japanese annotations, fashion notes, doodles, arrows and café journal layout, warm beige and cream tones, detailed ramen bowl with egg and nori, wooden interiors, hanging lanterns, rainy Tokyo atmosphere outside window, soft anime-inspired facial features, elegant feminine aesthetic, Pinterest-style Japanese magazine page, highly detailed, cozy cinematic lighting, artistic editorial composition Realistic Japanese Ramen Café Prompt Ultra realistic Japanese girl sitting inside a cozy ramen shop in Tokyo, wearing an oversized white shirt and black pleated skirt, eating ramen noodles with chopsticks, warm ambient café lighting, wooden table and chair, authentic Japanese lanterns and menu signs in background, cinematic photography style, soft natural skin texture, messy bun hairstyle with loose strands, aesthetic Tokyo nightlife visible through window, detailed ramen bowl with broth, egg, seaweed and noodles, cozy restaurant atmosphere, shallow depth of field, moody warm tones, realistic fashion editorial photography, high detail, 85mm lens look, candid lifestyle portrait, Instagram aesthetic
+```
+
+---
+
+### #12 Luxury Golf Fashion Campaign At Golden Hour
+
+<img src="assets/gpt-image-2-x-discussions/luxury-golf-fashion-campaign-at-golden-hour-1.jpg" alt="Luxury Golf Fashion Campaign At Golden Hour" width="540">
+
+- **Author:** [Smiling Khan](https://x.com/AIwithkhan)
+- **Source:** [X](https://x.com/AIwithkhan/status/2055516978383852002)
+- **Published:** May 16, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+Luxury golf fashion campaign at golden hour on a premium golf course, athletic female golfer in elegant beige monochrome sportswear sitting confidently on a giant oversized golf ball with a black swoosh logo, cinematic sunset lighting, glossy reflections on wet grass, huge bold typography reading “PRECISION” in the background, minimal luxury sports branding, warm golden tones, editorial magazine composition, dramatic shadows, ultra realistic skin texture, premium athletic aesthetic, high-fashion sports advertisement, shallow depth of field, clean composition, hyper detailed realism, 8k quality
+```
+
+---
+
+### #13 Minimal Luxury Fashion Wallpaper Tiny Black Silhouette
+
+| View 1 | View 2 | View 3 |
+| --- | --- | --- |
+| <img src="assets/gpt-image-2-x-discussions/minimal-luxury-fashion-wallpaper-tiny-black-silhouette-1.jpg" alt="Minimal Luxury Fashion Wallpaper Tiny Black Silhouette 1" width="220"> | <img src="assets/gpt-image-2-x-discussions/minimal-luxury-fashion-wallpaper-tiny-black-silhouette-2.jpg" alt="Minimal Luxury Fashion Wallpaper Tiny Black Silhouette 2" width="220"> | <img src="assets/gpt-image-2-x-discussions/minimal-luxury-fashion-wallpaper-tiny-black-silhouette-3.jpg" alt="Minimal Luxury Fashion Wallpaper Tiny Black Silhouette 3" width="220"> |
+| <img src="assets/gpt-image-2-x-discussions/minimal-luxury-fashion-wallpaper-tiny-black-silhouette-4.jpg" alt="Minimal Luxury Fashion Wallpaper Tiny Black Silhouette 4" width="220"> |   |   |
+
+- **Author:** [simeon-sanai](https://x.com/Naiknelofar788)
+- **Source:** [X](https://x.com/Naiknelofar788/status/2055463009531891960)
+- **Published:** May 16, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+Minimal luxury fashion wallpaper, tiny black silhouette of a polo rider on horseback centered in vast empty space, inspired by vintage Ralph Lauren logo aesthetics, monochrome charcoal gray background, ultra-minimal composition, negative space heavy design, elegant equestrian emblem, soft matte texture, cinematic luxury branding mood, subtle grain, high-end old money aesthetic, clean and sophisticated, centered tiny figure, vertical phone wallpaper, muted tones, editorial minimalism, premium fashion campaign style, timeless elite atmosphere.
+```
+
+---
+
+### #14 Photorealistic Studio Ghibli Style Poster Totoro Catbus
+
+| View 1 | View 2 |
+| --- | --- |
+| <img src="assets/gpt-image-2-x-discussions/photorealistic-studio-ghibli-style-poster-totoro-catbus-1.jpg" alt="Photorealistic Studio Ghibli Style Poster Totoro Catbus 1" width="220"> | <img src="assets/gpt-image-2-x-discussions/photorealistic-studio-ghibli-style-poster-totoro-catbus-2.jpg" alt="Photorealistic Studio Ghibli Style Poster Totoro Catbus 2" width="220"> |
+
+- **Author:** [Anissa](https://x.com/SimplyAnnisa)
+- **Source:** [X](https://x.com/SimplyAnnisa/status/2055493824227532906)
+- **Published:** May 16, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+* "Photorealistic Studio Ghibli-style poster of Totoro and the Catbus at a countryside bus stop during golden hour. Two young sisters hold hands in the foreground: the younger girl in a pink pinafore dress holds corn, the older girl wears a beige shirt with orange suspenders and skirt. Behind them, a large smiling Totoro stands next to a moss-covered Catbus with Japanese kanji on the signboard, with two small soot sprites on top. Include a vintage Japanese bus stop sign with kanji on the left. Add text on the left side: large serif text 'Totoro', small Totoro icon, and the quote 'SOME JOURNEYS STAY WITH US FOREVER.' Warm soft lighting, nostalgic atmosphere, detailed fur texture, grassy dirt path, shallow depth of field, vertical 2:3 aspect ratio."
+```
+
+---
+
+### #15 Premium Street Food Product Photograph Crispy Fried
+
+<img src="assets/gpt-image-2-x-discussions/premium-street-food-product-photograph-crispy-fried-1.jpg" alt="Premium Street Food Product Photograph Crispy Fried" width="540">
+
+- **Author:** [𝐌](https://x.com/Strength04_X)
+- **Source:** [X](https://x.com/Strength04_X/status/2055525450194268530)
+- **Published:** May 16, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+A premium street-food product photograph of crispy fried momos arranged in a black serving tray, centered against a warm White seamless studio background. The momos have a deep golden crispy texture with realistic oil shine and crunchy folds. Fresh green herbs and spicy dipping sauce add contrast to the composition. Soft cinematic lighting creates rich highlights and subtle shadows beneath the tray. Ultra-sharp focus, DSLR macro food photography, premium fast-food advertisement style, hyper realistic, 8K. Image 2 Prompt: - Create a hyper-realistic exploded vertical infographic composition of fried momos. Top → Bottom structure: Crispy Outer Layer (golden crunchy fried texture with crisp folds) → Vegetable Filling (finely chopped vegetables with vibrant color) → Spice Seasoning (floating chili flakes and herbs) → Sauce Layer (spicy red dipping sauce texture) → Tray Base (minimal black serving tray) All elements must be perfectly centered and evenly spaced vertically. Use a warm White seamless studio background with soft commercial lighting and realistic shadows beneath each floating layer. The composition should feel like a premium street-food advertisement combined with a clean infographic layout. Add clean minimalist text labels with thin pointer lines using these exact labels: “Crispy Layer” “Filling” “Seasoning” “Sauce” “Tray” Ultra-realistic texture detail, premium food photography, 8K.
+```
+
+---
+
+### #16 Premium Streetwear T Shirt Graphic Design Solid
+
+<img src="assets/gpt-image-2-x-discussions/premium-streetwear-t-shirt-graphic-design-solid-1.jpg" alt="Premium Streetwear T Shirt Graphic Design Solid" width="540">
+
+- **Author:** [Easy A.I.](https://x.com/92digitalartArt)
+- **Source:** [X](https://x.com/92digitalartArt/status/2055532009091444762)
+- **Published:** May 16, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+A premium streetwear t-shirt graphic design on a solid pure black background, a bold urban composition centered around a dramatic oversized 3D graffiti-style text reading "NO SIGNAL" in massive chunky letters rendered with a hyper-realistic spray paint texture, each letter a different depth casting strong dramatic shadows on the letters behind, the text slightly tilted at a confident angle, above the main text a small clean minimal logo mark — a broken wifi signal icon with an X through it in clean white lines, below the main text a row of small urban graphic elements — a CCTV camera a payphone and a city skyline silhouette all in flat white, surrounding the entire composition scattered fine-line technical details — coordinate numbers copyright symbols asterisks and tiny barcode graphics adding editorial streetwear authenticity, a subtle worn screen-print distress texture overlaid on the entire graphic giving it an authentic vintage drop feel, the overall aesthetic Supreme meets Off-White meets contemporary art drop culture, crisp printable graphic quality with bold confident linework, perfectly centered for direct-to-garment printing, solid black background, 1:1 square ratio
+```
+
+---
+
+### #17 Surreal Cinematic Portrait Upload Wearing Anchor Shaped
+
+| View 1 | View 2 |
+| --- | --- |
+| <img src="assets/gpt-image-2-x-discussions/surreal-cinematic-portrait-upload-wearing-anchor-shaped-1.jpg" alt="Surreal Cinematic Portrait Upload Wearing Anchor Shaped 1" width="220"> | <img src="assets/gpt-image-2-x-discussions/surreal-cinematic-portrait-upload-wearing-anchor-shaped-2.jpg" alt="Surreal Cinematic Portrait Upload Wearing Anchor Shaped 2" width="220"> |
+
+- **Author:** [Nuel](https://x.com/FavorW12)
+- **Source:** [X](https://x.com/FavorW12/status/2055544778469605624)
+- **Published:** May 16, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+A surreal cinematic portrait of [Upload] wearing an anchor-shaped earring, enveloped by massive green octopus tentacles. The tentacles coil around his shoulders, chest, and neck, their textured surfaces glistening under dramatic lighting. The contrast between human skin and marine creature detail creates a fantastical, otherworldly atmosphere. Shadows and highlights emphasize the tension and mystery, while the composition feels like a movie poster moment—blending realism with mythic transformation. The scene evokes themes of power, struggle, and connection to the sea, rendered in sharp photorealism with a dramatic, cinematic aura, without describing facial features. Same person and don't change my face.
+```
+
+---
+
+### #18 Transform Photo Into Delicate Minimalist Hand Drawn
+
+| View 1 | View 2 | View 3 |
+| --- | --- | --- |
+| <img src="assets/gpt-image-2-x-discussions/transform-photo-into-delicate-minimalist-hand-drawn-1.jpg" alt="Transform Photo Into Delicate Minimalist Hand Drawn 1" width="220"> | <img src="assets/gpt-image-2-x-discussions/transform-photo-into-delicate-minimalist-hand-drawn-2.jpg" alt="Transform Photo Into Delicate Minimalist Hand Drawn 2" width="220"> | <img src="assets/gpt-image-2-x-discussions/transform-photo-into-delicate-minimalist-hand-drawn-3.jpg" alt="Transform Photo Into Delicate Minimalist Hand Drawn 3" width="220"> |
+| <img src="assets/gpt-image-2-x-discussions/transform-photo-into-delicate-minimalist-hand-drawn-4.jpg" alt="Transform Photo Into Delicate Minimalist Hand Drawn 4" width="220"> |   |   |
+
+- **Author:** [Ciri](https://x.com/Ciri_ai)
+- **Source:** [X](https://x.com/Ciri_ai/status/2055506404455374935)
+- **Published:** May 16, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+Transform the photo into a delicate minimalist hand-drawn children’s illustration with a soft whimsical fairy-tale aesthetic. Use simple elongated shapes, thin imperfect hand-drawn lines, flat pastel colors, minimal details, and a cute doll-like character style with rosy cheeks, tiny facial features, and simplified anatomy. Add subtle paper texture, soft pencil and pastel shading, watercolor softness, and a clean white background with small stars or sparkles. Stylize the clothing in a playful storybook way with simplified shapes and gentle decorative details. The overall mood should feel airy, cozy, naive, and charming, like a modern Scandinavian nursery postcard or children’s book illustration. Avoid photorealism, 3D, cinematic lighting, glossy surfaces, complex shadows, realistic anatomy, and hyper-detail.
+```
+
+---
+
+### #19 Turn Person Photo Into Grotesque Humorous Fashion
+
+| View 1 | View 2 |
+| --- | --- |
+| <img src="assets/gpt-image-2-x-discussions/turn-person-photo-into-grotesque-humorous-fashion-1.jpg" alt="Turn Person Photo Into Grotesque Humorous Fashion 1" width="220"> | <img src="assets/gpt-image-2-x-discussions/turn-person-photo-into-grotesque-humorous-fashion-2.jpg" alt="Turn Person Photo Into Grotesque Humorous Fashion 2" width="220"> |
+
+- **Author:** [Oogie](https://x.com/oggii_0)
+- **Source:** [X](https://x.com/oggii_0/status/2055507450170835295)
+- **Published:** May 16, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+Turn the person from the photo into a grotesque humorous fashion caricature sketch. Strongly exaggerated anatomy, elongated proportions, expressive crooked hands, dramatic face, awkward elegant posture, satirical fashion energy, messy ink lines, rough watercolor, sketchbook style, vintage magazine illustration on beige aged paper. Add handwritten English notes, arrows, funny observations, doodles, and absurd personality analysis around the character. Make the notes unique to the person in the photo. IMPORTANT: keep it clearly hand-drawn and caricatured, NOT photorealistic, NOT cinematic, NOT glossy AI beauty art. Push the distortion and sketchiness hard.
+```
+
+---
+
+### #20 Type Image Prompt Title Attack Titan Subject
+
+<img src="assets/gpt-image-2-x-discussions/type-image-prompt-title-attack-titan-subject-1.jpg" alt="Type Image Prompt Title Attack Titan Subject" width="540">
+
+- **Author:** [Al-Shamus](https://x.com/im_shahid7)
+- **Source:** [X](https://x.com/im_shahid7/status/2055497595913724235)
+- **Published:** May 16, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+{ "type": "image_prompt", "title": "Attack on Titan", "subject": { "character": " Levi Ackerman ", "source": Tokyo revengera", "focus": "iconic propaganda-style artistic reinterpretation" }, "composition": { "structure": { "top_section": { "description": "Large iconic visual of head, facial features, mask-like framing or half-body silhouette", "purpose": "dominant symbolic focal point" }, "middle_to_bottom_section": { "description": "Full-body Levi Ackerman in stable stance or light dynamic motion", "purpose": "secondary narrative subject and central grounding element" } }, "layout": { "style": "hierarchical visual composition", "balance": "center-weighted with left-right narrative tension", "format": "A4 vertical poster" } }, "visual_style": { "techniques": [ "double exposure", "narrative collage", "layered visual storytelling" ], "elements": { "background_layers": [ "cloud textures", "ink wash effects", "white negative space fields", "environmental backgrounds" ], "collage_elements": [ "secondary character fragments", "action micro-scenes", "symbolic objects", "environment overlays" ] }, "aesthetic": { "tone": "poetic Eastern aesthetic", "finish": [ "ink diffusion edges", "soft blur transitions", "visual fragmentation effects" ], "color_style": "pop, vibrant, striking contrast colors", "quality": "premium, cinematic, refined" } }, "composition_flow": { "guiding_line": "vertical flowing visual path connecting top silhouette, collage layers, and full character", "visual_continuity": true }, "design_principles": [ "high negative space usage", "strong visual hierarchy", "narrative depth through layering", "poster-series visual language", "strong focal impact" ] }
+```
+
+---
+
+### #21 Ultra Detailed Cinematic Anime Portrait Satsuki My
+
+| View 1 | View 2 |
+| --- | --- |
+| <img src="assets/gpt-image-2-x-discussions/ultra-detailed-cinematic-anime-portrait-satsuki-my-1.jpg" alt="Ultra Detailed Cinematic Anime Portrait Satsuki My 1" width="220"> | <img src="assets/gpt-image-2-x-discussions/ultra-detailed-cinematic-anime-portrait-satsuki-my-2.jpg" alt="Ultra Detailed Cinematic Anime Portrait Satsuki My 2" width="220"> |
+
+- **Author:** [K](https://x.com/ChillaiKalan__)
+- **Source:** [X](https://x.com/ChillaiKalan__/status/2055486388145893605)
+- **Published:** May 16, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+Ultra detailed cinematic anime portrait of Satsuki from My Neighbor Totoro, soft golden hour sunlight, warm pastel color palette, Studio Ghibli inspired aesthetic, realistic anime face, short messy dark brown hair, expressive eyes, vintage cream background, sitting on a mossy rock surrounded by wildflowers, yellow blouse with orange suspenders skirt, subtle film grain, dreamy atmosphere, highly detailed skin and fabric textures, shallow depth of field, vertical poster composition, elegant typography layout, minimalist Japanese poster design, nostalgic countryside mood, soft rim lighting, photorealistic anime style, cozy summer vibe, 9:16 aspect ratio, masterpiece quality Second image: Ultra detailed cinematic poster of Totoro with Satsuki and Mei standing together at a rural bus stop, giant Totoro in the background, warm sunset lighting, Studio Ghibli inspired realism, nostalgic countryside atmosphere, soft golden haze, highly detailed anime realism, vintage Japanese movie poster aesthetic, natural smiles, soft shadows, detailed fur texture, cinematic depth, whimsical mood, cream and orange color palette, elegant typography, dreamy summer environment, realistic anime proportions, masterpiece illustration, vertical composition, 9:16 aspect ratio, ultra detailed, cozy and emotional tone
+```
+
+---
+
+### #22 Ultra Detailed Low Poly Geometric Portrait Series
+
+| View 1 | View 2 | View 3 |
+| --- | --- | --- |
+| <img src="assets/gpt-image-2-x-discussions/ultra-detailed-low-poly-geometric-portrait-series-1.jpg" alt="Ultra Detailed Low Poly Geometric Portrait Series 1" width="220"> | <img src="assets/gpt-image-2-x-discussions/ultra-detailed-low-poly-geometric-portrait-series-2.jpg" alt="Ultra Detailed Low Poly Geometric Portrait Series 2" width="220"> | <img src="assets/gpt-image-2-x-discussions/ultra-detailed-low-poly-geometric-portrait-series-3.jpg" alt="Ultra Detailed Low Poly Geometric Portrait Series 3" width="220"> |
+| <img src="assets/gpt-image-2-x-discussions/ultra-detailed-low-poly-geometric-portrait-series-4.jpg" alt="Ultra Detailed Low Poly Geometric Portrait Series 4" width="220"> |   |   |
+
+- **Author:** [Noor 🌸](https://x.com/Noor_ul_ain43)
+- **Source:** [X](https://x.com/Noor_ul_ain43/status/2055518765883031841)
+- **Published:** May 16, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+Ultra-detailed low-poly geometric portrait series featuring Leonardo DiCaprio, Michael Jordan, Conor McGregor, and Novak Djokovic in a modern polygonal digital illustration style, sharp angular facial planes, cinematic teal gradient background, dramatic studio lighting, ultra-clean vector aesthetic, semi-realistic details, bold shadows, textured geometric shading, intense confident expressions, minimal composition, high contrast, premium poster design, ultra crisp edges, detailed eyes and skin facets, elegant modern art style, symmetrical framing, luxury editorial vibe, 4k ultra detailed, masterpiece, trending on artstation, stylized low-poly realism.
+```
+
+---
+
+### #23 Ultra Realistic Beautiful Korean Girl Standing Inside
+
+<img src="assets/gpt-image-2-x-discussions/ultra-realistic-beautiful-korean-girl-standing-inside-1.jpg" alt="Ultra Realistic Beautiful Korean Girl Standing Inside" width="360">
+
+- **Author:** [shah_zadii](https://x.com/sha_zdiii)
+- **Source:** [X](https://x.com/sha_zdiii/status/2055484467687661976)
+- **Published:** May 16, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+Ultra realistic beautiful Korean girl standing inside a cozy modern apartment kitchen at night, soft warm cinematic lighting, luxurious wooden kitchen interior, city lights visible outside the large window, feminine soft aesthetic. She wears a slightly oversized soft pastel cream off-shoulder sweater with elegant very short satin lounge shorts in light soft beige tone, stylish but classy Korean home fashion look. Smooth fair skin, natural glossy makeup, long silky dark brown hair, cute charming smile. Different natural poses while cooking: 1. leaning on the kitchen counter while holding a wooden spoon near her lips 2. mixing cake batter in a glass bowl 3. cutting strawberries softly 4. looking back toward camera smiling 5. standing barefoot naturally with crossed legs 6. slightly bending while decorating dessert with cream Kitchen filled with candles, flowers, bowls, strawberries, cream dessert, aesthetic mugs, cozy warm atmosphere. Soft pastel color palette, creamy tones, soft contrast, dreamy Korean Instagram aesthetic, realistic body proportions, realistic hands, realistic legs, cinematic depth of field, DSLR photography look, highly detailed skin texture, natural shadows, ultra realistic 4k. Camera: handheld realistic camera, medium full-body framing, slight cinematic movement, shallow depth of field, cozy romantic Korean lifestyle vibe.
+```
+
+---
+
+### #24 Ultra Realistic Candid Phone Photo Plus Size
+
+| View 1 | View 2 |
+| --- | --- |
+| <img src="assets/gpt-image-2-x-discussions/ultra-realistic-candid-phone-photo-plus-size-1.jpg" alt="Ultra Realistic Candid Phone Photo Plus Size 1" width="220"> | <img src="assets/gpt-image-2-x-discussions/ultra-realistic-candid-phone-photo-plus-size-2.jpg" alt="Ultra Realistic Candid Phone Photo Plus Size 2" width="220"> |
+
+- **Author:** [maxfusion.ai](https://x.com/MaxfusionAI)
+- **Source:** [X](https://x.com/MaxfusionAI/status/2055438674947461476)
+- **Published:** May 16, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+Ultra-realistic candid phone photo of a plus-size woman doing pilates in a bright modern studio. A real, casually-framed phone photo capturing a fitness moment mid-session in a pilates studio. The shot has the authentic feel of a phone-camera frame taken by a friend or instructor — not professionally posed, not glamorized, just a genuine moment of someone actually working out. SUBJECT: A plus-size woman in her late 20s with a fair, lightly flushed complexion from exertion. She has medium-length brown hair pulled back into a low ponytail with a few sweat-dampened strands escaping naturally around her face and temples. She has a strong, focused, athletic presence — clearly mid-workout and fully engaged. Confident, grounded body language with the quiet focus of someone who actually knows what they're doing. Face features: round soft face with naturally rosy cheeks flushed from exertion, warm hazel or brown eyes focused with concentration, naturally arched brows softly engaged, lips slightly pressed together in focus. A small natural beauty mark near her cheek. Hyper-realistic skin texture with authentic detail — visible pores across the T-zone and cheeks, faint freckles scattered across the nose, mild natural shine on the forehead and collarbones from sweat, slight redness across the cheeks from cardio, very fine peach fuzz catching the light. No airbrushing, no smoothing — just real flushed skin caught mid-effort. CLOTHING: A modest fitted athletic tank top in sage green, dusty mauve, or soft black with a supportive built-in shelf bra and wide comfortable straps, comfortable scoop neckline that's modest and practical. Paired with high-waisted full-length charcoal-gray or black athletic leggings, fitted comfortably and designed for movement. No flashy logos or revealing cuts — practical pilates-appropriate athletic wear. Bare feet (or pilates grip socks in a neutral color with non-slip grip pattern visible on the bottom). POSE AND MOVEMENT: Caught mid-pilates exercise on a pilates mat — either in a modified plank position with knees on the mat and forearms supporting her upper body, OR in a seated stretch with one leg extended and arms reaching forward in a controlled mat exercise, OR in a bridge position with hips lifted and feet planted firmly on the mat. Whichever pose is chosen, it should be a genuine, accessible pilates movement that a real plus-size athlete would actually perform — not awkward, not strained, just confidently executed with proper form. Her body language is strong and intentional. The movement should show real engagement — slight tension in the muscles visible, focused breathing, an active body in the middle of doing the work. ENVIRONMENT: A real, lived-in modern pilates studio interior with authentic details — light hardwood or pale gray-toned floors with a personal pilates mat in a neutral color (sage green, warm beige, or cream) rolled out beneath her. Soft white walls with a few large windows letting in abundant natural daylight. In the background: a pilates reformer machine softly visible, a rack of small props (foam rollers, resistance bands, magic circles, small weights), a tall mirror along one wall, a few potted plants adding warmth to the space, a small wooden bench with a folded towel and water bottle. The studio feels real and welcoming — not a fancy commercial chain, more like a small local boutique pilates studio that's well-used and inviting. Clean, organized, with a calm wellness atmosphere. LIGHTING: Bright natural daylight streaming in through large studio windows, soft and even, slightly warm. Supplemented by warm ambient overhead lighting. The lighting is flattering and clean — typical of a wellness space designed for movement classes. Creates gentle highlights on her skin and the soft fabric of her workout clothes. Shadows: soft, natural shadows from the directional window light, low-contrast and gentle. MOOD AND EXPRESSION: Strong, focused, in-the-zone — the "I'm here to work" energy. Confident athletic concentration rather than a posed smile. Real human micro-expression of someone genuinely training, caught mid-rep. Quietly powerful, capable presence. CAMERA AND REALISM: Vertical phone-camera framing, slightly off-center composition (not perfectly framed — like a friend or instructor took the photo from a few feet away). Wide-to-standard phone lens (approx 26-28mm) with mild natural distortion. Medium depth of field — subject sharp, studio environment clearly visible but slightly softer. Slight handheld phone-photo blur on the edges and authentic photo grain. STYLE AND RENDERING: Hyper-realistic photography style — real skin texture with visible pores and natural flush, accurate athletic wear fabric detail, authentic studio lighting interactions, realistic body proportions and posture for a plus-size athlete in active motion. Not stylized, not glamorized — captured as a genuine moment of someone doing real pilates. The body should be rendered with respect and accuracy — strong, capable, athletic, with realistic proportions for a plus-size woman engaged in proper form. Avoid making her look awkward, comedic, or framed in any way that minimizes her body or treats it as a punchline. The goal is authentic strength, capability, and presence — a real athlete in her practice. COLOR PALETTE: Soft sage green, dusty mauve, or charcoal from the athletic wear, fair flushed skin tones, brown hair, warm beige and cream from the studio interior, hints of plant greens, pale wood floor tones, soft white walls. ASPECT RATIO: vertical 9:16, full-body or three-quarter framing depending on the chosen pose, with the subject occupying the center of the frame and the studio environment visible around her. NEGATIVE elements to avoid: overly smoothed skin, plastic airbrushed texture, AI-perfect expression, frozen mannequin face, studio glamour lighting, fashion model posing, mirror selfie, phone visible in hand, artificial bokeh, oversaturated colors, harsh flash, staged influencer composition, distorted hands, extra fingers, revealing or sexualized clothing, sports bra alone without top covering, exposed midriff above natural waist, lingerie-style activewear, body-focused framing that minimizes the workout context, mocking or comedic framing of her body, unrealistic muscle definition or unrealistic body proportions, awkward strained pose, improper pilates form, readable real-world brand logos on equipment, garbled text on signage, empty unrealistic studio, cartoonish proportions, harsh shadows, dramatic cinematic lighting that doesn't match a real studio.
+```
+
+---
+
+### #25 Ultra Realistic Cozy Kitchen Portrait Same Girl
+
+| View 1 | View 2 |
+| --- | --- |
+| <img src="assets/gpt-image-2-x-discussions/ultra-realistic-cozy-kitchen-portrait-same-girl-1.jpg" alt="Ultra Realistic Cozy Kitchen Portrait Same Girl 1" width="220"> | <img src="assets/gpt-image-2-x-discussions/ultra-realistic-cozy-kitchen-portrait-same-girl-2.jpg" alt="Ultra Realistic Cozy Kitchen Portrait Same Girl 2" width="220"> |
+
+- **Author:** [Meem](https://x.com/mehvishs25)
+- **Source:** [X](https://x.com/mehvishs25/status/2055480122258661715)
+- **Published:** May 16, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+Ultra-realistic cozy kitchen portrait of the same girl from the reference image, maintaining identical facial features, hairstyle, soft Korean beauty aesthetic, and overall appearance consistency. She is standing beside the kitchen counter at night, slightly turning toward the camera with a soft playful smile while holding a metal whisk above her shoulder. Wearing an oversized fluffy pastel pink hoodie, sleeves covering part of her hands, cozy feminine aesthetic. Long silky black hair flowing naturally, glossy eyes, soft blush makeup, natural skin texture, dreamy youthful Korean beauty style. Warm ambient kitchen lighting mixed with subtle iPhone flash photography for realistic highlights and soft cinematic shadows. Modern compact Korean apartment kitchen with cream countertops, pastel baking tools, mixing bowls with cake batter, flour bags, cute pink kitchen accessories, tiny warm table lamp, photo cards on the wall, soft decorative flowers, nighttime city lights visible through the window. Romantic slice-of-life atmosphere, candid pose, cozy late-night baking vibe, soft pink and cream color palette, shallow depth of field, cinematic framing, highly detailed, photorealistic Korean room aesthetic, intimate warm mood, realistic flash photography, soft glow, lifestyle editorial feel, maintaining strong facial consistency with the reference character.
+```
+
+---
+
+### #26 Ultra Realistic Cozy Living Room Portrait Beautiful
+
+| View 1 | View 2 | View 3 |
+| --- | --- | --- |
+| <img src="assets/gpt-image-2-x-discussions/ultra-realistic-cozy-living-room-portrait-beautiful-1.jpg" alt="Ultra Realistic Cozy Living Room Portrait Beautiful 1" width="220"> | <img src="assets/gpt-image-2-x-discussions/ultra-realistic-cozy-living-room-portrait-beautiful-2.jpg" alt="Ultra Realistic Cozy Living Room Portrait Beautiful 2" width="220"> | <img src="assets/gpt-image-2-x-discussions/ultra-realistic-cozy-living-room-portrait-beautiful-3.jpg" alt="Ultra Realistic Cozy Living Room Portrait Beautiful 3" width="220"> |
+| <img src="assets/gpt-image-2-x-discussions/ultra-realistic-cozy-living-room-portrait-beautiful-4.jpg" alt="Ultra Realistic Cozy Living Room Portrait Beautiful 4" width="220"> |   |   |
+
+- **Author:** [Johnn](https://x.com/john_my07)
+- **Source:** [X](https://x.com/john_my07/status/2055497854660362286)
+- **Published:** May 16, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+Ultra-realistic cozy living room portrait of a beautiful Korean woman sitting sideways on a soft cream-colored couch at night, turning gently over her shoulder toward the camera with a soft shy smile. Legs mostly hidden from the frame by the oversized fluffy pastel pink hoodie and couch angle, creating a cozy modest composition. Long silky black hair flowing naturally down her back, glossy eyes, soft blush makeup, natural skin texture, dreamy youthful Korean beauty aesthetic. Warm ambient apartment lighting mixed with subtle realistic iPhone flash photography for soft highlights and cinematic shadows. Cozy Korean-style living room with cream furniture, fluffy blankets, soft pillows, candles, warm table lamps, pastel flowers, cute photo cards on the wall, aesthetic coffee table decor, fashion books, soft curtains, and nighttime city lights glowing outside large windows. Romantic slice-of-life atmosphere, intimate late-night mood, candid relaxed pose, cozy feminine aesthetic, soft pink and cream tones, shallow depth of field, cinematic composition, highly detailed, photorealistic Korean apartment vibe, soft glow, lifestyle editorial photography, calm comforting atmosphere.
+```
+
+---
+
+### #27 Ultra Realistic Fifa World Cup Final Live
+
+| View 1 | View 2 |
+| --- | --- |
+| <img src="assets/gpt-image-2-x-discussions/ultra-realistic-fifa-world-cup-final-live-1.jpg" alt="Ultra Realistic Fifa World Cup Final Live 1" width="220"> | <img src="assets/gpt-image-2-x-discussions/ultra-realistic-fifa-world-cup-final-live-2.jpg" alt="Ultra Realistic Fifa World Cup Final Live 2" width="220"> |
+
+- **Author:** [Shami](https://x.com/ShamiWeb3)
+- **Source:** [X](https://x.com/ShamiWeb3/status/2055452248931721220)
+- **Published:** May 16, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+Ultra-realistic FIFA World Cup Final live broadcast at a massive floodlit stadium at night. Use the uploaded image ONLY as inspiration for stadium atmosphere, crowd density, sports broadcast framing, cinematic lighting, and telephoto camera style. Visual style: authentic FIFA World Cup television broadcast with live scorebug, running match clock, LIVE indicator, sports ticker, subtle TV grain, slight chromatic aberration, HD compression artifacts, LED stadium reflections, realistic crowd atmosphere. Multiple 400mm–600mm telephoto broadcast cameras with extreme telephoto compression, creamy cinematic bokeh, flattened background depth, razor-thin depth of field, slow telephoto push-ins, and realistic handheld sports-broadcast motion. 0:00–0:04 — The woman sits beside her boyfriend near the front-row pitch barrier, laughing and talking naturally while stadium chants echo around them. Wind softly moves her balayage lob haircut beneath the floodlights. Crowd heavily compressed into creamy telephoto bokeh. 0:04–0:07 — A football suddenly deflects toward the crowd at high speed. Nearby fans react in shock. She instantly notices the incoming ball. 0:07–0:10 — She catches the football smoothly while seated near the barrier. Her boyfriend reacts with disbelief and excitement. Crowd gasps while commentators shout realistically: “WHAT A CATCH!” 0:10–0:15 — She confidently climbs over the advertising barrier and lands elegantly onto the pitch. Broadcast cameras quickly follow her movement like a real live FIFA production. She begins lightly dribbling as crowd intensity rises. 0:15–0:19 — She dribbles forward with realistic professional football control. A defender rushes toward her. She performs a sleek body feint and smoothly dodges him while grass particles rise naturally beneath her cleats. 0:19–0:23 — Dynamic live broadcast cuts as she performs realistic football skills: step-over, nutmeg, heel-tap direction change, quick acceleration burst. Players react with surprise while realism remains grounded. 0:23–0:27 — She enters the penalty area. Goalkeeper charges forward. She fakes a shot, shifts left elegantly, and curls the football beautifully into the top corner. Net ripples realistically as the stadium explodes. 0:27–0:30 — Heroic broadcast close-up. Entire stadium erupts. Her boyfriend celebrates wildly from the stands. She laughs breathlessly near the goal while cameras surround her under dramatic floodlights. Final slow telephoto push-in toward her smiling face. Audio throughout: realistic football crowd chants, whistles, commentators, player shouts, cleats on grass, football impact sounds, natural British dialogue, crowd explosions after the goal, authentic live sports broadcast energy.
+```
+
+---
+
+### #28 Use My Uploaded Image As Face Reference
+
+<img src="assets/gpt-image-2-x-discussions/use-my-uploaded-image-as-face-reference-1.jpg" alt="Use My Uploaded Image As Face Reference" width="440">
+
+- **Author:** [Harboris](https://x.com/harboriis)
+- **Source:** [X](https://x.com/harboriis/status/2055473321035399313)
+- **Published:** May 16, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+Use my uploaded image as the face reference. Create a bold monochrome streetwear editorial poster featuring the uploaded person in oversized urban fashion, relaxed stance, hands in pockets, layered baggy clothing, sneakers, and confident rebellious attitude. Main theme keyword: "[KEYWORD]". Use giant condensed typography behind the subject, handwritten signature-style script overlay, minimalist white studio background, gritty texture details, cinematic shadows, and luxury music-magazine aesthetics inspired by modern fashion campaigns. Black-and-white high-contrast photography style, full-body composition, eye-level angle, 85mm lens, ultra-sharp detail, soft studio lighting with subtle grain, premium viral poster design optimized for fashion and music culture content.
+```
+
+---
+
+### #29 Use Uploaded Portrait Only As Identity Hairstyle
+
+<img src="assets/gpt-image-2-x-discussions/use-uploaded-portrait-only-as-identity-hairstyle-1.jpg" alt="Use Uploaded Portrait Only As Identity Hairstyle" width="440">
+
+- **Author:** [Shinning](https://x.com/Shinning1010)
+- **Source:** [X](https://x.com/Shinning1010/status/2055493256092561816)
+- **Published:** May 16, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+Use the uploaded portrait only as the identity and hairstyle reference. Preserve the person’s facial identity, face shape, facial features, skin tone, natural asymmetry, hairstyle, hair volume, hair length, and general body proportions accurately. Do not copy the original background, clothing, lighting, pose, or image quality from the uploaded portrait. Create a hyper-realistic real-life smartphone photo taken inside a dark movie theater after a film screening. The image should feel like a candid first-person POV date snapshot, not a studio portrait. The camera is positioned slightly above and in front of the subject, using an ultra-wide smartphone lens with strong direct flash. The subject stands on the cinema aisle stairs, looking directly into the camera with a calm, soft, slightly shy expression. One hand reaches toward the camera and holds the photographer’s hand in the foreground, creating an intimate “follow me” POV composition. The other hand holds a bucket of popcorn. Keep the hand-holding gesture natural, with realistic fingers, wrist angle, skin texture, and perspective. The background is a large cinema screen showing the end credits of a movie. Replace all text on the screen with clean readable English movie-credit style text, such as “THE END”, “A FILM BY SHINNING STUDIO”, “CAST”, “DIRECTED BY”, “CINEMATOGRAPHY”, “SPECIAL THANKS”, and “SEE YOU NEXT TIME”. The text should look like real movie credits projected on a screen, slightly blurred by distance and low light, not like a watermark or logo. The theater should include rows of dark red cinema seats, scattered audience members standing or sitting after the movie, dim ambient lighting, dark walls, subtle red side lights, and realistic cinema atmosphere. The subject wears a clean youthful cinema-date outfit inspired by a neat white shirt, dark tie or ribbon, and dark pleated skirt or coordinated casual outfit, but adapt the clothing naturally to the uploaded portrait’s style. Do not make the outfit overly revealing. Visual style: realistic live-action photography, iPhone direct-flash snapshot, low-light cinema environment, slight grain, soft motion blur, realistic skin texture, natural shadows, authentic flash highlights, imperfect handheld framing, real-world depth and perspective. The final image should feel like a real photo taken by a phone inside a movie theater, not an illustration, anime, or polished studio render Aspect ratio: vertical portrait photo, social-media friendly composition. Negative Prompt： watermark, logo, AI-generated label, Chinese watermark, fake app watermark, unreadable messy text, random gibberish text, duplicated text, anime, manga, cartoon, 3D render, doll-like face, plastic skin, over-smoothed skin, beauty-filter face, unrealistic eyes, deformed face, wrong identity, changed hairstyle, duplicate person, extra hands, missing fingers, extra fingers, broken fingers, fused fingers, distorted wrist, unnatural hand-holding pose, bad arm anatomy, disconnected body parts, overexposed face, harsh blown-out skin, flat lighting, studio background, empty theater, unrealistic cinema screen, incorrect perspective, overly sharp background, low-quality render, blurry face, distorted popcorn bucket, floating objects, messy composition, sexualized outfit, overly revealing clothing
+```
+
+---
+
+### #30 Use User Uploaded Image As Only Subject
+
+| View 1 | View 2 |
+| --- | --- |
+| <img src="assets/gpt-image-2-x-discussions/use-user-uploaded-image-as-only-subject-1.jpg" alt="Use User Uploaded Image As Only Subject 1" width="220"> | <img src="assets/gpt-image-2-x-discussions/use-user-uploaded-image-as-only-subject-2.jpg" alt="Use User Uploaded Image As Only Subject 2" width="220"> |
+
+- **Author:** [Kashberg](https://x.com/Kashberg_0)
+- **Source:** [X](https://x.com/Kashberg_0/status/2055496895594991754)
+- **Published:** May 16, 2026
+- **Languages:** en
+
+**Prompt:**
+
+```text
+Use the user uploaded image as the only subject reference. Transform the person in the uploaded image into a realistic LEGO style minifigure while preserving their recognizable identity and outfit. Preserve the subject's facial likeness as much as possible within LEGO minifigure design limits, maintaining the same hairstyle and hair color adapted into a LEGO hairpiece, facial expression, clothing colors, clothing design and patterns, and any visible accessories. The result should clearly represent the same person translated into LEGO form. The character must follow authentic LEGO minifigure proportions, including a cylindrical yellow or skin tone LEGO style head, simple printed facial features adapted from the subject, a block shaped torso with printed clothing details, standard LEGO minifigure arms with curved hands, short LEGO minifigure legs, and a distinct molded plastic hairpiece matching the subject's hairstyle. Render the figure using realistic LEGO plastic material with a slight glossy sheen, subtle molded seams, and natural toy surface reflections. The face and torso should include printed details typical of LEGO minifigures, and the hairpiece should appear as molded plastic. The final image should be a high quality realistic 3D toy render with soft diffused studio lighting, subtle shadows that emphasize shape and plastic texture, and clean sharp focus with crisp detail. The framing must show the full body minifigure from head to feet in a centered composition with the entire figure fully visible. Use a plain white background with no scenery, no props, and no additional elements. The final style should feel like a photorealistic LEGO minifigure toy render with highly detailed plastic texture and studio lighting
+```
+
+---
+
+### #31 Design 4 5 Premium Collectible Postal Stamp
 
 | View 1 | View 2 |
 | --- | --- |
@@ -70,7 +625,7 @@ Design a ‘4:5’ premium collectible postal-stamp poster for [daraa] blending 
 
 ---
 
-### #2 Do This Anti Gravity Drive Root Invention
+### #32 Do This Anti Gravity Drive Root Invention
 
 <img src="assets/gpt-image-2-x-discussions/do-this-anti-gravity-drive-root-invention-1.jpg" alt="Do This Anti Gravity Drive Root Invention" width="620">
 
@@ -87,7 +642,7 @@ do this for an anti-gravity drive: :root { --invention: "$groundbreaking_technol
 
 ---
 
-### #3 Ultra Realistic Cinematic Portrait Mysterious Young Alternative
+### #33 Ultra Realistic Cinematic Portrait Mysterious Young Alternative
 
 <img src="assets/gpt-image-2-x-discussions/ultra-realistic-cinematic-portrait-mysterious-young-alternative-1.jpg" alt="Ultra Realistic Cinematic Portrait Mysterious Young Alternative" width="360">
 
@@ -104,7 +659,7 @@ Ultra realistic cinematic portrait of a mysterious young alternative girl sittin
 
 ---
 
-### #4 Create Clean 4X4 Emotional Performance Grid Using
+### #34 Create Clean 4X4 Emotional Performance Grid Using
 
 <img src="assets/gpt-image-2-x-discussions/create-clean-4x4-emotional-performance-grid-using-1.jpg" alt="Create Clean 4X4 Emotional Performance Grid Using" width="540">
 
@@ -121,7 +676,7 @@ Create a clean 4x4 emotional performance grid using the provided character as th
 
 ---
 
-### #5 Create Funny Geometric Cubist Style Vector Caricature
+### #35 Create Funny Geometric Cubist Style Vector Caricature
 
 | View 1 | View 2 | View 3 |
 | --- | --- | --- |
@@ -141,7 +696,7 @@ Create a funny geometric cubist-style vector caricature portrait inspired by mod
 
 ---
 
-### #6 Create Moody Cinematic Portrait Daenarys Targaren One
+### #36 Create Moody Cinematic Portrait Daenarys Targaren One
 
 | View 1 | View 2 |
 | --- | --- |
@@ -160,7 +715,7 @@ Create a moody cinematic portrait of {daenarys targaren}, one of the heroines fr
 
 ---
 
-### #7 Create Premium 1 1 Luxury Fashion Collage
+### #37 Create Premium 1 1 Luxury Fashion Collage
 
 <img src="assets/gpt-image-2-x-discussions/create-premium-1-1-luxury-fashion-collage-1.jpg" alt="Create Premium 1 1 Luxury Fashion Collage" width="540">
 
@@ -177,7 +732,7 @@ Create a premium 1:1 luxury fashion collage advertisement featuring the same bea
 
 ---
 
-### #8 Create Vertical Ps1 Game Cover Erling Haaland
+### #38 Create Vertical Ps1 Game Cover Erling Haaland
 
 | View 1 | View 2 | View 3 |
 | --- | --- | --- |
@@ -197,7 +752,7 @@ Create a vertical PS1 game cover of Erling Haaland inspired by FIFA26 designed w
 
 ---
 
-### #9 Do This 4 Vegetables Kids Hate Heat
+### #39 Do This 4 Vegetables Kids Hate Heat
 
 <img src="assets/gpt-image-2-x-discussions/do-this-4-vegetables-kids-hate-heat-1.jpg" alt="Do This 4 Vegetables Kids Hate Heat" width="540">
 
@@ -214,7 +769,7 @@ do this for 4 vegetables kids hate to heat, 1080x1080: stealth_veggie_hack = ( t
 
 ---
 
-### #10 Give Me Ultra Realistic Professional 10 Shot
+### #40 Give Me Ultra Realistic Professional 10 Shot
 
 <img src="assets/gpt-image-2-x-discussions/give-me-ultra-realistic-professional-10-shot-1.jpg" alt="Give Me Ultra Realistic Professional 10 Shot" width="620">
 
@@ -231,7 +786,7 @@ do this for 4 vegetables kids hate to heat, 1080x1080: stealth_veggie_hack = ( t
 
 ---
 
-### #11 Make This Image Photorealistic Keep Color Grading
+### #41 Make This Image Photorealistic Keep Color Grading
 
 | View 1 | View 2 | View 3 |
 | --- | --- | --- |
@@ -250,7 +805,7 @@ Make this image photorealistic, keep the color grading the same, REALISTIC TEXTU
 
 ---
 
-### #12 Man Is Wearing All Black Premium Athletic
+### #42 Man Is Wearing All Black Premium Athletic
 
 <img src="assets/gpt-image-2-x-discussions/man-is-wearing-all-black-premium-athletic-1.jpg" alt="Man Is Wearing All Black Premium Athletic" width="620">
 
@@ -267,7 +822,7 @@ The man is wearing an all black premium athletic outfit, fitted round neck sweat
 
 ---
 
-### #13 Meta Prompt Version V3 3 3 Active
+### #43 Meta Prompt Version V3 3 3 Active
 
 | View 1 | View 2 | View 3 |
 | --- | --- | --- |
@@ -287,7 +842,7 @@ The man is wearing an all black premium athletic outfit, fitted round neck sweat
 
 ---
 
-### #14 Paste My Prompt Add Your Image Prompt
+### #44 Paste My Prompt Add Your Image Prompt
 
 <img src="assets/gpt-image-2-x-discussions/paste-my-prompt-add-your-image-prompt-1.jpg" alt="Paste My Prompt Add Your Image Prompt" width="440">
 
@@ -304,7 +859,7 @@ Design a 4:5 conceptual engagement ring campaign poster inspired by the attached
 
 ---
 
-### #15 Quiet Documentary Portrait Middle Aged Thai Woman
+### #45 Quiet Documentary Portrait Middle Aged Thai Woman
 
 | View 1 | View 2 |
 | --- | --- |
@@ -323,7 +878,7 @@ A quiet documentary portrait of a middle-aged Thai woman tending her stall deep 
 
 ---
 
-### #16 Reference Image Use Provided Koznar Tech
+### #46 Reference Image Use Provided Koznar Tech
 
 <img src="assets/gpt-image-2-x-discussions/reference-image-use-provided-koznar-tech-1-1.jpg" alt="Reference Image Use Provided Koznar Tech" width="620">
 
@@ -340,7 +895,7 @@ REFERENCE IMAGE: Use the provided KOZNAR Tech-1 Hi reference image and replicate
 
 ---
 
-### #17 Ultra Cinematic Luxury Portrait Confident Girl Boss
+### #47 Ultra Cinematic Luxury Portrait Confident Girl Boss
 
 <img src="assets/gpt-image-2-x-discussions/ultra-cinematic-luxury-portrait-confident-girl-boss-1.jpg" alt="Ultra Cinematic Luxury Portrait Confident Girl Boss" width="440">
 
@@ -357,7 +912,7 @@ Ultra cinematic luxury portrait of a confident girl boss with short messy golden
 
 ---
 
-### #18 Ultra Detailed Cinematic Mafia Style Pizza Brand
+### #48 Ultra Detailed Cinematic Mafia Style Pizza Brand
 
 | View 1 | View 2 | View 3 |
 | --- | --- | --- |
@@ -376,7 +931,7 @@ Ultra-detailed cinematic mafia-style pizza brand crossover poster, gritty 1930s 
 
 ---
 
-### #19 Use Uploaded Photo As Identity Reference Turn
+### #49 Use Uploaded Photo As Identity Reference Turn
 
 <img src="assets/gpt-image-2-x-discussions/use-uploaded-photo-as-identity-reference-turn-1.jpg" alt="Use Uploaded Photo As Identity Reference Turn" width="620">
 
@@ -393,7 +948,7 @@ Use the uploaded photo as the identity reference. Turn it into a realistic color
 
 ---
 
-### #20 Wildly Colorful Adventurous Vertical Poster Bursting Tropical
+### #50 Wildly Colorful Adventurous Vertical Poster Bursting Tropical
 
 <img src="assets/gpt-image-2-x-discussions/wildly-colorful-adventurous-vertical-poster-bursting-tropical-1.jpg" alt="Wildly Colorful Adventurous Vertical Poster Bursting Tropical" width="360">
 
@@ -410,7 +965,7 @@ A wildly colorful and adventurous vertical poster bursting with tropical jungle 
 
 ---
 
-### #21 Young Boy Sitting Stool Wearing Beige Hoodie
+### #51 Young Boy Sitting Stool Wearing Beige Hoodie
 
 <img src="assets/gpt-image-2-x-discussions/young-boy-sitting-stool-wearing-beige-hoodie-1.jpg" alt="Young Boy Sitting Stool Wearing Beige Hoodie" width="440">
 
@@ -427,7 +982,7 @@ A young boy sitting on a stool, wearing a beige hoodie and black pants, calm con
 
 ---
 
-### #22 2X2 Grid Do This 4 Famous Human
+### #52 2X2 Grid Do This 4 Famous Human
 
 <img src="assets/gpt-image-2-x-discussions/2x2-grid-do-this-4-famous-human-1.jpg" alt="2X2 Grid Do This 4 Famous Human" width="540">
 
@@ -444,7 +999,7 @@ A young boy sitting on a stool, wearing a beige hoodie and black pants, calm con
 
 ---
 
-### #23 Chatgpt Prompt Create Highly Detailed Cancer Zodiac
+### #53 Chatgpt Prompt Create Highly Detailed Cancer Zodiac
 
 | View 1 | View 2 | View 3 |
 | --- | --- | --- |
@@ -464,7 +1019,7 @@ Create a highly detailed Cancer zodiac-inspired aesthetic poster with a complete
 
 ---
 
-### #24 Chatgpt Prompt Vertical Poster Collage Design Beige
+### #54 Chatgpt Prompt Vertical Poster Collage Design Beige
 
 <img src="assets/gpt-image-2-x-discussions/chatgpt-prompt-vertical-poster-collage-design-beige-1.jpg" alt="Chatgpt Prompt Vertical Poster Collage Design Beige" width="360">
 
@@ -481,7 +1036,7 @@ Vertical poster collage design, beige background, four stacked horizontal rounde
 
 ---
 
-### #25 Cinematic Vertical Collage Featuring Japanese Woman Elegant
+### #55 Cinematic Vertical Collage Featuring Japanese Woman Elegant
 
 <img src="assets/gpt-image-2-x-discussions/cinematic-vertical-collage-featuring-japanese-woman-elegant-1.jpg" alt="Cinematic Vertical Collage Featuring Japanese Woman Elegant" width="540">
 
@@ -498,7 +1053,7 @@ Cinematic vertical collage featuring a Japanese woman in elegant fashion capture
 
 ---
 
-### #26 Create Cinematic Realistic Character Design Board High
+### #56 Create Cinematic Realistic Character Design Board High
 
 | View 1 | View 2 |
 | --- | --- |
@@ -517,7 +1072,7 @@ Create a cinematic, realistic character design board for a high-budget film prod
 
 ---
 
-### #27 Create High End Cinematic Character Development Board
+### #57 Create High End Cinematic Character Development Board
 
 <img src="assets/gpt-image-2-x-discussions/create-high-end-cinematic-character-development-board-1.jpg" alt="Create High End Cinematic Character Development Board" width="540">
 
@@ -534,7 +1089,7 @@ Create a high-end cinematic character development board for a grounded sci-fi fi
 
 ---
 
-### #28 Create Premium Healthy Breakfast Flat Lay Advertising
+### #58 Create Premium Healthy Breakfast Flat Lay Advertising
 
 | View 1 | View 2 |
 | --- | --- |
@@ -553,7 +1108,7 @@ Create a premium healthy breakfast flat-lay advertising poster for [BRAND NAME] 
 
 ---
 
-### #29 Create Premium Square Reference Style Outdoor Gear
+### #59 Create Premium Square Reference Style Outdoor Gear
 
 <img src="assets/gpt-image-2-x-discussions/create-premium-square-reference-style-outdoor-gear-1.jpg" alt="Create Premium Square Reference Style Outdoor Gear" width="540">
 
@@ -570,7 +1125,7 @@ Create a premium square “reference-style outdoor gear infographic” centered 
 
 ---
 
-### #30 Create Storyboard Sheet Clear Step By Step
+### #60 Create Storyboard Sheet Clear Step By Step
 
 <img src="assets/gpt-image-2-x-discussions/create-storyboard-sheet-clear-step-by-step-1.jpg" alt="Create Storyboard Sheet Clear Step By Step" width="620">
 
@@ -587,7 +1142,7 @@ Create a storyboard sheet with clear step-by-step cinematic frames of a cute chu
 
 ---
 
-### #31 Create Ultra Detailed Vintage Postage Stamp Style
+### #61 Create Ultra Detailed Vintage Postage Stamp Style
 
 | View 1 | View 2 |
 | --- | --- |
@@ -606,7 +1161,7 @@ Create an ultra-detailed vintage postage stamp style travel illustration based o
 
 ---
 
-### #32 Create Ultra High Resolution Swiss Modernist Typography
+### #62 Create Ultra High Resolution Swiss Modernist Typography
 
 | View 1 | View 2 | View 3 |
 | --- | --- | --- |
@@ -626,7 +1181,7 @@ Create an ultra-high-resolution Swiss modernist typography travel poster for BAN
 
 ---
 
-### #33 Create Ultra Realistic Cinematic 8K Image High
+### #63 Create Ultra Realistic Cinematic 8K Image High
 
 <img src="assets/gpt-image-2-x-discussions/create-ultra-realistic-cinematic-8k-image-high-1.jpg" alt="Create Ultra Realistic Cinematic 8K Image High" width="540">
 
@@ -643,7 +1198,7 @@ Create an ultra-realistic, cinematic 8K image with high-contrast dramatic lighti
 
 ---
 
-### #34 Create Ultra Realistic Photography Ultra Detail 8K
+### #64 Create Ultra Realistic Photography Ultra Detail 8K
 
 | View 1 | View 2 | View 3 |
 | --- | --- | --- |
@@ -662,7 +1217,7 @@ Create ultra-realistic photography, ultra-detail, 8K UHD, Medium portrait shot o
 
 ---
 
-### #35 Edit This Photo Don T Change Face
+### #65 Edit This Photo Don T Change Face
 
 | View 1 | View 2 |
 | --- | --- |
@@ -681,7 +1236,7 @@ Edit this photo and don't change the face, portrait 9:16. A 9-frame fashion port
 
 ---
 
-### #36 Elegant Portrait Collage Artwork Vertical Format Featuring
+### #66 Elegant Portrait Collage Artwork Vertical Format Featuring
 
 <img src="assets/gpt-image-2-x-discussions/elegant-portrait-collage-artwork-vertical-format-featuring-1.jpg" alt="Elegant Portrait Collage Artwork Vertical Format Featuring" width="540">
 
@@ -698,7 +1253,7 @@ Elegant portrait collage artwork in vertical format featuring a graceful Japanes
 
 ---
 
-### #37 Epic Anime Character Poster Design Inspired By
+### #67 Epic Anime Character Poster Design Inspired By
 
 | View 1 | View 2 | View 3 |
 | --- | --- | --- |
@@ -717,7 +1272,7 @@ Epic anime character poster design inspired by classic manga cover layouts, feat
 
 ---
 
-### #38 Expressionist Sketch Portrait Subject Name Enter Name
+### #68 Expressionist Sketch Portrait Subject Name Enter Name
 
 <img src="assets/gpt-image-2-x-discussions/expressionist-sketch-portrait-subject-name-enter-name-1.jpg" alt="Expressionist Sketch Portrait Subject Name Enter Name" width="440">
 
@@ -734,7 +1289,7 @@ EXPRESSIONIST SKETCH PORTRAIT Subject name: {Enter Name Here} Create a 4:5 verti
 
 ---
 
-### #39 Features Exact Model Your Reference Dark Wavy
+### #69 Features Exact Model Your Reference Dark Wavy
 
 | View 1 | View 2 |
 | --- | --- |
@@ -753,7 +1308,7 @@ Features the exact model from your reference dark wavy hair, defined beard, inte
 
 ---
 
-### #40 Generate Illustration Me As You Imagine It
+### #70 Generate Illustration Me As You Imagine It
 
 <img src="assets/gpt-image-2-x-discussions/generate-illustration-me-as-you-imagine-it-1.jpg" alt="Generate Illustration Me As You Imagine It" width="440">
 
@@ -770,7 +1325,7 @@ Generate an illustration of "me" as you imagine it. Features include a Japanese 
 
 ---
 
-### #41 Gpt Image 2
+### #71 Gpt Image 2
 
 | View 1 | View 2 |
 | --- | --- |
@@ -789,7 +1344,7 @@ Generate an illustration of "me" as you imagine it. Features include a Japanese 
 
 ---
 
-### #42 High Definition Photorealistic Portrait Shot 1
+### #72 High Definition Photorealistic Portrait Shot 1
 
 | View 1 | View 2 |
 | --- | --- |
@@ -808,7 +1363,7 @@ Generate an illustration of "me" as you imagine it. Features include a Japanese 
 
 ---
 
-### #43 Image Generation Prompt Subject Appearance Young Caucasian
+### #73 Image Generation Prompt Subject Appearance Young Caucasian
 
 <img src="assets/gpt-image-2-x-discussions/image-generation-prompt-subject-appearance-young-caucasian-1.jpg" alt="Image Generation Prompt Subject Appearance Young Caucasian" width="360">
 
@@ -825,7 +1380,7 @@ Generate an illustration of "me" as you imagine it. Features include a Japanese 
 
 ---
 
-### #44 Images Do This Mecca Shanghai 1080X1080 Do
+### #74 Images Do This Mecca Shanghai 1080X1080 Do
 
 | View 1 | View 2 |
 | --- | --- |
@@ -844,7 +1399,7 @@ images, do this for Mecca and Shanghai, 1080x1080, Do this for Paris: <instructi
 
 ---
 
-### #45 Kling 3 0 Ai Prompt Hyper Realistic
+### #75 Kling 3 0 Ai Prompt Hyper Realistic
 
 <img src="assets/gpt-image-2-x-discussions/kling-3-0-ai-prompt-hyper-realistic-1.jpg" alt="Kling 3 0 Ai Prompt Hyper Realistic" width="440">
 
@@ -861,7 +1416,7 @@ Kling 3.0 AI 🍨 Prompt - A hyper-realistic premium ice cream advertisement fea
 
 ---
 
-### #46 Made Storyboard Part 2 Director S Name
+### #76 Made Storyboard Part 2 Director S Name
 
 | View 1 | View 2 |
 | --- | --- |
@@ -880,7 +1435,7 @@ made a storyboard part 2 with the director's name shown as Arif, the story conti
 
 ---
 
-### #47 Matcha Granola Ad Ultra Realistic Premium Food
+### #77 Matcha Granola Ad Ultra Realistic Premium Food
 
 | View 1 | View 2 | View 3 |
 | --- | --- | --- |
@@ -899,7 +1454,7 @@ made a storyboard part 2 with the director's name shown as Arif, the story conti
 
 ---
 
-### #48 Medium Shot Confident Man Fade Haircut Groomed
+### #78 Medium Shot Confident Man Fade Haircut Groomed
 
 <img src="assets/gpt-image-2-x-discussions/medium-shot-confident-man-fade-haircut-groomed-1.jpg" alt="Medium Shot Confident Man Fade Haircut Groomed" width="360">
 
@@ -916,7 +1471,7 @@ made a storyboard part 2 with the director's name shown as Arif, the story conti
 
 ---
 
-### #49 Mesmerizing Abstract 3D Geometric Art Horizontal Banner
+### #79 Mesmerizing Abstract 3D Geometric Art Horizontal Banner
 
 <img src="assets/gpt-image-2-x-discussions/mesmerizing-abstract-3d-geometric-art-horizontal-banner-1.jpg" alt="Mesmerizing Abstract 3D Geometric Art Horizontal Banner" width="620">
 
@@ -933,7 +1488,7 @@ A mesmerizing abstract 3D geometric art horizontal banner, a dramatic compositio
 
 ---
 
-### #50 Minimalist High End Graphic Design Poster Satoru
+### #80 Minimalist High End Graphic Design Poster Satoru
 
 | View 1 | View 2 | View 3 |
 | --- | --- | --- |
@@ -952,7 +1507,7 @@ A minimalist, high-end graphic design poster of Satoru Gojo in an awakened, god-
 
 ---
 
-### #51 Please Transform Entire Image Into Single Decorative
+### #81 Please Transform Entire Image Into Single Decorative
 
 <img src="assets/gpt-image-2-x-discussions/please-transform-entire-image-into-single-decorative-1.jpg" alt="Please Transform Entire Image Into Single Decorative" width="360">
 
@@ -969,7 +1524,7 @@ Please transform the entire image into a single Decorative Folk Flat Illustratio
 
 ---
 
-### #52 Premium Mineral Water Advertisement Poster Featuring Fresh
+### #82 Premium Mineral Water Advertisement Poster Featuring Fresh
 
 <img src="assets/gpt-image-2-x-discussions/premium-mineral-water-advertisement-poster-featuring-fresh-1.jpg" alt="Premium Mineral Water Advertisement Poster Featuring Fresh" width="360">
 
@@ -986,7 +1541,7 @@ A premium mineral water advertisement poster featuring a fresh-faced young woman
 
 ---
 
-### #53 Prompt Is Going Insanely Viral Right Now
+### #83 Prompt Is Going Insanely Viral Right Now
 
 <img src="assets/gpt-image-2-x-discussions/prompt-is-going-insanely-viral-right-now-1.jpg" alt="Prompt Is Going Insanely Viral Right Now" width="440">
 
@@ -1003,7 +1558,7 @@ Create a surreal neo-romantic character artwork inspired by dream photography, c
 
 ---
 
-### #54 Prompt Prompt Photorealistic High Fashion Editorial Portrait
+### #84 Prompt Prompt Photorealistic High Fashion Editorial Portrait
 
 <img src="assets/gpt-image-2-x-discussions/prompt-prompt-photorealistic-high-fashion-editorial-portrait-1.jpg" alt="Prompt Prompt Photorealistic High Fashion Editorial Portrait" width="440">
 
@@ -1020,7 +1575,7 @@ Create a surreal neo-romantic character artwork inspired by dream photography, c
 
 ---
 
-### #55 Prompt Use Case Photorealistic Natural Asset Type
+### #85 Prompt Use Case Photorealistic Natural Asset Type
 
 <img src="assets/gpt-image-2-x-discussions/prompt-use-case-photorealistic-natural-asset-type-1.jpg" alt="Prompt Use Case Photorealistic Natural Asset Type" width="620">
 
@@ -1037,7 +1592,7 @@ Use case: photorealistic-natural Asset type: editorial portrait variant Primary 
 
 ---
 
-### #56 Reference Image Instruction Use Uploaded Product Photo
+### #86 Reference Image Instruction Use Uploaded Product Photo
 
 | View 1 | View 2 |
 | --- | --- |
@@ -1056,7 +1611,7 @@ REFERENCE IMAGE INSTRUCTION: Use the uploaded product photo as the exact source 
 
 ---
 
-### #57 Socialsight Prompt Vibrant Childrens Shoe Advertisement Poster
+### #87 Socialsight Prompt Vibrant Childrens Shoe Advertisement Poster
 
 <img src="assets/gpt-image-2-x-discussions/socialsight-prompt-vibrant-childrens-shoe-advertisement-poster-1.jpg" alt="Socialsight Prompt Vibrant Childrens Shoe Advertisement Poster" width="540">
 
@@ -1073,7 +1628,7 @@ A vibrant children’s shoe advertisement poster featuring a joyful 7-year-old b
 
 ---
 
-### #58 Stylish Asian Young Woman Mid 20S Short
+### #88 Stylish Asian Young Woman Mid 20S Short
 
 | View 1 | View 2 | View 3 |
 | --- | --- | --- |
@@ -1092,7 +1647,7 @@ A stylish Asian young woman, mid-20s, short wavy dark brown bob hair, wearing ro
 
 ---
 
-### #59 Turn This Photo Into Funny Ugly Doodle
+### #89 Turn This Photo Into Funny Ugly Doodle
 
 | View 1 | View 2 |
 | --- | --- |
@@ -1111,7 +1666,7 @@ Turn this photo into a funny ugly doodle drawing. Make it look like: a quick ske
 
 ---
 
-### #60 Ultra Detailed Anime Character Poster Futuristic Streetwear
+### #90 Ultra Detailed Anime Character Poster Futuristic Streetwear
 
 | View 1 | View 2 | View 3 |
 | --- | --- | --- |
@@ -1131,7 +1686,7 @@ Ultra-detailed anime character poster in futuristic streetwear style, inspired b
 
 ---
 
-### #61 Ultra Luxury Perfume Advertisement Noirva Paris Lme
+### #91 Ultra Luxury Perfume Advertisement Noirva Paris Lme
 
 | View 1 | View 2 | View 3 |
 | --- | --- | --- |
@@ -1151,7 +1706,7 @@ Ultra-luxury perfume advertisement for NOIRÉVA PARIS — L’ÂME NOIRE Eau De 
 
 ---
 
-### #62 Ultra Realistic Cozy Japanese Korean Caf Photography
+### #92 Ultra Realistic Cozy Japanese Korean Caf Photography
 
 | View 1 | View 2 | View 3 |
 | --- | --- | --- |
@@ -1171,7 +1726,7 @@ Ultra-luxury perfume advertisement for NOIRÉVA PARIS — L’ÂME NOIRE Eau De 
 
 ---
 
-### #63 Ultra Realistic High Fashion Editorial Portrait Beautiful
+### #93 Ultra Realistic High Fashion Editorial Portrait Beautiful
 
 | View 1 | View 2 |
 | --- | --- |
@@ -1190,7 +1745,7 @@ Ultra-realistic high-fashion editorial portrait of a beautiful young woman stand
 
 ---
 
-### #64 Ultra Realistic Selfie Photo Three Teenage Young
+### #94 Ultra Realistic Selfie Photo Three Teenage Young
 
 | View 1 | View 2 |
 | --- | --- |
@@ -1209,7 +1764,7 @@ Ultra-realistic high-fashion editorial portrait of a beautiful young woman stand
 
 ---
 
-### #65 Ultra Stylized Y2K Inspired Fashion Editorial Poster
+### #95 Ultra Stylized Y2K Inspired Fashion Editorial Poster
 
 <img src="assets/gpt-image-2-x-discussions/ultra-stylized-y2k-inspired-fashion-editorial-poster-1.jpg" alt="Ultra Stylized Y2K Inspired Fashion Editorial Poster" width="360">
 
@@ -1226,7 +1781,7 @@ Ultra-stylized Y2K-inspired fashion editorial poster featuring the same girl fro
 
 ---
 
-### #66 Use Uploaded Reference Image As Strongest Identity
+### #96 Use Uploaded Reference Image As Strongest Identity
 
 <img src="assets/gpt-image-2-x-discussions/use-uploaded-reference-image-as-strongest-identity-1.jpg" alt="Use Uploaded Reference Image As Strongest Identity" width="540">
 
@@ -1243,7 +1798,7 @@ Use the uploaded reference image as the strongest identity anchor. The woman mus
 
 ---
 
-### #67 Visualize 4 Famous Ballet Dancers 2X2 Grid
+### #97 Visualize 4 Famous Ballet Dancers 2X2 Grid
 
 <img src="assets/gpt-image-2-x-discussions/visualize-4-famous-ballet-dancers-2x2-grid-1.jpg" alt="Visualize 4 Famous Ballet Dancers 2X2 Grid" width="620">
 
@@ -1260,7 +1815,7 @@ to visualize 4 famous ballet dancers. 2x2 grid, do this for 4 famous ballet danc
 
 ---
 
-### #68 Visualize History Our Universe Single Calendar Year
+### #98 Visualize History Our Universe Single Calendar Year
 
 <img src="assets/gpt-image-2-x-discussions/visualize-history-our-universe-single-calendar-year-1.jpg" alt="Visualize History Our Universe Single Calendar Year" width="620">
 
@@ -1277,7 +1832,7 @@ to visualize the history of our universe in a single calendar year. A circular t
 
 ---
 
-### #69 Vs Midjourney V8 1 Chatting Prompt Gpt
+### #99 Vs Midjourney V8 1 Chatting Prompt Gpt
 
 | View 1 | View 2 |
 | --- | --- |
@@ -1296,7 +1851,7 @@ A medium shot of two young people standing at a nightclub bar counter facing eac
 
 ---
 
-### #70 Vs Midjourney V8 1 Whisper Prompt Gpt
+### #100 Vs Midjourney V8 1 Whisper Prompt Gpt
 
 | View 1 | View 2 |
 | --- | --- |
@@ -1315,7 +1870,7 @@ A three-quarter shot of two young people seated side by side on a low velvet sof
 
 ---
 
-### #71 Yapper So Just Upload Photo Your Product
+### #101 Yapper So Just Upload Photo Your Product
 
 | View 1 | View 2 | View 3 |
 | --- | --- | --- |
@@ -1335,7 +1890,7 @@ Create a vibrant and eye-catching advertisement showcasing a product in a highly
 
 ---
 
-### #72 Year 2098 Neo Dhaka Became Most Advanced
+### #102 Year 2098 Neo Dhaka Became Most Advanced
 
 <img src="assets/gpt-image-2-x-discussions/year-2098-neo-dhaka-became-most-advanced-1.jpg" alt="Year 2098 Neo Dhaka Became Most Advanced" width="620">
 
@@ -1352,7 +1907,7 @@ In the year 2098, Neo Dhaka became the most advanced city on Earth — powered b
 
 ---
 
-### #73 Young Male Anime Warrior Standing Vast Golden
+### #103 Young Male Anime Warrior Standing Vast Golden
 
 | View 1 | View 2 |
 | --- | --- |
@@ -1371,7 +1926,7 @@ A young male anime warrior standing in a vast golden field of tall wild grass, v
 
 ---
 
-### #74 16 Panel Story Illustration Cute Rounded Picture
+### #104 16 Panel Story Illustration Cute Rounded Picture
 
 <img src="assets/gpt-image-2-x-discussions/16-panel-story-illustration-cute-rounded-picture-1.jpg" alt="16 Panel Story Illustration Cute Rounded Picture" width="620">
 
@@ -1388,7 +1943,7 @@ A 16-panel story illustration in a cute, rounded picture-book art style, featuri
 
 ---
 
-### #75 2X2 Grid 1080X1080 Do This 4 Everyday
+### #105 2X2 Grid 1080X1080 Do This 4 Everyday
 
 <img src="assets/gpt-image-2-x-discussions/2x2-grid-1080x1080-do-this-4-everyday-1.jpg" alt="2X2 Grid 1080X1080 Do This 4 Everyday" width="540">
 
@@ -1405,7 +1960,7 @@ A 16-panel story illustration in a cute, rounded picture-book art style, featuri
 
 ---
 
-### #76 2X2 Grid 16 9 Do This
+### #106 2X2 Grid 16 9 Do This
 
 <img src="assets/gpt-image-2-x-discussions/2x2-grid-16-9-do-this-4-1.jpg" alt="2X2 Grid 16 9 Do This" width="620">
 
@@ -1422,7 +1977,7 @@ A 16-panel story illustration in a cute, rounded picture-book art style, featuri
 
 ---
 
-### #77 Again Generate Detailed 25Ct Coin Inspired By
+### #107 Again Generate Detailed 25Ct Coin Inspired By
 
 <img src="assets/gpt-image-2-x-discussions/again-generate-detailed-25ct-coin-inspired-by-1.jpg" alt="Again Generate Detailed 25Ct Coin Inspired By" width="620">
 
@@ -1439,7 +1994,7 @@ again to generate a detailed 25ct coin inspired by the game universe. Here’s t
 
 ---
 
-### #78 Age Young Adult Shot Style Amateur Iphone
+### #108 Age Young Adult Shot Style Amateur Iphone
 
 <img src="assets/gpt-image-2-x-discussions/age-young-adult-shot-style-amateur-iphone-1.jpg" alt="Age Young Adult Shot Style Amateur Iphone" width="440">
 
@@ -1456,7 +2011,7 @@ again to generate a detailed 25ct coin inspired by the game universe. Here’s t
 
 ---
 
-### #79 Analyze Outfit This Image Detailed Nuanced Way
+### #109 Analyze Outfit This Image Detailed Nuanced Way
 
 | View 1 | View 2 |
 | --- | --- |
@@ -1475,7 +2030,7 @@ Analyze the outfit in this image in a detailed and nuanced way. Describe observa
 
 ---
 
-### #80 Assume First 4 Images Are Sequence Related
+### #110 Assume First 4 Images Are Sequence Related
 
 | View 1 | View 2 | View 3 |
 | --- | --- | --- |
@@ -1495,7 +2050,7 @@ assume the first 4 images are a sequence of related images with common propertie
 
 ---
 
-### #81 Chatgpt Prompt Create Premium High Fashion Editorial
+### #111 Chatgpt Prompt Create Premium High Fashion Editorial
 
 | View 1 | View 2 |
 | --- | --- |
@@ -1514,7 +2069,7 @@ Create a premium high-fashion editorial poster for [BRAND NAME]. TOPIC: [STREETW
 
 ---
 
-### #82 Chatgpt Prompt Create Premium Square Reference Style
+### #112 Chatgpt Prompt Create Premium Square Reference Style
 
 <img src="assets/gpt-image-2-x-discussions/chatgpt-prompt-create-premium-square-reference-style-1.jpg" alt="Chatgpt Prompt Create Premium Square Reference Style" width="540">
 
@@ -1531,7 +2086,7 @@ Create a premium square “reference-style aviation infographic” centered arou
 
 ---
 
-### #83 Chatgpt Prompt Create Vertical Retro Archival City
+### #113 Chatgpt Prompt Create Vertical Retro Archival City
 
 | View 1 | View 2 | View 3 |
 | --- | --- | --- |
@@ -1551,7 +2106,7 @@ Create a vertical retro archival city poster for [CITY NAME], [COUNTRY] featurin
 
 ---
 
-### #84 Chatgptapp Prompt Create Premium Cinematic Infographic Poster
+### #114 Chatgptapp Prompt Create Premium Cinematic Infographic Poster
 
 | View 1 | View 2 | View 3 |
 | --- | --- | --- |
@@ -1571,7 +2126,7 @@ Create a premium cinematic infographic poster collage featuring 4 legendary web 
 
 ---
 
-### #85 Chatgptapp Prompt Ultra Hd Cinematic Infographic Poster
+### #115 Chatgptapp Prompt Ultra Hd Cinematic Infographic Poster
 
 <img src="assets/gpt-image-2-x-discussions/chatgptapp-prompt-ultra-hd-cinematic-infographic-poster-1.jpg" alt="Chatgptapp Prompt Ultra Hd Cinematic Infographic Poster" width="540">
 
@@ -1588,7 +2143,7 @@ Ultra HD cinematic infographic poster collage featuring four famous world monume
 
 ---
 
-### #86 Cinematic Luxury Fashion Campaign Portrait Young Male
+### #116 Cinematic Luxury Fashion Campaign Portrait Young Male
 
 <img src="assets/gpt-image-2-x-discussions/cinematic-luxury-fashion-campaign-portrait-young-male-1.jpg" alt="Cinematic Luxury Fashion Campaign Portrait Young Male" width="360">
 
@@ -1605,7 +2160,7 @@ A cinematic luxury fashion campaign portrait of a young male model standing in a
 
 ---
 
-### #87 Cinematic Survival Thriller Storyboard Prompt Create Premium
+### #117 Cinematic Survival Thriller Storyboard Prompt Create Premium
 
 <img src="assets/gpt-image-2-x-discussions/cinematic-survival-thriller-storyboard-prompt-create-premium-1.jpg" alt="Cinematic Survival Thriller Storyboard Prompt Create Premium" width="620">
 
@@ -1622,7 +2177,7 @@ Cinematic Survival Thriller Storyboard Prompt Create a premium cinematic storybo
 
 ---
 
-### #88 Create 8K Ultra Detailed Minimalist Line Art
+### #118 Create 8K Ultra Detailed Minimalist Line Art
 
 <img src="assets/gpt-image-2-x-discussions/create-8k-ultra-detailed-minimalist-line-art-1.jpg" alt="Create 8K Ultra Detailed Minimalist Line Art" width="360">
 
@@ -1639,7 +2194,7 @@ Create an 8K ultra-detailed minimalist line-art travel poster for [DESTINATION],
 
 ---
 
-### #89 Create Artistic 16 9 Character Identity Board
+### #119 Create Artistic 16 9 Character Identity Board
 
 | View 1 | View 2 |
 | --- | --- |
@@ -1658,7 +2213,7 @@ Create an artistic 16:9 CHARACTER IDENTITY BOARD. [SUBJECT]: use reference image
 
 ---
 
-### #90 Create Cinematic Surreal Scale Portrait Young Woman
+### #120 Create Cinematic Surreal Scale Portrait Young Woman
 
 <img src="assets/gpt-image-2-x-discussions/create-cinematic-surreal-scale-portrait-young-woman-1.jpg" alt="Create Cinematic Surreal Scale Portrait Young Woman" width="440">
 
@@ -1675,7 +2230,7 @@ Create a cinematic surreal scale portrait of a young woman as a graceful giant r
 
 ---
 
-### #91 Create Competition Level 3 4 Vertical Architectural
+### #121 Create Competition Level 3 4 Vertical Architectural
 
 <img src="assets/gpt-image-2-x-discussions/create-competition-level-3-4-vertical-architectural-1.jpg" alt="Create Competition Level 3 4 Vertical Architectural" width="440">
 
@@ -1692,7 +2247,7 @@ Create a cinematic surreal scale portrait of a young woman as a graceful giant r
 
 ---
 
-### #92 Create Cozy Japanese Inspired Whimsical Folk Art
+### #122 Create Cozy Japanese Inspired Whimsical Folk Art
 
 | View 1 | View 2 | View 3 |
 | --- | --- | --- |
@@ -1712,7 +2267,7 @@ Create a cozy Japanese-inspired whimsical folk-art illustration of a cute stylis
 
 ---
 
-### #93 Create Crisp Clean Infographic Storyboard Poster Pasta
+### #123 Create Crisp Clean Infographic Storyboard Poster Pasta
 
 <img src="assets/gpt-image-2-x-discussions/create-crisp-clean-infographic-storyboard-poster-pasta-1.jpg" alt="Create Crisp Clean Infographic Storyboard Poster Pasta" width="620">
 
@@ -1729,7 +2284,7 @@ Create a crisp, clean infographic storyboard poster for THE PASTA MAKER. Wide 16
 
 ---
 
-### #94 Create Crisp Clean Infographic Storyboard Poster Storm
+### #124 Create Crisp Clean Infographic Storyboard Poster Storm
 
 <img src="assets/gpt-image-2-x-discussions/create-crisp-clean-infographic-storyboard-poster-storm-1.jpg" alt="Create Crisp Clean Infographic Storyboard Poster Storm" width="620">
 
@@ -1746,7 +2301,7 @@ Create a crisp, clean infographic storyboard poster for THE STORM BREWER. Wide 1
 
 ---
 
-### #95 Create Crisp Clean Infographic Storyboard Poster Sushi
+### #125 Create Crisp Clean Infographic Storyboard Poster Sushi
 
 <img src="assets/gpt-image-2-x-discussions/create-crisp-clean-infographic-storyboard-poster-sushi-1.jpg" alt="Create Crisp Clean Infographic Storyboard Poster Sushi" width="620">
 
@@ -1763,7 +2318,7 @@ Create a crisp, clean infographic storyboard poster for THE SUSHI CHEF. Wide 16:
 
 ---
 
-### #96 Create High Converting Carousel Image This Brand
+### #126 Create High Converting Carousel Image This Brand
 
 | View 1 | View 2 | View 3 |
 | --- | --- | --- |
@@ -1783,7 +2338,7 @@ Create a high-converting carousel image for this brand [PRODUCT] Ultra-clean, Ap
 
 ---
 
-### #97 Create High Detail 16 Frame Sequence Sheet
+### #127 Create High Detail 16 Frame Sequence Sheet
 
 <img src="assets/gpt-image-2-x-discussions/create-high-detail-16-frame-sequence-sheet-1.jpg" alt="Create High Detail 16 Frame Sequence Sheet" width="540">
 
@@ -1800,7 +2355,7 @@ Create a high-detail 16-frame sequence sheet featuring a beautiful young Korean 
 
 ---
 
-### #98 Create High Detail Portrait Poster Bold Japanese
+### #128 Create High Detail Portrait Poster Bold Japanese
 
 <img src="assets/gpt-image-2-x-discussions/create-high-detail-portrait-poster-bold-japanese-1.jpg" alt="Create High Detail Portrait Poster Bold Japanese" width="360">
 
@@ -1817,7 +2372,7 @@ Create a high-detail portrait poster in a bold Japanese lifestyle-inspired art s
 
 ---
 
-### #99 Create High End Cinematic Character Design Sheet
+### #129 Create High End Cinematic Character Design Sheet
 
 <img src="assets/gpt-image-2-x-discussions/create-high-end-cinematic-character-design-sheet-1.jpg" alt="Create High End Cinematic Character Design Sheet" width="540">
 
@@ -1834,7 +2389,7 @@ Create a high-end cinematic character design sheet intended for a premium film p
 
 ---
 
-### #100 Create High End Fashion Product Advertisement Poster
+### #130 Create High End Fashion Product Advertisement Poster
 
 <img src="assets/gpt-image-2-x-discussions/create-high-end-fashion-product-advertisement-poster-1.jpg" alt="Create High End Fashion Product Advertisement Poster" width="360">
 
@@ -1851,7 +2406,7 @@ Create a high-end fashion product advertisement poster in portrait 4:5 ratio, cl
 
 ---
 
-### #101 Create High Impact 9 16 Vertical E
+### #131 Create High Impact 9 16 Vertical E
 
 <img src="assets/gpt-image-2-x-discussions/create-high-impact-9-16-vertical-e-1.jpg" alt="Create High Impact 9 16 Vertical E" width="360">
 
@@ -1868,7 +2423,7 @@ Create a high-impact 9:16 vertical e-commerce infographic for the Samsung Galaxy
 
 ---
 
-### #102 Create High Quality Vertical Encyclopedia Style Educational
+### #132 Create High Quality Vertical Encyclopedia Style Educational
 
 <img src="assets/gpt-image-2-x-discussions/create-high-quality-vertical-encyclopedia-style-educational-1.jpg" alt="Create High Quality Vertical Encyclopedia Style Educational" width="360">
 
@@ -1885,7 +2440,7 @@ Create a high-quality vertical encyclopedia-style educational infographic titled
 
 ---
 
-### #103 Create Hyper Realistic Live Sports Broadcast Screenshot
+### #133 Create Hyper Realistic Live Sports Broadcast Screenshot
 
 <img src="assets/gpt-image-2-x-discussions/create-hyper-realistic-live-sports-broadcast-screenshot-1.jpg" alt="Create Hyper Realistic Live Sports Broadcast Screenshot" width="620">
 
@@ -1902,7 +2457,7 @@ Create a hyper-realistic live sports broadcast screenshot-style image based on t
 
 ---
 
-### #104 Create Luxury Magazine Cover Portrait Titled Sight
+### #134 Create Luxury Magazine Cover Portrait Titled Sight
 
 | View 1 | View 2 |
 | --- | --- |
@@ -1921,7 +2476,7 @@ Create a luxury magazine cover portrait titled "SIGHT". Show an elegant Asian wo
 
 ---
 
-### #105 Create Photorealistic Premium Product Campaign Poster
+### #135 Create Photorealistic Premium Product Campaign Poster
 
 | View 1 | View 2 | View 3 |
 | --- | --- | --- |
@@ -1941,7 +2496,7 @@ Create a photorealistic premium product campaign poster in a 4:5 vertical aspect
 
 ---
 
-### #106 Create Premium Anime Style Commercial Poster Inspired
+### #136 Create Premium Anime Style Commercial Poster Inspired
 
 | View 1 | View 2 | View 3 |
 | --- | --- | --- |
@@ -1961,7 +2516,7 @@ Create a premium anime-style commercial poster inspired by a real Taiwanese COSM
 
 ---
 
-### #107 Create Premium Magazine Cover Portrait As Ultra
+### #137 Create Premium Magazine Cover Portrait As Ultra
 
 | View 1 | View 2 |
 | --- | --- |
@@ -1980,7 +2535,7 @@ Create a premium magazine-cover portrait as an ultra-tight beauty close-up of an
 
 ---
 
-### #108 Create Premium Modern Editorial Branding Poster Zaroon
+### #138 Create Premium Modern Editorial Branding Poster Zaroon
 
 <img src="assets/gpt-image-2-x-discussions/create-premium-modern-editorial-branding-poster-zaroon-1.jpg" alt="Create Premium Modern Editorial Branding Poster Zaroon" width="360">
 
@@ -1997,7 +2552,7 @@ Create a premium modern editorial branding poster for [ZarOon]. TOPIC: [EDITORIA
 
 ---
 
-### #109 Create Premium Playful Kids Fashion Editorial Poster
+### #139 Create Premium Playful Kids Fashion Editorial Poster
 
 | View 1 | View 2 | View 3 |
 | --- | --- | --- |
@@ -2016,7 +2571,7 @@ Create a premium playful kids-fashion editorial poster for [BRAND NAME]. TOPIC: 
 
 ---
 
-### #110 Create Premium Square Reference Style Wildlife Infographic
+### #140 Create Premium Square Reference Style Wildlife Infographic
 
 <img src="assets/gpt-image-2-x-discussions/create-premium-square-reference-style-wildlife-infographic-1.jpg" alt="Create Premium Square Reference Style Wildlife Infographic" width="540">
 
@@ -2033,7 +2588,7 @@ Create a premium square “reference-style wildlife infographic” centered arou
 
 ---
 
-### #111 Create Stylized Travel Poster Graphic Collage Dubai
+### #141 Create Stylized Travel Poster Graphic Collage Dubai
 
 <img src="assets/gpt-image-2-x-discussions/create-stylized-travel-poster-graphic-collage-dubai-1.jpg" alt="Create Stylized Travel Poster Graphic Collage Dubai" width="360">
 
@@ -2050,7 +2605,7 @@ Create a stylized travel poster / graphic collage for Dubai. The main subject sh
 
 ---
 
-### #112 Create Vertical Mid Century Travel Poster City
+### #142 Create Vertical Mid Century Travel Poster City
 
 | View 1 | View 2 |
 | --- | --- |
@@ -2069,7 +2624,7 @@ Create a vertical mid-century travel poster for [CITY NAME] featuring [LANDMARK]
 
 ---
 
-### #113 Cute Kawaii Style Food Photography Collage Cozy
+### #143 Cute Kawaii Style Food Photography Collage Cozy
 
 | View 1 | View 2 | View 3 |
 | --- | --- | --- |
@@ -2089,7 +2644,7 @@ Cute kawaii-style food photography collage, cozy warm aesthetic, top-down flat l
 
 ---
 
-### #114 Design High End Editorial Travel Poster Illustration
+### #144 Design High End Editorial Travel Poster Illustration
 
 | View 1 | View 2 | View 3 |
 | --- | --- | --- |
@@ -2109,7 +2664,7 @@ Design a high-end editorial travel poster illustration featuring [DESTINATION]. 
 
 ---
 
-### #115 Design Premium Modern Infographic Illustration About Place
+### #145 Design Premium Modern Infographic Illustration About Place
 
 | View 1 | View 2 | View 3 |
 | --- | --- | --- |
@@ -2129,7 +2684,7 @@ Design a premium, modern infographic illustration about [PLACE NAME] in a clean,
 
 ---
 
-### #116 Design Ultra High Resolution Minimalist Line Art
+### #146 Design Ultra High Resolution Minimalist Line Art
 
 | View 1 | View 2 |
 | --- | --- |
@@ -2148,7 +2703,7 @@ Design an ultra-high-resolution minimalist line-art travel poster for [DESTINATI
 
 ---
 
-### #117 Full Shot Highly Detailed Luxury 3D Render
+### #147 Full Shot Highly Detailed Luxury 3D Render
 
 | View 1 | View 2 |
 | --- | --- |
@@ -2167,7 +2722,7 @@ A full shot, highly detailed luxury 3D render of the woman with the reference fa
 
 ---
 
-### #118 Generate High Detail Historical Figure Breakout Statue
+### #148 Generate High Detail Historical Figure Breakout Statue
 
 | View 1 | View 2 | View 3 |
 | --- | --- | --- |
@@ -2187,7 +2742,7 @@ Generate a high-detail "Historical Figure Breakout Statue Archive / 3D Historica
 
 ---
 
-### #119 Generate Ultra High Resolution Minimalist Line Art
+### #149 Generate Ultra High Resolution Minimalist Line Art
 
 | View 1 | View 2 | View 3 |
 | --- | --- | --- |
@@ -2207,7 +2762,7 @@ Generate an ultra-high-resolution minimalist line-art travel poster of [DESTINAT
 
 ---
 
-### #120 Goal Here Is Generate Detailed Street Fighter
+### #150 Goal Here Is Generate Detailed Street Fighter
 
 <img src="assets/gpt-image-2-x-discussions/goal-here-is-generate-detailed-street-fighter-1.jpg" alt="Goal Here Is Generate Detailed Street Fighter" width="620">
 
@@ -2224,7 +2779,7 @@ The goal here is to generate a detailed Street Fighter II arcade machine with mu
 
 ---
 
-### #121 High End Anime Production Character Sheet Featuring
+### #151 High End Anime Production Character Sheet Featuring
 
 <img src="assets/gpt-image-2-x-discussions/high-end-anime-production-character-sheet-featuring-1.jpg" alt="High End Anime Production Character Sheet Featuring" width="540">
 
@@ -2241,7 +2796,7 @@ High-end anime production character sheet featuring a mysterious pirate empress 
 
 ---
 
-### #122 High Fashion Y2K Inspired Editorial Artwork Featuring
+### #152 High Fashion Y2K Inspired Editorial Artwork Featuring
 
 | View 1 | View 2 |
 | --- | --- |
@@ -2260,7 +2815,7 @@ High-fashion Y2K-inspired editorial artwork featuring a stylish young East Asian
 
 ---
 
-### #123 High Fashion Y2K Inspired Editorial Artwork Featuring
+### #153 High Fashion Y2K Inspired Editorial Artwork Featuring
 
 | View 1 | View 2 |
 | --- | --- |
@@ -2279,7 +2834,7 @@ High-fashion Y2K-inspired editorial artwork featuring a stylish young East Asian
 
 ---
 
-### #124 I Am Virgo Create Poster Inspired By
+### #154 I Am Virgo Create Poster Inspired By
 
 <img src="assets/gpt-image-2-x-discussions/i-am-virgo-create-poster-inspired-by-1.jpg" alt="I Am Virgo Create Poster Inspired By" width="360">
 
@@ -2296,7 +2851,7 @@ I am “VIRGO.” Create a poster inspired by Yumi’s Cells with the same soft,
 
 ---
 
-### #125 Minimalist Commercial Ad Featuring Oversized White Gucci
+### #155 Minimalist Commercial Ad Featuring Oversized White Gucci
 
 <img src="assets/gpt-image-2-x-discussions/minimalist-commercial-ad-featuring-oversized-white-gucci-1.jpg" alt="Minimalist Commercial Ad Featuring Oversized White Gucci" width="540">
 
@@ -2313,7 +2868,7 @@ Minimalist commercial ad featuring oversized white GUCCI handbag, ultra-clean de
 
 ---
 
-### #126 Minimalist Travel Poster Destination Iconic Everyday Street
+### #156 Minimalist Travel Poster Destination Iconic Everyday Street
 
 | View 1 | View 2 |
 | --- | --- |
@@ -2332,7 +2887,7 @@ minimalist travel poster for [DESTINATION], iconic everyday street, locals and c
 
 ---
 
-### #127 Offering Two Different Outputs That S Why
+### #157 Offering Two Different Outputs That S Why
 
 | View 1 | View 2 |
 | --- | --- |
@@ -2351,7 +2906,7 @@ PYTHON_SCENE_GRAPH :: PARAMETRIC_CITY_RELIEF class Variables: city = "[CITY]" ci
 
 ---
 
-### #128 Or Even Grok Prompt Name Universal Hand
+### #158 Or Even Grok Prompt Name Universal Hand
 
 | View 1 | View 2 |
 | --- | --- |
@@ -2370,7 +2925,7 @@ PYTHON_SCENE_GRAPH :: PARAMETRIC_CITY_RELIEF class Variables: city = "[CITY]" ci
 
 ---
 
-### #129 Please Turn Whole Image Into Crayon Style
+### #159 Please Turn Whole Image Into Crayon Style
 
 | View 1 | View 2 |
 | --- | --- |
@@ -2389,7 +2944,7 @@ Please turn the whole image into a crayon-style drawing. Simplify the details so
 
 ---
 
-### #130 Premium Minimalist Travel Poster Ultra High Resolution
+### #160 Premium Minimalist Travel Poster Ultra High Resolution
 
 | View 1 | View 2 | View 3 |
 | --- | --- | --- |
@@ -2409,7 +2964,7 @@ Premium Minimalist Travel Poster. Ultra-high-resolution minimalist monoline trav
 
 ---
 
-### #131 Prompt Create Photorealistic Stone Artifact Logo Logo
+### #161 Prompt Create Photorealistic Stone Artifact Logo Logo
 
 | View 1 | View 2 | View 3 |
 | --- | --- | --- |
@@ -2428,7 +2983,7 @@ Create a photorealistic stone artifact with the logo of {LOGO} carved into the s
 
 ---
 
-### #132 Prompt Create Visually Rich Infographic About Sam
+### #162 Prompt Create Visually Rich Infographic About Sam
 
 | View 1 | View 2 |
 | --- | --- |
@@ -2447,7 +3002,7 @@ Create a visually rich infographic about [Sam Altman]. Research their era, key a
 
 ---
 
-### #133 Prompt Is Going Insanely Viral Right Now
+### #163 Prompt Is Going Insanely Viral Right Now
 
 <img src="assets/gpt-image-2-x-discussions/prompt-is-going-insanely-viral-right-now-2.jpg" alt="Prompt Is Going Insanely Viral Right Now" width="540">
 
@@ -2464,7 +3019,7 @@ Turn the attached image into a funny street caricature, like it was drawn by a r
 
 ---
 
-### #134 Realistic Sports Broadcast Screenshot Style Documentary Photo
+### #164 Realistic Sports Broadcast Screenshot Style Documentary Photo
 
 <img src="assets/gpt-image-2-x-discussions/realistic-sports-broadcast-screenshot-style-documentary-photo-1.jpg" alt="Realistic Sports Broadcast Screenshot Style Documentary Photo" width="540">
 
@@ -2481,7 +3036,7 @@ realistic sports broadcast screenshot-style documentary photo set in the spectat
 
 ---
 
-### #135 Retro 90S Collage Style Photography Focal Point
+### #165 Retro 90S Collage Style Photography Focal Point
 
 | View 1 | View 2 |
 | --- | --- |
@@ -2500,7 +3055,7 @@ Retro 90s collage-style photography. The focal point is a woman wearing orange h
 
 ---
 
-### #136 Right Exact Same Prompt Prompt Is Messy
+### #166 Right Exact Same Prompt Prompt Is Messy
 
 | View 1 | View 2 |
 | --- | --- |
@@ -2519,24 +3074,7 @@ right), exact same prompt. Prompt is messy so I do not put it here, but basicall
 
 ---
 
-### #137 Seedance 2 0 Nano Banana Etc Prompts
-
-<img src="assets/gpt-image-2-x-discussions/seedance-2-0-nano-banana-etc-prompts-1.jpg" alt="Seedance 2 0 Nano Banana Etc Prompts" width="540">
-
-- **Author:** [Wandering Corner](https://x.com/WanderingC76)
-- **Source:** [X](https://x.com/WanderingC76/status/2053656584589619391)
-- **Published:** May 11, 2026
-- **Languages:** en
-
-**Prompt:**
-
-```text
-Seedance 2.0, Nano Banana, etc. Prompts are already divided into many groups such as UI &amp; Graphic, Poster Design, Product &amp; Brand, Videos, Photography, Illustration &amp; 3D, Food &amp; Drink. Save it now! Link in the comments below 👇
-```
-
----
-
-### #138 Serene Visually Captivating Square Wellness Social Media
+### #167 Serene Visually Captivating Square Wellness Social Media
 
 <img src="assets/gpt-image-2-x-discussions/serene-visually-captivating-square-wellness-social-media-1.jpg" alt="Serene Visually Captivating Square Wellness Social Media" width="540">
 
@@ -2553,7 +3091,7 @@ A serene and visually captivating square wellness social media post, a soft drea
 
 ---
 
-### #139 Step 1 Generate Storyboard Gpt Image
+### #168 Step 1 Generate Storyboard Gpt Image
 
 <img src="assets/gpt-image-2-x-discussions/step-1-generate-storyboard-gpt-image-2-1.jpg" alt="Step 1 Generate Storyboard Gpt Image" width="540">
 
@@ -2570,7 +3108,7 @@ A serene and visually captivating square wellness social media post, a soft drea
 
 ---
 
-### #140 Storyboard 30 Outfits 15 Seconds 0
+### #169 Storyboard 30 Outfits 15 Seconds 0
 
 <img src="assets/gpt-image-2-x-discussions/storyboard-30-outfits-15-seconds-0-0-1.jpg" alt="Storyboard 30 Outfits 15 Seconds 0" width="540">
 
@@ -2587,7 +3125,7 @@ Storyboard: “30 Outfits in 15 Seconds” 0.0 – 0.5s | Shot 1 Extreme close-u
 
 ---
 
-### #141 Stylish Young Woman Sits Quietly Among Thousands
+### #170 Stylish Young Woman Sits Quietly Among Thousands
 
 <img src="assets/gpt-image-2-x-discussions/stylish-young-woman-sits-quietly-among-thousands-1.jpg" alt="Stylish Young Woman Sits Quietly Among Thousands" width="620">
 
@@ -2604,7 +3142,7 @@ A stylish young woman sits quietly among thousands of roaring supporters during 
 
 ---
 
-### #142 Surreal Street Style Fashion Scene Three Young
+### #171 Surreal Street Style Fashion Scene Three Young
 
 <img src="assets/gpt-image-2-x-discussions/surreal-street-style-fashion-scene-three-young-1.jpg" alt="Surreal Street Style Fashion Scene Three Young" width="360">
 
@@ -2621,7 +3159,7 @@ A surreal street-style fashion scene of three young men standing side by side on
 
 ---
 
-### #143 Transform Only Food Items Image Into Tiny
+### #172 Transform Only Food Items Image Into Tiny
 
 | View 1 | View 2 |
 | --- | --- |
@@ -2640,7 +3178,7 @@ Transform only the food items in the image into tiny LEGO-style miniature sculpt
 
 ---
 
-### #144 Trendy Modern Social Media Mirror Selfie Collage
+### #173 Trendy Modern Social Media Mirror Selfie Collage
 
 <img src="assets/gpt-image-2-x-discussions/trendy-modern-social-media-mirror-selfie-collage-1.jpg" alt="Trendy Modern Social Media Mirror Selfie Collage" width="440">
 
@@ -2657,7 +3195,7 @@ A trendy modern social-media mirror-selfie collage poster featuring a stylish yo
 
 ---
 
-### #145 Ultra Detailed Fantasy Anime Trading Card Illustration
+### #174 Ultra Detailed Fantasy Anime Trading Card Illustration
 
 | View 1 | View 2 |
 | --- | --- |
@@ -2676,7 +3214,7 @@ Ultra-detailed fantasy anime trading card illustration, vertical composition, pr
 
 ---
 
-### #146 Ultra Premium Cinematic Atlas Visualization Country Designed
+### #175 Ultra Premium Cinematic Atlas Visualization Country Designed
 
 | View 1 | View 2 | View 3 |
 | --- | --- | --- |
@@ -2696,7 +3234,7 @@ An ultra-premium cinematic atlas visualization of [COUNTRY] designed as a luxuri
 
 ---
 
-### #147 Ultra Realistic Cinematic Fashion Editorial Photograph Stunning
+### #176 Ultra Realistic Cinematic Fashion Editorial Photograph Stunning
 
 <img src="assets/gpt-image-2-x-discussions/ultra-realistic-cinematic-fashion-editorial-photograph-stunning-1.jpg" alt="Ultra Realistic Cinematic Fashion Editorial Photograph Stunning" width="540">
 
@@ -2713,7 +3251,7 @@ Ultra-realistic cinematic fashion editorial photograph of a stunning young woman
 
 ---
 
-### #148 Ultra Striking Vertical Vintage Market Poster Combining
+### #177 Ultra Striking Vertical Vintage Market Poster Combining
 
 <img src="assets/gpt-image-2-x-discussions/ultra-striking-vertical-vintage-market-poster-combining-1.jpg" alt="Ultra Striking Vertical Vintage Market Poster Combining" width="360">
 
@@ -2730,7 +3268,7 @@ An ultra-striking vertical vintage market poster combining black and white photo
 
 ---
 
-### #149 Use Uploaded Reference Image As Exact Facial
+### #178 Use Uploaded Reference Image As Exact Facial
 
 | View 1 | View 2 | View 3 |
 | --- | --- | --- |
@@ -2750,7 +3288,7 @@ Use the uploaded reference image as the exact facial identity reference. Keep th
 
 ---
 
-### #150 Using All These Images I Would Like
+### #179 Using All These Images I Would Like
 
 | View 1 | View 2 | View 3 |
 | --- | --- | --- |
@@ -2770,7 +3308,7 @@ Using all of these images, I would like you to create a key frame storyboard she
 
 ---
 
-### #151 Using Brand Name Brand Name Create Highly
+### #180 Using Brand Name Brand Name Create Highly
 
 | View 1 | View 2 | View 3 |
 | --- | --- | --- |
@@ -2790,7 +3328,7 @@ Using the brand name “[BRAND NAME]”, create a highly detailed cinematic post
 
 ---
 
-### #152 Using Cinematic Double Exposure Composition As Structural
+### #181 Using Cinematic Double Exposure Composition As Structural
 
 <img src="assets/gpt-image-2-x-discussions/using-cinematic-double-exposure-composition-as-structural-1.jpg" alt="Using Cinematic Double Exposure Composition As Structural" width="440">
 
@@ -2807,7 +3345,7 @@ Using a cinematic double-exposure composition as the structural foundation, AAA 
 
 ---
 
-### #153 Vertical 9 16 Hyper Realistic Editorial Food
+### #182 Vertical 9 16 Hyper Realistic Editorial Food
 
 | View 1 | View 2 |
 | --- | --- |
@@ -2826,7 +3364,7 @@ Vertical 9:16 hyper-realistic editorial food infographic of an Indonesian dish. 
 
 ---
 
-### #154 Via Gpt You Have Work Gpt It
+### #183 Via Gpt You Have Work Gpt It
 
 | View 1 | View 2 | View 3 |
 | --- | --- | --- |
@@ -2845,7 +3383,7 @@ you have to work with GPT and it has to learn how to prompt the image model to k
 
 ---
 
-### #155 Vs Midjourney V8 1 Hows Going Prompt
+### #184 Vs Midjourney V8 1 Hows Going Prompt
 
 | View 1 | View 2 |
 | --- | --- |
@@ -2864,7 +3402,7 @@ A half-body shot of a single young woman leaning forward across a bar counter in
 
 ---
 
-### #156 Vs Midjourney V8 1 Im Waiting You
+### #185 Vs Midjourney V8 1 Im Waiting You
 
 | View 1 | View 2 |
 | --- | --- |
@@ -2883,7 +3421,7 @@ A medium close-up of a single young woman inside a dimly lit Japanese-style bar,
 
 ---
 
-### #157 Vs Midjourney V8 1 Prompt Gpt Image
+### #186 Vs Midjourney V8 1 Prompt Gpt Image
 
 | View 1 | View 2 |
 | --- | --- |
@@ -2902,7 +3440,7 @@ A half-body shot of two young people on a crowded nightclub dance floor, authent
 
 ---
 
-### #158 Watercolor Travel Poster Illustration City Name Busy
+### #187 Watercolor Travel Poster Illustration City Name Busy
 
 | View 1 | View 2 |
 | --- | --- |
@@ -2921,7 +3459,7 @@ Watercolor travel poster illustration of (City Name) busy tropical street scene 
 
 ---
 
-### #159 Whimsical Hand Painted Illustration Cute Red Haired
+### #188 Whimsical Hand Painted Illustration Cute Red Haired
 
 | View 1 | View 2 | View 3 |
 | --- | --- | --- |
@@ -2940,7 +3478,7 @@ Whimsical hand-painted illustration of a cute red-haired girl with rosy cheeks a
 
 ---
 
-### #160 Analyse Uploaded Image Preserve Original Subject Composition
+### #189 Analyse Uploaded Image Preserve Original Subject Composition
 
 | View 1 | View 2 |
 | --- | --- |
@@ -2959,7 +3497,7 @@ Analyse the uploaded image and preserve the original subject, composition, and l
 
 ---
 
-### #161 Breathtaking Ultra Cinematic Luxury Portrait Collage Featuring
+### #190 Breathtaking Ultra Cinematic Luxury Portrait Collage Featuring
 
 <img src="assets/gpt-image-2-x-discussions/breathtaking-ultra-cinematic-luxury-portrait-collage-featuring-1.jpg" alt="Breathtaking Ultra Cinematic Luxury Portrait Collage Featuring" width="440">
 
@@ -2976,7 +3514,7 @@ A breathtaking ultra-cinematic luxury portrait collage featuring one extremely h
 
 ---
 
-### #162 Chatgpt Prompt Create Dreamy Vertical Zodiac Inspired
+### #191 Chatgpt Prompt Create Dreamy Vertical Zodiac Inspired
 
 <img src="assets/gpt-image-2-x-discussions/chatgpt-prompt-create-dreamy-vertical-zodiac-inspired-1.jpg" alt="Chatgpt Prompt Create Dreamy Vertical Zodiac Inspired" width="360">
 
@@ -2993,7 +3531,7 @@ Create a dreamy vertical zodiac-inspired character poster based on the soft emot
 
 ---
 
-### #163 Chatgpt Prompt Create Minimalist Travel Poster Style
+### #192 Chatgpt Prompt Create Minimalist Travel Poster Style
 
 | View 1 | View 2 |
 | --- | --- |
@@ -3012,7 +3550,7 @@ Create a minimalist travel-poster style line art illustration of [CITY NAME], in
 
 ---
 
-### #164 Chatgpt Prompt Create Ultra Detailed Cinematic Anime
+### #193 Chatgpt Prompt Create Ultra Detailed Cinematic Anime
 
 | View 1 | View 2 |
 | --- | --- |
@@ -3031,7 +3569,7 @@ Create an ultra-detailed cinematic anime illustration in the style of a high-bud
 
 ---
 
-### #165 Chatgpt Prompt Generate Clean Digital Illustration Full
+### #194 Chatgpt Prompt Generate Clean Digital Illustration Full
 
 | View 1 | View 2 | View 3 |
 | --- | --- | --- |
@@ -3051,7 +3589,7 @@ Generate a clean, digital illustration of a full-art Pokémon TCG card design, v
 
 ---
 
-### #166 Chatgpt Prompt High Fashion Y2K Inspired Editorial
+### #195 Chatgpt Prompt High Fashion Y2K Inspired Editorial
 
 | View 1 | View 2 | View 3 |
 | --- | --- | --- |
@@ -3071,7 +3609,7 @@ High-fashion Y2K-inspired editorial artwork featuring a stylish young East Asian
 
 ---
 
-### #167 Cinematic Portrait Man Picture Preserve 100 Facial
+### #196 Cinematic Portrait Man Picture Preserve 100 Facial
 
 <img src="assets/gpt-image-2-x-discussions/cinematic-portrait-man-picture-preserve-100-facial-1.jpg" alt="Cinematic Portrait Man Picture Preserve 100 Facial" width="360">
 
@@ -3088,7 +3626,7 @@ Cinematic portrait of the man in the picture (preserve 100% facial details of th
 
 ---
 
-### #168 Create Crisp Clean Infographic Storyboard Poster Croissant
+### #197 Create Crisp Clean Infographic Storyboard Poster Croissant
 
 <img src="assets/gpt-image-2-x-discussions/create-crisp-clean-infographic-storyboard-poster-croissant-1.jpg" alt="Create Crisp Clean Infographic Storyboard Poster Croissant" width="620">
 
@@ -3105,7 +3643,7 @@ Create a crisp, clean infographic storyboard poster for THE CROISSANT BAKER. Wid
 
 ---
 
-### #169 Create Dark Cinematic Thriller Film Still East
+### #198 Create Dark Cinematic Thriller Film Still East
 
 <img src="assets/gpt-image-2-x-discussions/create-dark-cinematic-thriller-film-still-east-1.jpg" alt="Create Dark Cinematic Thriller Film Still East" width="620">
 
@@ -3122,7 +3660,7 @@ Create a dark cinematic thriller film still of an East Asian man hiding in a nar
 
 ---
 
-### #170 Create Epic Cinematic Landscape Shot Traditional East
+### #199 Create Epic Cinematic Landscape Shot Traditional East
 
 <img src="assets/gpt-image-2-x-discussions/create-epic-cinematic-landscape-shot-traditional-east-1.jpg" alt="Create Epic Cinematic Landscape Shot Traditional East" width="620">
 
@@ -3139,7 +3677,7 @@ Create an epic cinematic landscape shot of a traditional East Asian temple built
 
 ---
 
-### #171 Create Full Page Colored Manga Illustration Based
+### #200 Create Full Page Colored Manga Illustration Based
 
 <img src="assets/gpt-image-2-x-discussions/create-full-page-colored-manga-illustration-based-1.jpg" alt="Create Full Page Colored Manga Illustration Based" width="360">
 
@@ -3156,7 +3694,7 @@ Create a full-page colored manga illustration based on the person in the referen
 
 ---
 
-### #172 Create High End Modern Advertising Poster Portrait
+### #201 Create High End Modern Advertising Poster Portrait
 
 | View 1 | View 2 | View 3 |
 | --- | --- | --- |
@@ -3176,7 +3714,7 @@ Create a high-end modern advertising poster in portrait format for the attached 
 
 ---
 
-### #173 Create Hyper Detailed Luxury Advertising Poster Cinematic
+### #202 Create Hyper Detailed Luxury Advertising Poster Cinematic
 
 | View 1 | View 2 | View 3 |
 | --- | --- | --- |
@@ -3196,7 +3734,7 @@ Create a hyper-detailed luxury advertising poster in a cinematic miniature-world
 
 ---
 
-### #174 Create Minimalist Ultra High Resolution Travel Poster
+### #203 Create Minimalist Ultra High Resolution Travel Poster
 
 | View 1 | View 2 | View 3 |
 | --- | --- | --- |
@@ -3216,7 +3754,7 @@ Create a minimalist ultra-high-resolution travel poster in line-art style for TO
 
 ---
 
-### #175 Create Premium Editorial Travel Poster Illustration Destination
+### #204 Create Premium Editorial Travel Poster Illustration Destination
 
 | View 1 | View 2 | View 3 |
 | --- | --- | --- |
@@ -3236,7 +3774,7 @@ Create a premium editorial travel poster illustration of [DESTINATION]. Style: f
 
 ---
 
-### #176 Create Ultra Premium 4 5 Cinematic Poster
+### #205 Create Ultra Premium 4 5 Cinematic Poster
 
 <img src="assets/gpt-image-2-x-discussions/create-ultra-premium-4-5-cinematic-poster-1.jpg" alt="Create Ultra Premium 4 5 Cinematic Poster" width="440">
 
@@ -3253,7 +3791,7 @@ Create an ultra-premium 4:5 cinematic poster inspired by Yumi’s Cells, blendin
 
 ---
 
-### #177 Cute Faceless Girl Illustration Modern Flat Cartoon
+### #206 Cute Faceless Girl Illustration Modern Flat Cartoon
 
 | View 1 | View 2 |
 | --- | --- |
@@ -3272,7 +3810,7 @@ Cute faceless girl illustration in modern flat cartoon style, brown messy bun ha
 
 ---
 
-### #178 Cute Romantic Japanese Anime Illustration Young Couple
+### #207 Cute Romantic Japanese Anime Illustration Young Couple
 
 <img src="assets/gpt-image-2-x-discussions/cute-romantic-japanese-anime-illustration-young-couple-1.jpg" alt="Cute Romantic Japanese Anime Illustration Young Couple" width="440">
 
@@ -3289,7 +3827,7 @@ Cute romantic Japanese anime illustration of a young couple kissing on a traditi
 
 ---
 
-### #179 Detailed Watercolor Travel Poster Lively City Street
+### #208 Detailed Watercolor Travel Poster Lively City Street
 
 | View 1 | View 2 | View 3 |
 | --- | --- | --- |
@@ -3309,7 +3847,7 @@ A detailed watercolor travel poster of a lively city street, hand-painted urban 
 
 ---
 
-### #180 Editorial Eyewear Advertisement Surreal Proportions Enormous Futuristic
+### #209 Editorial Eyewear Advertisement Surreal Proportions Enormous Futuristic
 
 <img src="assets/gpt-image-2-x-discussions/editorial-eyewear-advertisement-surreal-proportions-enormous-futuristic-1.jpg" alt="Editorial Eyewear Advertisement Surreal Proportions Enormous Futuristic" width="540">
 
@@ -3326,7 +3864,7 @@ Editorial eyewear advertisement with surreal proportions, enormous futuristic sh
 
 ---
 
-### #181 Fresh Fruit Food Item Dropping Onto Surface
+### #210 Fresh Fruit Food Item Dropping Onto Surface
 
 <img src="assets/gpt-image-2-x-discussions/fresh-fruit-food-item-dropping-onto-surface-1.jpg" alt="Fresh Fruit Food Item Dropping Onto Surface" width="540">
 
@@ -3343,7 +3881,7 @@ A fresh [fruit/food item] dropping onto a surface, creating a subtle splash or b
 
 ---
 
-### #182 Front Facing Medium Close Up Webcam Live
+### #211 Front Facing Medium Close Up Webcam Live
 
 <img src="assets/gpt-image-2-x-discussions/front-facing-medium-close-up-webcam-live-1.jpg" alt="Front Facing Medium Close Up Webcam Live" width="620">
 
@@ -3360,7 +3898,7 @@ A front-facing medium close-up webcam/live-streaming shot of a gamer girl seated
 
 ---
 
-### #183 Function Render Designer Vinyl Toy Subject Anchor
+### #212 Function Render Designer Vinyl Toy Subject Anchor
 
 <img src="assets/gpt-image-2-x-discussions/function-render-designer-vinyl-toy-subject-anchor-1.jpg" alt="Function Render Designer Vinyl Toy Subject Anchor" width="620">
 
@@ -3377,7 +3915,7 @@ Function Render_Designer_Vinyl_Toy ($Subject) Anchor:[Designer Toy $ Subject] ::
 
 ---
 
-### #184 Generate Technical Infographic Object Rendered 45 Degree
+### #213 Generate Technical Infographic Object Rendered 45 Degree
 
 <img src="assets/gpt-image-2-x-discussions/generate-technical-infographic-object-rendered-45-degree-1.jpg" alt="Generate Technical Infographic Object Rendered 45 Degree" width="540">
 
@@ -3394,7 +3932,7 @@ Generate a technical infographic of [OBJECT] rendered from a 45-degree isometric
 
 ---
 
-### #185 High End Portrait Collage Poster Vertical Format
+### #214 High End Portrait Collage Poster Vertical Format
 
 <img src="assets/gpt-image-2-x-discussions/high-end-portrait-collage-poster-vertical-format-1.jpg" alt="High End Portrait Collage Poster Vertical Format" width="540">
 
@@ -3411,7 +3949,7 @@ High-end portrait collage poster in vertical format. The background contains fou
 
 ---
 
-### #186 High Fashion Kawaii Y2K Editorial Poster Featuring
+### #215 High Fashion Kawaii Y2K Editorial Poster Featuring
 
 | View 1 | View 2 | View 3 |
 | --- | --- | --- |
@@ -3431,7 +3969,7 @@ High-fashion kawaii Y2K editorial poster featuring a stylish young woman standin
 
 ---
 
-### #187 Huge Thanks Chrisfirst Prompt Screenshot Live Espn
+### #216 Huge Thanks Chrisfirst Prompt Screenshot Live Espn
 
 <img src="assets/gpt-image-2-x-discussions/huge-thanks-chrisfirst-prompt-screenshot-live-espn-1.jpg" alt="Huge Thanks Chrisfirst Prompt Screenshot Live Espn" width="360">
 
@@ -3448,7 +3986,7 @@ A screenshot from a live ESPN broadcast of an NBA game. The camera focuses on th
 
 ---
 
-### #188 I Prompted Now Make 8 Frames Storyboard
+### #217 I Prompted Now Make 8 Frames Storyboard
 
 <img src="assets/gpt-image-2-x-discussions/i-prompted-now-make-8-frames-storyboard-1.jpg" alt="I Prompted Now Make 8 Frames Storyboard" width="620">
 
@@ -3465,7 +4003,7 @@ I prompted: "Now make a 8 frames storyboard with this" Result below and the prom
 
 ---
 
-### #189 Illustrated Sneaker Campaign Image Extreme Low Angle
+### #218 Illustrated Sneaker Campaign Image Extreme Low Angle
 
 | View 1 | View 2 | View 3 |
 | --- | --- | --- |
@@ -3484,7 +4022,7 @@ Illustrated sneaker campaign image, extreme low-angle wide-lens shot of a giant 
 
 ---
 
-### #190 Low Angle Fashion Campaign Photograph Confident Model
+### #219 Low Angle Fashion Campaign Photograph Confident Model
 
 | View 1 | View 2 | View 3 |
 | --- | --- | --- |
@@ -3504,7 +4042,7 @@ Low-angle fashion campaign photograph of a confident model holding a large [prod
 
 ---
 
-### #191 Minimalist Commercial Ad Featuring Oversized White Louis
+### #220 Minimalist Commercial Ad Featuring Oversized White Louis
 
 <img src="assets/gpt-image-2-x-discussions/minimalist-commercial-ad-featuring-oversized-white-louis-1.jpg" alt="Minimalist Commercial Ad Featuring Oversized White Louis" width="440">
 
@@ -3521,7 +4059,7 @@ Minimalist commercial ad featuring oversized white Louis Vuitton handbag, ultra-
 
 ---
 
-### #192 Prompt Create Original Y2K Inspired Scrapbook Collage
+### #221 Prompt Create Original Y2K Inspired Scrapbook Collage
 
 <img src="assets/gpt-image-2-x-discussions/prompt-create-original-y2k-inspired-scrapbook-collage-1.jpg" alt="Prompt Create Original Y2K Inspired Scrapbook Collage" width="540">
 
@@ -3538,7 +4076,7 @@ Create an original Y2K-inspired scrapbook collage poster featuring a stylish you
 
 ---
 
-### #193 Realistic Low Light Phone Style Portrait Young
+### #222 Realistic Low Light Phone Style Portrait Young
 
 | View 1 | View 2 | View 3 |
 | --- | --- | --- |
@@ -3557,7 +4095,7 @@ A realistic low-light phone-style portrait of a young adult woman seated inside 
 
 ---
 
-### #194 Storyboard Sheet 15S Comedic Animated Short
+### #223 Storyboard Sheet 15S Comedic Animated Short
 
 <img src="assets/gpt-image-2-x-discussions/storyboard-sheet-15s-comedic-animated-short-9-1.jpg" alt="Storyboard Sheet 15S Comedic Animated Short" width="620">
 
@@ -3574,7 +4112,7 @@ Storyboard sheet, 15s comedic animated short, 9 panels (3x3). Title: “ALIEN FI
 
 ---
 
-### #195 Stunning Futuristic Technology Horizontal Social Media Banner
+### #224 Stunning Futuristic Technology Horizontal Social Media Banner
 
 <img src="assets/gpt-image-2-x-discussions/stunning-futuristic-technology-horizontal-social-media-banner-1.jpg" alt="Stunning Futuristic Technology Horizontal Social Media Banner" width="620">
 
@@ -3591,7 +4129,7 @@ A stunning futuristic technology horizontal social media banner, a highly detail
 
 ---
 
-### #196 Then Converted It Into Short Video Using
+### #225 Then Converted It Into Short Video Using
 
 <img src="assets/gpt-image-2-x-discussions/then-converted-it-into-short-video-using-1.jpg" alt="Then Converted It Into Short Video Using" width="360">
 
@@ -3608,7 +4146,7 @@ Create a minimalist travel-poster style line art illustration of Tokyo, Japan in
 
 ---
 
-### #197 This Artwork Depicts Male Basketball Player Action
+### #226 This Artwork Depicts Male Basketball Player Action
 
 <img src="assets/gpt-image-2-x-discussions/this-artwork-depicts-male-basketball-player-action-1.jpg" alt="This Artwork Depicts Male Basketball Player Action" width="360">
 
@@ -3625,7 +4163,7 @@ This artwork depicts a male basketball player in action, shot from a stunning lo
 
 ---
 
-### #198 Turns Any Photo Into Bold K Pop
+### #227 Turns Any Photo Into Bold K Pop
 
 | View 1 | View 2 |
 | --- | --- |
@@ -3644,7 +4182,7 @@ Turns any photo into a bold K-pop/C-pop magazine cover with cool graphics, scann
 
 ---
 
-### #199 Ultra Detailed Vertical Infographic Poster Showing Evolution
+### #228 Ultra Detailed Vertical Infographic Poster Showing Evolution
 
 <img src="assets/gpt-image-2-x-discussions/ultra-detailed-vertical-infographic-poster-showing-evolution-1.jpg" alt="Ultra Detailed Vertical Infographic Poster Showing Evolution" width="440">
 
@@ -3661,7 +4199,7 @@ Ultra detailed vertical infographic poster showing the evolution of cameras from
 
 ---
 
-### #200 Ultra Realistic Aesthetic Fashion Photography Beautiful Young
+### #229 Ultra Realistic Aesthetic Fashion Photography Beautiful Young
 
 <img src="assets/gpt-image-2-x-discussions/ultra-realistic-aesthetic-fashion-photography-beautiful-young-1.jpg" alt="Ultra Realistic Aesthetic Fashion Photography Beautiful Young" width="360">
 
@@ -3678,7 +4216,7 @@ Ultra realistic aesthetic fashion photography of a beautiful young East Asian wo
 
 ---
 
-### #201 Ultra Realistic Creative Portrait Taken Iphone Identity
+### #230 Ultra Realistic Creative Portrait Taken Iphone Identity
 
 | View 1 | View 2 | View 3 |
 | --- | --- | --- |
@@ -3697,7 +4235,7 @@ Ultra-realistic creative portrait taken with an iPhone, identity accurately pres
 
 ---
 
-### #202 Use Uploaded Face Reference As Main Identity
+### #231 Use Uploaded Face Reference As Main Identity
 
 | View 1 | View 2 |
 | --- | --- |
@@ -3716,7 +4254,7 @@ Use the uploaded face reference as the main identity. Preserve the exact facial 
 
 ---
 
-### #203 Use Uploaded Portrait Photo As Appearance Reference
+### #232 Use Uploaded Portrait Photo As Appearance Reference
 
 <img src="assets/gpt-image-2-x-discussions/use-uploaded-portrait-photo-as-appearance-reference-1.jpg" alt="Use Uploaded Portrait Photo As Appearance Reference" width="440">
 
@@ -3733,7 +4271,7 @@ Use the uploaded portrait photo as the appearance reference for the person. Crea
 
 ---
 
-### #204 Vs Nano Banana 2 Step1 Upload Your
+### #233 Vs Nano Banana 2 Step1 Upload Your
 
 | View 1 | View 2 |
 | --- | --- |
@@ -3752,7 +4290,7 @@ VS Nano banana 2 step1: upload your selfie &amp; copy the prompt step2: generate
 
 ---
 
-### #205 Yapper So Prompt Create Visually Rich Infographic
+### #234 Yapper So Prompt Create Visually Rich Infographic
 
 | View 1 | View 2 |
 | --- | --- |
@@ -3771,7 +4309,7 @@ Create a visually rich infographic about [Sadie sink]. Research their era, key a
 
 ---
 
-### #206 Chatgpt Clean Cinematic Made Feel Timeless Prompt
+### #235 Chatgpt Clean Cinematic Made Feel Timeless Prompt
 
 <img src="assets/gpt-image-2-x-discussions/chatgpt-clean-cinematic-made-feel-timeless-prompt-1.jpg" alt="Chatgpt Clean Cinematic Made Feel Timeless Prompt" width="440">
 
@@ -3788,7 +4326,7 @@ Luxury matcha brand identity presentation board, dark cinematic aesthetic, premi
 
 ---
 
-### #207 Chatgpt Prompt Create Premium Editorial Style Infographic
+### #236 Chatgpt Prompt Create Premium Editorial Style Infographic
 
 | View 1 | View 2 | View 3 |
 | --- | --- | --- |
@@ -3808,7 +4346,7 @@ Create a premium editorial-style infographic centered around a rare or endangere
 
 ---
 
-### #208 Create Full Page Colored Manga Illustration Based
+### #237 Create Full Page Colored Manga Illustration Based
 
 <img src="assets/gpt-image-2-x-discussions/create-full-page-colored-manga-illustration-based-2.jpg" alt="Create Full Page Colored Manga Illustration Based" width="360">
 
@@ -3825,7 +4363,7 @@ Create a full-page colored manga illustration based on the person in the referen
 
 ---
 
-### #209 Create Full Page Ultra Detailed Colored Manga
+### #238 Create Full Page Ultra Detailed Colored Manga
 
 <img src="assets/gpt-image-2-x-discussions/create-full-page-ultra-detailed-colored-manga-1.jpg" alt="Create Full Page Ultra Detailed Colored Manga" width="540">
 
@@ -3842,7 +4380,7 @@ Create a full-page ultra-detailed colored manga illustration based on the provid
 
 ---
 
-### #210 Create Romantic Couple Portrait Layered Paper Cut
+### #239 Create Romantic Couple Portrait Layered Paper Cut
 
 | View 1 | View 2 |
 | --- | --- |
@@ -3861,7 +4399,7 @@ Create a romantic couple portrait in a layered paper-cut art style, standing tog
 
 ---
 
-### #211 Design Vertical 9 16 Character Promotional Poster
+### #240 Design Vertical 9 16 Character Promotional Poster
 
 | View 1 | View 2 |
 | --- | --- |
@@ -3880,7 +4418,7 @@ Design a vertical 9:16 character promotional poster for "[XXX]" with a unified k
 
 ---
 
-### #212 Dramatic Black White Studio Portrait Confident Bearded
+### #241 Dramatic Black White Studio Portrait Confident Bearded
 
 <img src="assets/gpt-image-2-x-discussions/dramatic-black-white-studio-portrait-confident-bearded-1.jpg" alt="Dramatic Black White Studio Portrait Confident Bearded" width="440">
 
@@ -3897,7 +4435,7 @@ A dramatic black-and-white studio portrait of a confident bearded man wearing un
 
 ---
 
-### #213 Dramatic Black White Studio Portrait Stylish Bearded
+### #242 Dramatic Black White Studio Portrait Stylish Bearded
 
 <img src="assets/gpt-image-2-x-discussions/dramatic-black-white-studio-portrait-stylish-bearded-1.jpg" alt="Dramatic Black White Studio Portrait Stylish Bearded" width="440">
 
@@ -3914,7 +4452,7 @@ A dramatic black-and-white studio portrait of a stylish bearded man captured in 
 
 ---
 
-### #214 Dramatic High Contrast Studio Portrait Young Man
+### #243 Dramatic High Contrast Studio Portrait Young Man
 
 <img src="assets/gpt-image-2-x-discussions/dramatic-high-contrast-studio-portrait-young-man-1.jpg" alt="Dramatic High Contrast Studio Portrait Young Man" width="360">
 
@@ -3931,7 +4469,7 @@ A dramatic high-contrast studio portrait of a young man with dark messy hair and
 
 ---
 
-### #215 Highly Realistic 3D Illustration Text Text Large
+### #244 Highly Realistic 3D Illustration Text Text Large
 
 | View 1 | View 2 |
 | --- | --- |
@@ -3950,7 +4488,7 @@ A highly realistic 3D illustration of the text “[TEXT]” in large, bold, capi
 
 ---
 
-### #216 Hyper Realistic Cinematic Ramen Infographic Deep Black
+### #245 Hyper Realistic Cinematic Ramen Infographic Deep Black
 
 <img src="assets/gpt-image-2-x-discussions/hyper-realistic-cinematic-ramen-infographic-deep-black-1.jpg" alt="Hyper Realistic Cinematic Ramen Infographic Deep Black" width="360">
 
@@ -3967,7 +4505,7 @@ Hyper-realistic cinematic ramen infographic. Deep black bowl on dark stone, glow
 
 ---
 
-### #217 No Cheap Paper Cup No Flimsy Cup
+### #246 No Cheap Paper Cup No Flimsy Cup
 
 <img src="assets/gpt-image-2-x-discussions/no-cheap-paper-cup-no-flimsy-cup-1.jpg" alt="No Cheap Paper Cup No Flimsy Cup" width="440">
 
@@ -3984,7 +4522,7 @@ no cheap paper cup, no flimsy cup, no low-quality logo print, no distorted logo,
 
 ---
 
-### #218 Out Focus Amateur Snapshot Asian Supermodel Standing
+### #247 Out Focus Amateur Snapshot Asian Supermodel Standing
 
 | View 1 | View 2 | View 3 |
 | --- | --- | --- |
@@ -4004,7 +4542,7 @@ Out-of-focus amateur snapshot of an Asian supermodel standing in the middle of a
 
 ---
 
-### #219 Person Name Act As Premium Sports Graphic
+### #248 Person Name Act As Premium Sports Graphic
 
 <img src="assets/gpt-image-2-x-discussions/person-name-act-as-premium-sports-graphic-1.jpg" alt="Person Name Act As Premium Sports Graphic" width="440">
 
@@ -4021,7 +4559,7 @@ Out-of-focus amateur snapshot of an Asian supermodel standing in the middle of a
 
 ---
 
-### #220 Recreate Look Classic Pokmon Game Boy Screenshot
+### #249 Recreate Look Classic Pokmon Game Boy Screenshot
 
 | View 1 | View 2 | View 3 |
 | --- | --- | --- |
@@ -4041,12 +4579,12 @@ Recreate the look of a classic Pokémon Game Boy screenshot, but rendered as gor
 
 ---
 
-### #221 Anti Gravity Gymnastics Myth
+### #250 Anti Gravity Gymnastics Myth
 
 <img src="assets/gpt-image-2-x-discussions/anti-gravity-gymnastics-myth-1.webp" alt="Anti Gravity Gymnastics Myth" width="440">
 
 - **Author:** [GPTIMG2 AI](https://x.com/gptimg2-ai)
-- **Source:** [X](local-user-reference)
+- **Source:** Local reference
 - **Published:** April 27, 2026
 - **Languages:** zh, en
 
@@ -4058,7 +4596,7 @@ Recreate the look of a classic Pokémon Game Boy screenshot, but rendered as gor
 
 ---
 
-### #222 Beauty Product Promotional Photo
+### #251 Beauty Product Promotional Photo
 
 <img src="assets/gpt-image-2-x-discussions/beauty-product-promotional-photo-1.jpg" alt="Beauty Product Promotional Photo" width="440">
 
@@ -4075,12 +4613,12 @@ Photorealistic close-up beauty campaign portrait of a stunning young Western wom
 
 ---
 
-### #223 Discipline And Legend
+### #252 Discipline And Legend
 
 <img src="assets/gpt-image-2-x-discussions/discipline-and-legend-1.webp" alt="Discipline And Legend" width="440">
 
 - **Author:** [GPTIMG2 AI](https://x.com/gptimg2-ai)
-- **Source:** [X](local-user-reference)
+- **Source:** Local reference
 - **Published:** April 27, 2026
 - **Languages:** zh, en
 
@@ -4092,7 +4630,7 @@ Photorealistic close-up beauty campaign portrait of a stunning young Western wom
 
 ---
 
-### #224 Embroidered Birds Silk Relief Illustration
+### #253 Embroidered Birds Silk Relief Illustration
 
 <img src="assets/gpt-image-2-x-discussions/embroidered-birds-silk-relief-illustration-1.jpg" alt="Embroidered Birds Silk Relief Illustration" width="440">
 
@@ -4109,12 +4647,12 @@ Photorealistic close-up beauty campaign portrait of a stunning young Western wom
 
 ---
 
-### #225 Esports Dynasty
+### #254 Esports Dynasty
 
 <img src="assets/gpt-image-2-x-discussions/esports-dynasty-1.webp" alt="Esports Dynasty" width="440">
 
 - **Author:** [GPTIMG2 AI](https://x.com/gptimg2-ai)
-- **Source:** [X](local-user-reference)
+- **Source:** Local reference
 - **Published:** April 27, 2026
 - **Languages:** zh, en
 
@@ -4126,12 +4664,12 @@ Photorealistic close-up beauty campaign portrait of a stunning young Western wom
 
 ---
 
-### #226 Gpu Era Architect
+### #255 Gpu Era Architect
 
 <img src="assets/gpt-image-2-x-discussions/gpu-era-architect-1.webp" alt="Gpu Era Architect" width="440">
 
 - **Author:** [GPTIMG2 AI](https://x.com/gptimg2-ai)
-- **Source:** [X](local-user-reference)
+- **Source:** Local reference
 - **Published:** April 27, 2026
 - **Languages:** zh, en
 
@@ -4143,12 +4681,12 @@ Photorealistic close-up beauty campaign portrait of a stunning young Western wom
 
 ---
 
-### #227 K Pop Cool Elegance
+### #256 K Pop Cool Elegance
 
 <img src="assets/gpt-image-2-x-discussions/k-pop-cool-elegance-1.webp" alt="K Pop Cool Elegance" width="440">
 
 - **Author:** [GPTIMG2 AI](https://x.com/gptimg2-ai)
-- **Source:** [X](local-user-reference)
+- **Source:** Local reference
 - **Published:** April 27, 2026
 - **Languages:** zh, en
 
@@ -4160,12 +4698,12 @@ Photorealistic close-up beauty campaign portrait of a stunning young Western wom
 
 ---
 
-### #228 Marathon Sub Two History
+### #257 Marathon Sub Two History
 
 <img src="assets/gpt-image-2-x-discussions/marathon-sub-two-history-1.webp" alt="Marathon Sub Two History" width="440">
 
 - **Author:** [GPTIMG2 AI](https://x.com/gptimg2-ai)
-- **Source:** [X](local-user-reference)
+- **Source:** Local reference
 - **Published:** April 27, 2026
 - **Languages:** zh, en
 
@@ -4177,12 +4715,12 @@ Photorealistic close-up beauty campaign portrait of a stunning young Western wom
 
 ---
 
-### #229 New Era Womens Basketball
+### #258 New Era Womens Basketball
 
 <img src="assets/gpt-image-2-x-discussions/new-era-womens-basketball-1.webp" alt="New Era Womens Basketball" width="440">
 
 - **Author:** [GPTIMG2 AI](https://x.com/gptimg2-ai)
-- **Source:** [X](local-user-reference)
+- **Source:** Local reference
 - **Published:** April 27, 2026
 - **Languages:** zh, en
 
@@ -4194,12 +4732,12 @@ Photorealistic close-up beauty campaign portrait of a stunning young Western wom
 
 ---
 
-### #230 New Generation Tennis
+### #259 New Generation Tennis
 
 <img src="assets/gpt-image-2-x-discussions/new-generation-tennis-1.webp" alt="New Generation Tennis" width="440">
 
 - **Author:** [GPTIMG2 AI](https://x.com/gptimg2-ai)
-- **Source:** [X](local-user-reference)
+- **Source:** Local reference
 - **Published:** April 27, 2026
 - **Languages:** zh, en
 
@@ -4211,12 +4749,12 @@ Photorealistic close-up beauty campaign portrait of a stunning young Western wom
 
 ---
 
-### #231 Nordic Football Myth
+### #260 Nordic Football Myth
 
 <img src="assets/gpt-image-2-x-discussions/nordic-football-myth-1.webp" alt="Nordic Football Myth" width="440">
 
 - **Author:** [GPTIMG2 AI](https://x.com/gptimg2-ai)
-- **Source:** [X](local-user-reference)
+- **Source:** Local reference
 - **Published:** April 27, 2026
 - **Languages:** zh, en
 
@@ -4228,7 +4766,7 @@ Photorealistic close-up beauty campaign portrait of a stunning young Western wom
 
 ---
 
-### #232 Poster Layout Test
+### #261 Poster Layout Test
 
 | View 1 | View 2 |
 | --- | --- |
@@ -4247,12 +4785,12 @@ GPT Image 2 Test / Poster Layout ロゴ配置や全体のレイアウトを含�
 
 ---
 
-### #233 Stage Queen Power
+### #262 Stage Queen Power
 
 <img src="assets/gpt-image-2-x-discussions/stage-queen-power-1.webp" alt="Stage Queen Power" width="440">
 
 - **Author:** [GPTIMG2 AI](https://x.com/gptimg2-ai)
-- **Source:** [X](local-user-reference)
+- **Source:** Local reference
 - **Published:** April 27, 2026
 - **Languages:** zh, en
 
@@ -4264,12 +4802,12 @@ GPT Image 2 Test / Poster Layout ロゴ配置や全体のレイアウトを含�
 
 ---
 
-### #234 Super Bowl Calm Leader
+### #263 Super Bowl Calm Leader
 
 <img src="assets/gpt-image-2-x-discussions/super-bowl-calm-leader-1.webp" alt="Super Bowl Calm Leader" width="440">
 
 - **Author:** [GPTIMG2 AI](https://x.com/gptimg2-ai)
-- **Source:** [X](local-user-reference)
+- **Source:** Local reference
 - **Published:** April 27, 2026
 - **Languages:** zh, en
 
@@ -4281,7 +4819,7 @@ GPT Image 2 Test / Poster Layout ロゴ配置や全体のレイアウトを含�
 
 ---
 
-### #235 Luxury Tech Fashion Camera Campaign
+### #264 Luxury Tech Fashion Camera Campaign
 
 <img src="assets/gpt-image-2-x-discussions/luxury-tech-fashion-camera-campaign-1.jpg" alt="Luxury Tech Fashion Camera Campaign" width="540">
 
@@ -4298,7 +4836,7 @@ Luxury tech fashion campaign, oversized professional telephoto camera lens place
 
 ---
 
-### #236 Minimal Clay 3D Render Template
+### #265 Minimal Clay 3D Render Template
 
 <img src="assets/gpt-image-2-x-discussions/minimal-clay-3d-render-template-1.jpg" alt="Minimal Clay 3D Render Template" width="540">
 
@@ -4315,7 +4853,7 @@ A minimalist 3D render of a [SUBJECT], featuring a soft, smooth clay-like textur
 
 ---
 
-### #237 Safety Goggles Motion Blur Portrait
+### #266 Safety Goggles Motion Blur Portrait
 
 <img src="assets/gpt-image-2-x-discussions/safety-goggles-motion-blur-portrait-1.jpg" alt="Safety Goggles Motion Blur Portrait" width="360">
 
@@ -4332,7 +4870,7 @@ portrait of a young woman with short curly black hair and fair skin, wearing tra
 
 ---
 
-### #238 Ultra Wide Fisheye Street Portrait
+### #267 Ultra Wide Fisheye Street Portrait
 
 <img src="assets/gpt-image-2-x-discussions/ultra-wide-fisheye-street-portrait-1.jpg" alt="Ultra Wide Fisheye Street Portrait" width="620">
 
@@ -4349,12 +4887,12 @@ Make an Ultra-wide fisheye lens perspective shot from ground level looking strai
 
 ---
 
-### #239 American Graduation Silhouette Poster
+### #268 American Graduation Silhouette Poster
 
 <img src="assets/gpt-image-2-x-discussions/american-graduation-silhouette-poster-1.png" alt="American Graduation Silhouette Poster" width="440">
 
 - **Author:** [GPTIMG2 AI](https://x.com/gptimg2-ai)
-- **Source:** [X](local-user-reference)
+- **Source:** Local reference
 - **Published:** April 25, 2026
 - **Languages:** en
 
@@ -4366,7 +4904,7 @@ Create a collectible epic narrative graduation poster based on my portrait refer
 
 ---
 
-### #240 Candid Bedroom Selfie
+### #269 Candid Bedroom Selfie
 
 <img src="assets/gpt-image-2-x-discussions/candid-bedroom-selfie-1.jpg" alt="Candid Bedroom Selfie" width="440">
 
@@ -4383,7 +4921,7 @@ Candid selfie of a young woman with shoulder-length honey-blonde hair with light
 
 ---
 
-### #241 Candid Recording Portrait
+### #270 Candid Recording Portrait
 
 <img src="assets/gpt-image-2-x-discussions/candid-recording-portrait-1.jpg" alt="Candid Recording Portrait" width="360">
 
@@ -4400,7 +4938,7 @@ A realistic young woman sitting casually in a softly lit bedroom during late aft
 
 ---
 
-### #242 Costco Merch Concept Posters
+### #271 Costco Merch Concept Posters
 
 | View 1 | View 2 | View 3 |
 | --- | --- | --- |
@@ -4415,12 +4953,12 @@ A realistic young woman sitting casually in a softly lit bedroom during late aft
 **Prompt:**
 
 ```text
-Dream job is to be in charge of merch at Costco. I think I nailed it. Y'all shouldn't have given me gpt image 2
+Create a premium fashion campaign board for a fictional Costco Kirkland Signature spring collection in collaboration with a K-pop idol group. Show four stylish young idols wearing oversized Kirkland hoodies, tees, cargo pants, hats, and utility crossbody bags. Use a dark editorial catalog layout with product lineup panels, detail close-ups, membership card, fabric badges, Korean and English campaign copy, and polished retail merchandising photography. The mood should feel like a high-end streetwear lookbook, with charcoal, cream, black, and muted beige tones, sharp product typography, soft studio lighting, and a complete brand presentation grid.
 ```
 
 ---
 
-### #243 Cyberpunk Sci Fi Profile
+### #272 Cyberpunk Sci Fi Profile
 
 <img src="assets/gpt-image-2-x-discussions/cyberpunk-sci-fi-profile-1.jpg" alt="Cyberpunk Sci Fi Profile" width="440">
 
@@ -4437,12 +4975,12 @@ A cinematic side-profile portrait of a rugged man with a tied-back bun and full 
 
 ---
 
-### #244 London Graduation Silhouette Poster
+### #273 London Graduation Silhouette Poster
 
 <img src="assets/gpt-image-2-x-discussions/london-graduation-silhouette-poster-1.png" alt="London Graduation Silhouette Poster" width="440">
 
 - **Author:** [GPTIMG2 AI](https://x.com/gptimg2-ai)
-- **Source:** [X](local-user-reference)
+- **Source:** Local reference
 - **Published:** April 25, 2026
 - **Languages:** en
 
@@ -4454,7 +4992,7 @@ Create a collectible epic narrative graduation poster based on my portrait refer
 
 ---
 
-### #245 Musician Leaving Bodega
+### #274 Musician Leaving Bodega
 
 | View 1 | View 2 |
 | --- | --- |
@@ -4473,7 +5011,7 @@ A candid, magazine-cover quality documentary photograph of a young musician with
 
 ---
 
-### #246 Old Delhi Sweet Shop
+### #275 Old Delhi Sweet Shop
 
 | View 1 | View 2 |
 | --- | --- |
@@ -4492,12 +5030,12 @@ Create a photorealistic travel-documentary image of a small sweet-shop storefron
 
 ---
 
-### #247 Singapore Graduation Silhouette Poster
+### #276 Singapore Graduation Silhouette Poster
 
 <img src="assets/gpt-image-2-x-discussions/singapore-graduation-silhouette-poster-1.png" alt="Singapore Graduation Silhouette Poster" width="440">
 
 - **Author:** [GPTIMG2 AI](https://x.com/gptimg2-ai)
-- **Source:** [X](local-user-reference)
+- **Source:** Local reference
 - **Published:** April 25, 2026
 - **Languages:** en
 
@@ -4509,7 +5047,7 @@ Create a collectible epic narrative graduation poster based on my portrait refer
 
 ---
 
-### #248 Toddler Crayon Scribble Art
+### #277 Toddler Crayon Scribble Art
 
 <img src="assets/gpt-image-2-x-discussions/toddler-crayon-scribble-art-1.jpg" alt="Toddler Crayon Scribble Art" width="540">
 
@@ -4526,7 +5064,7 @@ Create a collectible epic narrative graduation poster based on my portrait refer
 
 ---
 
-### #249 Architectural Blueprint Maple Fashion Portrait
+### #278 Architectural Blueprint Maple Fashion Portrait
 
 | View 1 | View 2 | View 3 |
 | --- | --- | --- |
@@ -4546,7 +5084,7 @@ A high-fashion cinematic portrait of a young woman with a thoughtful expression,
 
 ---
 
-### #250 Blue Peacocks Botanical Ornament
+### #279 Blue Peacocks Botanical Ornament
 
 <img src="assets/gpt-image-2-x-discussions/blue-peacocks-botanical-ornament-1.jpg" alt="Blue Peacocks Botanical Ornament" width="620">
 
@@ -4563,7 +5101,7 @@ symmetrical design featuring two elegant blue peacocks with detailed feather pat
 
 ---
 
-### #251 Crispy Fried Chicken Bucket Ad
+### #280 Crispy Fried Chicken Bucket Ad
 
 | View 1 | View 2 |
 | --- | --- |
@@ -4582,7 +5120,7 @@ A cinematic food advertisement featuring a red and white striped paper chicken b
 
 ---
 
-### #252 Gongbi Mandarin Ducks Peony Garden
+### #281 Gongbi Mandarin Ducks Peony Garden
 
 <img src="assets/gpt-image-2-x-discussions/gongbi-mandarin-ducks-peony-garden-1.jpg" alt="Gongbi Mandarin Ducks Peony Garden" width="620">
 
@@ -4599,7 +5137,7 @@ A cinematic food advertisement featuring a red and white striped paper chicken b
 
 ---
 
-### #253 Hairstyle Analysis Chart
+### #282 Hairstyle Analysis Chart
 
 <img src="assets/gpt-image-2-x-discussions/hairstyle-analysis-chart-1.jpg" alt="Hairstyle Analysis Chart" width="620">
 
@@ -4616,7 +5154,7 @@ Create a hairstyle analysis chart using this portrait. Show side-by-side hairsty
 
 ---
 
-### #254 Hand Drawn Educational Infographic
+### #283 Hand Drawn Educational Infographic
 
 <img src="assets/gpt-image-2-x-discussions/hand-drawn-educational-infographic-1.jpg" alt="Hand Drawn Educational Infographic" width="360">
 
@@ -4633,7 +5171,7 @@ Create a one-page hand-drawn educational infographic. Style: Warm cream paper ba
 
 ---
 
-### #255 Japanese Cafe Apron Portrait
+### #284 Japanese Cafe Apron Portrait
 
 <img src="assets/gpt-image-2-x-discussions/japanese-cafe-apron-portrait-1.jpg" alt="Japanese Cafe Apron Portrait" width="620">
 
@@ -4650,7 +5188,7 @@ Create a one-page hand-drawn educational infographic. Style: Warm cream paper ba
 
 ---
 
-### #256 Japanese Negative Film Bus Window Portrait
+### #285 Japanese Negative Film Bus Window Portrait
 
 <img src="assets/gpt-image-2-x-discussions/japanese-negative-film-bus-window-portrait-1.jpg" alt="Japanese Negative Film Bus Window Portrait" width="360">
 
@@ -4667,7 +5205,7 @@ Japanese negative film aesthetic, bus window seat, soft daylight streaming in, s
 
 ---
 
-### #257 Japanese Negative Film Window Portrait
+### #286 Japanese Negative Film Window Portrait
 
 <img src="assets/gpt-image-2-x-discussions/japanese-negative-film-window-portrait-1.jpg" alt="Japanese Negative Film Window Portrait" width="360">
 
@@ -4684,7 +5222,7 @@ Japanese negative film aesthetic, quiet summer afternoon, natural candid moment,
 
 ---
 
-### #258 Last Supper Selfie
+### #287 Last Supper Selfie
 
 <img src="assets/gpt-image-2-x-discussions/last-supper-selfie-1.jpg" alt="Last Supper Selfie" width="620">
 
@@ -4701,7 +5239,7 @@ a striking and unexpected selfie of Jesus with his disciples during their final 
 
 ---
 
-### #259 Miniature Self Portrait
+### #288 Miniature Self Portrait
 
 <img src="assets/gpt-image-2-x-discussions/miniature-self-portrait-1.jpg" alt="Miniature Self Portrait" width="440">
 
@@ -4718,7 +5256,7 @@ An ultra-realistic cinematic portrait of a woman from a photo, fully preserving 
 
 ---
 
-### #260 Playful Brand Icon Collection
+### #289 Playful Brand Icon Collection
 
 | View 1 | View 2 | View 3 |
 | --- | --- | --- |
@@ -4738,7 +5276,7 @@ Create a cohesive collection of playful icons for [BRAND NAME], a [BRAND TYPE/IN
 
 ---
 
-### #261 Premium Orange Juice Bottle Ad
+### #290 Premium Orange Juice Bottle Ad
 
 | View 1 | View 2 |
 | --- | --- |
@@ -4757,7 +5295,7 @@ Create a bold, high-end commercial poster for a premium orange juice brand, shot
 
 ---
 
-### #262 Soccer Event Poster Redesign
+### #291 Soccer Event Poster Redesign
 
 <img src="assets/gpt-image-2-x-discussions/soccer-event-poster-redesign-1.jpg" alt="Soccer Event Poster Redesign" width="440">
 
@@ -4774,7 +5312,7 @@ You are a premium graphic designer with a human feel. Transform this boring post
 
 ---
 
-### #263 Song Dynasty Moral Maxim Painting
+### #292 Song Dynasty Moral Maxim Painting
 
 <img src="assets/gpt-image-2-x-discussions/song-dynasty-moral-maxim-painting-1.jpg" alt="Song Dynasty Moral Maxim Painting" width="440">
 
@@ -4791,7 +5329,7 @@ You are a premium graphic designer with a human feel. Transform this boring post
 
 ---
 
-### #264 2026 Nine Palaces Flying Star Chart
+### #293 2026 Nine Palaces Flying Star Chart
 
 <img src="assets/gpt-image-2-x-discussions/2026-nine-palaces-flying-star-chart-1.jpg" alt="2026 Nine Palaces Flying Star Chart" width="540">
 
@@ -4808,7 +5346,7 @@ Create a clean, symmetrical Chinese feng shui infographic poster in a traditiona
 
 ---
 
-### #265 Anime Chicken Katana Portrait
+### #294 Anime Chicken Katana Portrait
 
 <img src="assets/gpt-image-2-x-discussions/anime-chicken-katana-portrait-1.jpg" alt="Anime Chicken Katana Portrait" width="440">
 
@@ -4825,7 +5363,7 @@ Classic Bathtime Portrait of a Chicken in a Miniature Clawfoot Tub An anime-styl
 
 ---
 
-### #266 Arpg Dialogue Game Screenshot
+### #295 Arpg Dialogue Game Screenshot
 
 <img src="assets/gpt-image-2-x-discussions/arpg-dialogue-game-screenshot-1.jpg" alt="Arpg Dialogue Game Screenshot" width="540">
 
@@ -4842,7 +5380,7 @@ Generate an ARPG dialogue game screenshot inspired by [film/series name]
 
 ---
 
-### #267 Coloring Book Page Template
+### #296 Coloring Book Page Template
 
 <img src="assets/gpt-image-2-x-discussions/coloring-book-page-template-1.jpg" alt="Coloring Book Page Template" width="440">
 
@@ -4854,12 +5392,12 @@ Generate an ARPG dialogue game screenshot inspired by [film/series name]
 **Prompt:**
 
 ```text
-make a coloring book page with themes of [SUBJECTS], portrait Mode Any themes you'd want me to try next? Curious to hear your ideas
+Make a portrait-mode coloring book page with themes of [SUBJECTS]. Use clean black outlines, balanced negative space, large readable shapes, and printable white background.
 ```
 
 ---
 
-### #268 Commercial Storyboard Sheet
+### #297 Commercial Storyboard Sheet
 
 <img src="assets/gpt-image-2-x-discussions/commercial-storyboard-sheet-1.jpg" alt="Commercial Storyboard Sheet" width="620">
 
@@ -4876,7 +5414,7 @@ Create a cinematic commercial storyboard sheet. LAYOUT: - Fixed 6-panel grid (2x
 
 ---
 
-### #269 Crayon Meadow Flower Girl
+### #298 Crayon Meadow Flower Girl
 
 <img src="assets/gpt-image-2-x-discussions/crayon-meadow-flower-girl-1.jpg" alt="Crayon Meadow Flower Girl" width="540">
 
@@ -4893,7 +5431,7 @@ Little girl picking flowers in a meadow, crayon drawing illustration, hand-drawn
 
 ---
 
-### #270 Dreamy Nemophila Date Portrait
+### #299 Dreamy Nemophila Date Portrait
 
 <img src="assets/gpt-image-2-x-discussions/dreamy-nemophila-date-portrait-1.jpg" alt="Dreamy Nemophila Date Portrait" width="440">
 
@@ -4910,7 +5448,7 @@ A dreamy vertical spring portrait photo of a young woman standing in profile in 
 
 ---
 
-### #271 Fake Openai X Post Elon Ceo
+### #300 Fake Openai X Post Elon Ceo
 
 <img src="assets/gpt-image-2-x-discussions/fake-openai-x-post-elon-ceo-1.jpg" alt="Fake Openai X Post Elon Ceo" width="360">
 
@@ -4922,12 +5460,12 @@ A dreamy vertical spring portrait photo of a young woman standing in profile in 
 **Prompt:**
 
 ```text
-Create a screenshot of an X post by OpenAI announcing Elon musk As their new CEO Hope it's not nerfed after full launch
+Create a screenshot of an X post by OpenAI announcing Elon Musk as their new CEO.
 ```
 
 ---
 
-### #272 Ford Mustang Driveway Fashion Portrait
+### #301 Ford Mustang Driveway Fashion Portrait
 
 <img src="assets/gpt-image-2-x-discussions/ford-mustang-driveway-fashion-portrait-1.jpg" alt="Ford Mustang Driveway Fashion Portrait" width="440">
 
@@ -4944,7 +5482,7 @@ Ultra-realistic cinematic DSLR photograph of an 18-year-old handsome young man w
 
 ---
 
-### #273 Green Tea Film Kit Product
+### #302 Green Tea Film Kit Product
 
 <img src="assets/gpt-image-2-x-discussions/green-tea-film-kit-product-1.jpg" alt="Green Tea Film Kit Product" width="540">
 
@@ -4961,7 +5499,7 @@ CALMING GREEN TEA Film Kit displayed frontally, the open box shows soft sage-gre
 
 ---
 
-### #274 Japanese Blue Cranes Chrysanthemum Print
+### #303 Japanese Blue Cranes Chrysanthemum Print
 
 <img src="assets/gpt-image-2-x-discussions/japanese-blue-cranes-chrysanthemum-print-1.jpg" alt="Japanese Blue Cranes Chrysanthemum Print" width="440">
 
@@ -4978,7 +5516,7 @@ Delicate Japanese-inspired art of two blue and teal cranes flying among oversize
 
 ---
 
-### #275 Json Prompt Recreation
+### #304 Json Prompt Recreation
 
 <img src="assets/gpt-image-2-x-discussions/json-prompt-recreation-1.jpg" alt="Json Prompt Recreation" width="360">
 
@@ -4990,12 +5528,12 @@ Delicate Japanese-inspired art of two blue and teal cranes flying among oversize
 **Prompt:**
 
 ```text
-“using this JSON as reference, generate a person holding my product” save that generated photo as your character reference attach it to every future generation for facial consistency you now have a consistent UGC model that works across any product the JSON controls the lighting and color grading. GPT image-2 handles the character. you control the product placement. the #1 tell on AI photos is flat colors and a grainy look. this method removes both. 5 minutes to set up. unlimited variations after.
+For this image I want this product being held in a hand of a woman doing a UGC shot. I want her in a pink bathrobe. In a really bright room. With summer sunny morning peaking in.
 ```
 
 ---
 
-### #276 Kurigawa Ramen Landing Page
+### #305 Kurigawa Ramen Landing Page
 
 <img src="assets/gpt-image-2-x-discussions/kurigawa-ramen-landing-page-1.jpg" alt="Kurigawa Ramen Landing Page" width="440">
 
@@ -5012,7 +5550,7 @@ Create a landing page for a ramen shop named KURIGAWA using this image as a refe
 
 ---
 
-### #277 Laptop Ui Ux Mockup
+### #306 Laptop Ui Ux Mockup
 
 <img src="assets/gpt-image-2-x-discussions/laptop-ui-ux-mockup-1.jpg" alt="Laptop Ui Ux Mockup" width="540">
 
@@ -5029,7 +5567,7 @@ A hyper-realistic UI/UX mockup displayed on a slim modern laptop placed on a min
 
 ---
 
-### #278 Magazine Travel Guide Feature
+### #307 Magazine Travel Guide Feature
 
 | View 1 | View 2 |
 | --- | --- |
@@ -5048,7 +5586,7 @@ Create image of Magazine feature article [travel] guide page, cute, information 
 
 ---
 
-### #279 Minecraft Pink Piggy Ice Cream
+### #308 Minecraft Pink Piggy Ice Cream
 
 <img src="assets/gpt-image-2-x-discussions/minecraft-pink-piggy-ice-cream-1.jpg" alt="Minecraft Pink Piggy Ice Cream" width="440">
 
@@ -5065,7 +5603,7 @@ William and Piggy shaped ice cream, pink square ice cream with pixel eyes and pi
 
 ---
 
-### #280 Modern Chinese Comic Story
+### #309 Modern Chinese Comic Story
 
 | View 1 | View 2 |
 | --- | --- |
@@ -5084,7 +5622,7 @@ William and Piggy shaped ice cream, pink square ice cream with pixel eyes and pi
 
 ---
 
-### #281 Moonlit Water Silver Gown Scene
+### #310 Moonlit Water Silver Gown Scene
 
 <img src="assets/gpt-image-2-x-discussions/moonlit-water-silver-gown-scene-1.jpg" alt="Moonlit Water Silver Gown Scene" width="620">
 
@@ -5101,7 +5639,7 @@ Create a wide, cinematic, photorealistic night scene. A young Asian woman with s
 
 ---
 
-### #282 Noir Fedora Red Circle Poster
+### #311 Noir Fedora Red Circle Poster
 
 | View 1 | View 2 | View 3 |
 | --- | --- | --- |
@@ -5121,7 +5659,7 @@ Subject & Composition: Central Figure: A sharp profile view of a man wearing a c
 
 ---
 
-### #283 Packaging Dieline Flat Net
+### #312 Packaging Dieline Flat Net
 
 | View 1 | View 2 |
 | --- | --- |
@@ -5140,7 +5678,7 @@ Flatten 3D packaging into 2D net. Expand all panels and tabs. Orthographic proje
 
 ---
 
-### #284 Poster From Reference Image
+### #313 Poster From Reference Image
 
 <img src="assets/gpt-image-2-x-discussions/poster-from-reference-image-1.jpg" alt="Poster From Reference Image" width="440">
 
@@ -5157,7 +5695,7 @@ create a poster using this image
 
 ---
 
-### #285 Product Marketing Apple Style Ceo Announcement Poster
+### #314 Product Marketing Apple Style Ceo Announcement Poster
 
 <img src="assets/gpt-image-2-x-discussions/product-marketing-apple-style-ceo-announcement-poster-1.jpg" alt="Product Marketing Apple Style Ceo Announcement Poster" width="440">
 
@@ -5174,7 +5712,7 @@ A dramatic, ultra-polished Chinese corporate announcement poster in a premium Ap
 
 ---
 
-### #286 Product Marketing Luxury Publishing Branding Editorial Spread
+### #315 Product Marketing Luxury Publishing Branding Editorial Spread
 
 <img src="assets/gpt-image-2-x-discussions/product-marketing-luxury-publishing-branding-editorial-spread-1.jpg" alt="Product Marketing Luxury Publishing Branding Editorial Spread" width="620">
 
@@ -5191,7 +5729,7 @@ Create a luxurious Japanese magazine-style PR editorial spread for a publishing 
 
 ---
 
-### #287 Product Marketing Microsoft Powerwordex Promo Graphic
+### #316 Product Marketing Microsoft Powerwordex Promo Graphic
 
 <img src="assets/gpt-image-2-x-discussions/product-marketing-microsoft-powerwordex-promo-graphic-1.jpg" alt="Product Marketing Microsoft Powerwordex Promo Graphic" width="620">
 
@@ -5208,7 +5746,7 @@ A clean minimalist corporate promo graphic on a very light gray background, cent
 
 ---
 
-### #288 Product Marketing Openai Merch Poster Grid
+### #317 Product Marketing Openai Merch Poster Grid
 
 <img src="assets/gpt-image-2-x-discussions/product-marketing-openai-merch-poster-grid-1.jpg" alt="Product Marketing Openai Merch Poster Grid" width="440">
 
@@ -5225,7 +5763,7 @@ A clean, minimalist promotional poster on an off-white background in a modern te
 
 ---
 
-### #289 Rainy Noir Manga Alley Page
+### #318 Rainy Noir Manga Alley Page
 
 <img src="assets/gpt-image-2-x-discussions/rainy-noir-manga-alley-page-1.jpg" alt="Rainy Noir Manga Alley Page" width="440">
 
@@ -5242,7 +5780,7 @@ Create a 7-panel black-and-white manga page in a gritty neo-noir style, set in a
 
 ---
 
-### #290 Sam Altman Openai Dancing Photo
+### #319 Sam Altman Openai Dancing Photo
 
 <img src="assets/gpt-image-2-x-discussions/sam-altman-openai-dancing-photo-1.jpg" alt="Sam Altman Openai Dancing Photo" width="540">
 
@@ -5259,7 +5797,7 @@ Generate a photorealistic image of Sam Altman dancing outside the OpenAI headqua
 
 ---
 
-### #291 Social Media Post Nostalgic 2003 Family Living Room Photo
+### #320 Social Media Post Nostalgic 2003 Family Living Room Photo
 
 <img src="assets/gpt-image-2-x-discussions/social-media-post-nostalgic-2003-family-living-room-photo-1.jpg" alt="Social Media Post Nostalgic 2003 Family Living Room Photo" width="540">
 
@@ -5276,7 +5814,7 @@ A candid indoor family snapshot styled like an early-2000s home photo from mainl
 
 ---
 
-### #292 Social Media Post Parody Microsoft Office Product Graphic
+### #321 Social Media Post Parody Microsoft Office Product Graphic
 
 <img src="assets/gpt-image-2-x-discussions/social-media-post-parody-microsoft-office-product-graphic-1.jpg" alt="Social Media Post Parody Microsoft Office Product Graphic" width="620">
 
@@ -5293,7 +5831,7 @@ A clean minimalist white-background promotional graphic styled like an official 
 
 ---
 
-### #293 Soft Poetic Childrens Book Conversation
+### #322 Soft Poetic Childrens Book Conversation
 
 <img src="assets/gpt-image-2-x-discussions/soft-poetic-childrens-book-conversation-1.jpg" alt="Soft Poetic Childrens Book Conversation" width="540">
 
@@ -5310,7 +5848,7 @@ Soft poetic children's book illustration with watercolor and gouache textures.Cl
 
 ---
 
-### #294 Song Dynasty Blue Landscape Illustration
+### #323 Song Dynasty Blue Landscape Illustration
 
 <img src="assets/gpt-image-2-x-discussions/song-dynasty-blue-landscape-illustration-1.jpg" alt="Song Dynasty Blue Landscape Illustration" width="360">
 
@@ -5327,7 +5865,7 @@ Soft poetic children's book illustration with watercolor and gouache textures.Cl
 
 ---
 
-### #295 Straw Hat Crew Golden Hour Deck
+### #324 Straw Hat Crew Golden Hour Deck
 
 <img src="assets/gpt-image-2-x-discussions/straw-hat-crew-golden-hour-deck-1.jpg" alt="Straw Hat Crew Golden Hour Deck" width="540">
 
@@ -5344,7 +5882,7 @@ the Straw Hat crew gathered on the deck of the Thousand Sunny at golden hour, ea
 
 ---
 
-### #296 Strawberry Soft Serve Product
+### #325 Strawberry Soft Serve Product
 
 <img src="assets/gpt-image-2-x-discussions/strawberry-soft-serve-product-1.jpg" alt="Strawberry Soft Serve Product" width="540">
 
@@ -5361,7 +5899,7 @@ Ultra-realistic product photography of a rich strawberry soft-serve ice cream in
 
 ---
 
-### #297 Studio Portrait Of A Fluffy Blue Eyed Kitten
+### #326 Studio Portrait Of A Fluffy Blue Eyed Kitten
 
 <img src="assets/gpt-image-2-x-discussions/studio-portrait-of-a-fluffy-blue-eyed-kitten-1.jpg" alt="Studio Portrait Of A Fluffy Blue Eyed Kitten" width="440">
 
@@ -5378,7 +5916,7 @@ A centered studio portrait of a fluffy {argument name="cat breed" default="ragdo
 
 ---
 
-### #298 Torn Paper Split Face Editorial Portrait
+### #327 Torn Paper Split Face Editorial Portrait
 
 <img src="assets/gpt-image-2-x-discussions/torn-paper-split-face-editorial-portrait-1.jpg" alt="Torn Paper Split Face Editorial Portrait" width="440">
 
@@ -5395,7 +5933,7 @@ The painting contains only one face: that of an elegant young female model with 
 
 ---
 
-### #299 Vintage Miami Art Date Comic Page
+### #328 Vintage Miami Art Date Comic Page
 
 <img src="assets/gpt-image-2-x-discussions/vintage-miami-art-date-comic-page-1.jpg" alt="Vintage Miami Art Date Comic Page" width="360">
 
@@ -5412,7 +5950,7 @@ A vintage American comic-book page in a faded 1950s romance-adventure style, pri
 
 ---
 
-### #300 Vintage Newspaper Front Page
+### #329 Vintage Newspaper Front Page
 
 | View 1 | View 2 | View 3 |
 | --- | --- | --- |
@@ -5432,7 +5970,7 @@ Create the most realistic front page design of a vintage newspaper featuring the
 
 ---
 
-### #301 Ai Development Efficiency Comic
+### #330 Ai Development Efficiency Comic
 
 <img src="assets/gpt-image-2-x-discussions/ai-development-efficiency-comic-1.jpg" alt="Ai Development Efficiency Comic" width="360">
 
@@ -5449,7 +5987,7 @@ Create an "Out the Window" meme-style four-panel comic titled "How to Improve De
 
 ---
 
-### #302 Anime Character Blueprint Sheet
+### #331 Anime Character Blueprint Sheet
 
 <img src="assets/gpt-image-2-x-discussions/anime-character-blueprint-sheet-1.jpg" alt="Anime Character Blueprint Sheet" width="440">
 
@@ -5466,7 +6004,7 @@ Create an "Out the Window" meme-style four-panel comic titled "How to Improve De
 
 ---
 
-### #303 Anime Girl Through A Peephole
+### #332 Anime Girl Through A Peephole
 
 <img src="assets/gpt-image-2-x-discussions/anime-girl-through-a-peephole-1.jpg" alt="Anime Girl Through A Peephole" width="440">
 
@@ -5483,7 +6021,7 @@ A hyper-detailed anime-style fisheye peephole portrait of a young woman leaning 
 
 ---
 
-### #304 Asian Fashion Portrait
+### #333 Asian Fashion Portrait
 
 <img src="assets/gpt-image-2-x-discussions/asian-fashion-portrait-1.jpg" alt="Asian Fashion Portrait" width="620">
 
@@ -5500,7 +6038,7 @@ a stunning asian woman, pale skin, minimalistic makeup, calm and distant express
 
 ---
 
-### #305 Baoyu Shonen Anime Character Sheet
+### #334 Baoyu Shonen Anime Character Sheet
 
 <img src="assets/gpt-image-2-x-discussions/baoyu-shonen-anime-character-sheet-1.jpg" alt="Baoyu Shonen Anime Character Sheet" width="440">
 
@@ -5517,7 +6055,7 @@ Based on everything you know about me, make a character sheet of shonen-style an
 
 ---
 
-### #306 Biological Life Cycle Diagram
+### #335 Biological Life Cycle Diagram
 
 <img src="assets/gpt-image-2-x-discussions/biological-life-cycle-diagram-1.jpg" alt="Biological Life Cycle Diagram" width="540">
 
@@ -5534,7 +6072,7 @@ the life cycle of {argument name="insect" default="house fly"} showing amazing e
 
 ---
 
-### #307 Boyfriend Pov Korean Idol Portrait
+### #336 Boyfriend Pov Korean Idol Portrait
 
 <img src="assets/gpt-image-2-x-discussions/boyfriend-pov-korean-idol-portrait-1.jpg" alt="Boyfriend Pov Korean Idol Portrait" width="360">
 
@@ -5551,7 +6089,7 @@ the life cycle of {argument name="insect" default="house fly"} showing amazing e
 
 ---
 
-### #308 Censored Samurai Engraving
+### #337 Censored Samurai Engraving
 
 <img src="assets/gpt-image-2-x-discussions/censored-samurai-engraving-1.jpg" alt="Censored Samurai Engraving" width="540">
 
@@ -5568,7 +6106,7 @@ A minimalist monochrome illustration of a Japanese samurai bust in three-quarter
 
 ---
 
-### #309 Chibi Rainbow Girl In Fantasy Cafe
+### #338 Chibi Rainbow Girl In Fantasy Cafe
 
 <img src="assets/gpt-image-2-x-discussions/chibi-rainbow-girl-in-fantasy-cafe-1.jpg" alt="Chibi Rainbow Girl In Fantasy Cafe" width="360">
 
@@ -5585,7 +6123,7 @@ A highly detailed, whimsical anime cafe illustration in a vertical composition, 
 
 ---
 
-### #310 Child Guitar Studio Rehearsal Portrait
+### #339 Child Guitar Studio Rehearsal Portrait
 
 <img src="assets/gpt-image-2-x-discussions/child-guitar-studio-rehearsal-portrait-1.jpg" alt="Child Guitar Studio Rehearsal Portrait" width="440">
 
@@ -5602,7 +6140,7 @@ Preserve the face, proportions, and external features of the model as in the ref
 
 ---
 
-### #311 Chinese Prompt Sheet For Gpt Image
+### #340 Chinese Prompt Sheet For Gpt Image
 
 <img src="assets/gpt-image-2-x-discussions/chinese-prompt-sheet-for-gpt-image-2-1.jpg" alt="Chinese Prompt Sheet For Gpt Image" width="620">
 
@@ -5619,7 +6157,7 @@ A clean screenshot-like image showing a dark charcoal rounded-rectangle panel fi
 
 ---
 
-### #312 Chuunibyou Anime Girl In Neon Lab
+### #341 Chuunibyou Anime Girl In Neon Lab
 
 <img src="assets/gpt-image-2-x-discussions/chuunibyou-anime-girl-in-neon-lab-1.jpg" alt="Chuunibyou Anime Girl In Neon Lab" width="620">
 
@@ -5636,7 +6174,7 @@ A dynamic anime illustration of a {argument name="character age vibe" default="t
 
 ---
 
-### #313 Cinematic Studio Portrait
+### #342 Cinematic Studio Portrait
 
 | View 1 | View 2 |
 | --- | --- |
@@ -5655,7 +6193,7 @@ Studio portrait of a young adult woman with long wavy red hair and fair freckled
 
 ---
 
-### #314 Cockatiel Owner Seed Spill Comic
+### #343 Cockatiel Owner Seed Spill Comic
 
 <img src="assets/gpt-image-2-x-discussions/cockatiel-owner-seed-spill-comic-1.jpg" alt="Cockatiel Owner Seed Spill Comic" width="440">
 
@@ -5672,7 +6210,7 @@ A single-panel Japanese comic-style illustration on a light wooden floor, drawn 
 
 ---
 
-### #315 Convex Mirror Neon Street Selfie
+### #344 Convex Mirror Neon Street Selfie
 
 <img src="assets/gpt-image-2-x-discussions/convex-mirror-neon-street-selfie-1.jpg" alt="Convex Mirror Neon Street Selfie" width="440">
 
@@ -5689,7 +6227,7 @@ A hyper-realistic nighttime street photo seen entirely through a large circular 
 
 ---
 
-### #316 Convex Mirror Night Street Selfie
+### #345 Convex Mirror Night Street Selfie
 
 <img src="assets/gpt-image-2-x-discussions/convex-mirror-night-street-selfie-1.jpg" alt="Convex Mirror Night Street Selfie" width="440">
 
@@ -5706,7 +6244,7 @@ A realistic nighttime street photo shot as a mirror selfie through a large roads
 
 ---
 
-### #317 Cyberpunk Girl With Giant Claw Arm
+### #346 Cyberpunk Girl With Giant Claw Arm
 
 <img src="assets/gpt-image-2-x-discussions/cyberpunk-girl-with-giant-claw-arm-1.jpg" alt="Cyberpunk Girl With Giant Claw Arm" width="440">
 
@@ -5723,7 +6261,7 @@ A dark cyberpunk anime illustration of a lone young woman with a massive mechani
 
 ---
 
-### #318 Cyberpunk Girl With Giant Mech Claw
+### #347 Cyberpunk Girl With Giant Mech Claw
 
 <img src="assets/gpt-image-2-x-discussions/cyberpunk-girl-with-giant-mech-claw-1.jpg" alt="Cyberpunk Girl With Giant Mech Claw" width="440">
 
@@ -5740,7 +6278,7 @@ A dark cyberpunk anime illustration of a small eerie girl standing in a narrow r
 
 ---
 
-### #319 Daily Snapshot Anime Figure
+### #348 Daily Snapshot Anime Figure
 
 | View 1 | View 2 |
 | --- | --- |
@@ -5759,7 +6297,7 @@ A dark cyberpunk anime illustration of a small eerie girl standing in a narrow r
 
 ---
 
-### #320 Dark Fantasy Stage Poster
+### #349 Dark Fantasy Stage Poster
 
 <img src="assets/gpt-image-2-x-discussions/dark-fantasy-stage-poster-1.jpg" alt="Dark Fantasy Stage Poster" width="360">
 
@@ -5776,7 +6314,7 @@ A dramatic vertical Japanese stage-play poster in luxurious dark fantasy anime s
 
 ---
 
-### #321 E Commerce Main Image 3D Product Box Dieline Visualization
+### #350 E Commerce Main Image 3D Product Box Dieline Visualization
 
 | View 1 | View 2 |
 | --- | --- |
@@ -5795,7 +6333,7 @@ Assemble the dieline into a flawless 3D box with accurate panels, clean folds, u
 
 ---
 
-### #322 E Commerce Main Image Child Cow Onesie Three View Sheet
+### #351 E Commerce Main Image Child Cow Onesie Three View Sheet
 
 <img src="assets/gpt-image-2-x-discussions/e-commerce-main-image-child-cow-onesie-three-view-sheet-1.jpg" alt="E Commerce Main Image Child Cow Onesie Three View Sheet" width="540">
 
@@ -5812,7 +6350,7 @@ Assemble the dieline into a flawless 3D box with accurate panels, clean folds, u
 
 ---
 
-### #323 E Commerce Main Image Child Three View Clothing Reference
+### #352 E Commerce Main Image Child Three View Clothing Reference
 
 <img src="assets/gpt-image-2-x-discussions/e-commerce-main-image-child-three-view-clothing-reference-1.jpg" alt="E Commerce Main Image Child Three View Clothing Reference" width="540">
 
@@ -5829,7 +6367,7 @@ Assemble the dieline into a flawless 3D box with accurate panels, clean folds, u
 
 ---
 
-### #324 E Commerce Main Image Cinematic Potato Chips Ad
+### #353 E Commerce Main Image Cinematic Potato Chips Ad
 
 <img src="assets/gpt-image-2-x-discussions/e-commerce-main-image-cinematic-potato-chips-ad-1.jpg" alt="E Commerce Main Image Cinematic Potato Chips Ad" width="620">
 
@@ -5846,7 +6384,7 @@ Create a high-impact commercial snack advertisement in a dramatic studio setting
 
 ---
 
-### #325 E Commerce Main Image Classical Literature Themed Phone Case
+### #354 E Commerce Main Image Classical Literature Themed Phone Case
 
 <img src="assets/gpt-image-2-x-discussions/e-commerce-main-image-classical-literature-themed-phone-case-1.jpg" alt="E Commerce Main Image Classical Literature Themed Phone Case" width="440">
 
@@ -5863,7 +6401,7 @@ Create a high-impact commercial snack advertisement in a dramatic studio setting
 
 ---
 
-### #326 E Commerce Main Image Dark Ancient Chinese Style Packaging
+### #355 E Commerce Main Image Dark Ancient Chinese Style Packaging
 
 <img src="assets/gpt-image-2-x-discussions/e-commerce-main-image-dark-ancient-chinese-style-packaging-1.jpg" alt="E Commerce Main Image Dark Ancient Chinese Style Packaging" width="540">
 
@@ -5880,7 +6418,7 @@ Create a high-impact commercial snack advertisement in a dramatic studio setting
 
 ---
 
-### #327 E Commerce Main Image Gourmet Burger Commercial Photography
+### #356 E Commerce Main Image Gourmet Burger Commercial Photography
 
 <img src="assets/gpt-image-2-x-discussions/e-commerce-main-image-gourmet-burger-commercial-photography-1.jpg" alt="E Commerce Main Image Gourmet Burger Commercial Photography" width="440">
 
@@ -5897,7 +6435,7 @@ A premium fast-food commercial product photograph of a gourmet cheeseburger cent
 
 ---
 
-### #328 E Commerce Main Image Japanese Auto Laundry Folder Ad
+### #357 E Commerce Main Image Japanese Auto Laundry Folder Ad
 
 <img src="assets/gpt-image-2-x-discussions/e-commerce-main-image-japanese-auto-laundry-folder-ad-1.jpg" alt="E Commerce Main Image Japanese Auto Laundry Folder Ad" width="360">
 
@@ -5914,7 +6452,7 @@ Create a clean Japanese lifestyle advertisement poster for a futuristic compact 
 
 ---
 
-### #329 E Commerce Main Image Luxury Handbag Sunset Ad
+### #358 E Commerce Main Image Luxury Handbag Sunset Ad
 
 <img src="assets/gpt-image-2-x-discussions/e-commerce-main-image-luxury-handbag-sunset-ad-1.jpg" alt="E Commerce Main Image Luxury Handbag Sunset Ad" width="440">
 
@@ -5931,7 +6469,7 @@ Luxury fashion advertisement, vertical editorial product ad shot at golden hour 
 
 ---
 
-### #330 E Commerce Main Image Luxury Skincare Product Page Mockup
+### #359 E Commerce Main Image Luxury Skincare Product Page Mockup
 
 <img src="assets/gpt-image-2-x-discussions/e-commerce-main-image-luxury-skincare-product-page-mockup-1.jpg" alt="E Commerce Main Image Luxury Skincare Product Page Mockup" width="620">
 
@@ -5948,7 +6486,7 @@ Luxury fashion advertisement, vertical editorial product ad shot at golden hour 
 
 ---
 
-### #331 E Commerce Main Image Minimal Analog Wall Clock At 05
+### #360 E Commerce Main Image Minimal Analog Wall Clock At 05
 
 <img src="assets/gpt-image-2-x-discussions/e-commerce-main-image-minimal-analog-wall-clock-at-05-29-1.jpg" alt="E Commerce Main Image Minimal Analog Wall Clock At 05" width="540">
 
@@ -5965,7 +6503,7 @@ A minimalist studio photograph of a round analog wall clock mounted on a smooth 
 
 ---
 
-### #332 E Commerce Main Image Minimalist Hydrating Serum Product Shot
+### #361 E Commerce Main Image Minimalist Hydrating Serum Product Shot
 
 <img src="assets/gpt-image-2-x-discussions/e-commerce-main-image-minimalist-hydrating-serum-product-shot-1.jpg" alt="E Commerce Main Image Minimalist Hydrating Serum Product Shot" width="540">
 
@@ -5982,7 +6520,7 @@ A minimalist luxury skincare product photograph of a frosted glass serum bottle 
 
 ---
 
-### #333 E Commerce Main Image New Chinese Aesthetics Style Chart
+### #362 E Commerce Main Image New Chinese Aesthetics Style Chart
 
 <img src="assets/gpt-image-2-x-discussions/e-commerce-main-image-new-chinese-aesthetics-style-chart-1.jpg" alt="E Commerce Main Image New Chinese Aesthetics Style Chart" width="360">
 
@@ -5999,7 +6537,7 @@ A minimalist luxury skincare product photograph of a frosted glass serum bottle 
 
 ---
 
-### #334 E Commerce Main Image Split Screen Athleisure Ad
+### #363 E Commerce Main Image Split Screen Athleisure Ad
 
 <img src="assets/gpt-image-2-x-discussions/e-commerce-main-image-split-screen-athleisure-ad-1.jpg" alt="E Commerce Main Image Split Screen Athleisure Ad" width="540">
 
@@ -6016,7 +6554,7 @@ Create a square split-screen e-commerce social ad with a clean, premium sportswe
 
 ---
 
-### #335 E Commerce Main Image Split Screen Athleisure Couch Ad
+### #364 E Commerce Main Image Split Screen Athleisure Couch Ad
 
 <img src="assets/gpt-image-2-x-discussions/e-commerce-main-image-split-screen-athleisure-couch-ad-1.jpg" alt="E Commerce Main Image Split Screen Athleisure Couch Ad" width="540">
 
@@ -6033,7 +6571,7 @@ Create a clean, square split-screen commercial image for athleisure clothing wit
 
 ---
 
-### #336 E Commerce Main Image Split Screen Product Ad Poster
+### #365 E Commerce Main Image Split Screen Product Ad Poster
 
 <img src="assets/gpt-image-2-x-discussions/e-commerce-main-image-split-screen-product-ad-poster-1.jpg" alt="E Commerce Main Image Split Screen Product Ad Poster" width="540">
 
@@ -6050,7 +6588,7 @@ Create a clean, square split-screen commercial image for athleisure clothing wit
 
 ---
 
-### #337 E Commerce Main Image Three View Hooded Fantasy Dress Sheet
+### #366 E Commerce Main Image Three View Hooded Fantasy Dress Sheet
 
 <img src="assets/gpt-image-2-x-discussions/e-commerce-main-image-three-view-hooded-fantasy-dress-sheet-1.jpg" alt="E Commerce Main Image Three View Hooded Fantasy Dress Sheet" width="540">
 
@@ -6067,7 +6605,7 @@ Create a clean, square split-screen commercial image for athleisure clothing wit
 
 ---
 
-### #338 E Commerce Main Image Vitamin C Skincare Ad
+### #367 E Commerce Main Image Vitamin C Skincare Ad
 
 <img src="assets/gpt-image-2-x-discussions/e-commerce-main-image-vitamin-c-skincare-ad-1.jpg" alt="E Commerce Main Image Vitamin C Skincare Ad" width="540">
 
@@ -6084,7 +6622,7 @@ Create a clean luxury skincare product advertisement in a square 1:1 layout with
 
 ---
 
-### #339 Eastern Fantasy Woman Portrait
+### #368 Eastern Fantasy Woman Portrait
 
 | View 1 | View 2 |
 | --- | --- |
@@ -6103,7 +6641,7 @@ Create a clean luxury skincare product advertisement in a square 1:1 layout with
 
 ---
 
-### #340 Find The Cigar Man In Madrid
+### #369 Find The Cigar Man In Madrid
 
 <img src="assets/gpt-image-2-x-discussions/find-the-cigar-man-in-madrid-1.jpg" alt="Find The Cigar Man In Madrid" width="360">
 
@@ -6120,7 +6658,7 @@ A highly detailed, colorful where’s-Waldo-style illustration of a crowded publ
 
 ---
 
-### #341 Flash Mirror Selfie In Red Restroom
+### #370 Flash Mirror Selfie In Red Restroom
 
 | View 1 | View 2 |
 | --- | --- |
@@ -6139,7 +6677,7 @@ A candid smartphone mirror selfie in a moody upscale restroom with deep {argumen
 
 ---
 
-### #342 Flash Mirror Selfie In Retro Bathroom
+### #371 Flash Mirror Selfie In Retro Bathroom
 
 | View 1 | View 2 |
 | --- | --- |
@@ -6158,7 +6696,7 @@ A candid flash mirror selfie in a small retro bathroom, shot vertically with a r
 
 ---
 
-### #343 Floating 3D Head In Blue Sky
+### #372 Floating 3D Head In Blue Sky
 
 <img src="assets/gpt-image-2-x-discussions/floating-3d-head-in-blue-sky-1.jpg" alt="Floating 3D Head In Blue Sky" width="440">
 
@@ -6175,7 +6713,7 @@ Using the provided reference image, isolate the same person’s head and recreat
 
 ---
 
-### #344 Food Lifecycle Infographic
+### #373 Food Lifecycle Infographic
 
 | View 1 | View 2 | View 3 |
 | --- | --- | --- |
@@ -6195,7 +6733,7 @@ An educational infographic themed "Life of {argument name="food name" default="G
 
 ---
 
-### #345 Forced Perspective Korean Idol Portrait
+### #374 Forced Perspective Korean Idol Portrait
 
 <img src="assets/gpt-image-2-x-discussions/forced-perspective-korean-idol-portrait-1.jpg" alt="Forced Perspective Korean Idol Portrait" width="360">
 
@@ -6212,7 +6750,7 @@ An educational infographic themed "Life of {argument name="food name" default="G
 
 ---
 
-### #346 Four Seasons Shanghai Bund Panorama
+### #375 Four Seasons Shanghai Bund Panorama
 
 <img src="assets/gpt-image-2-x-discussions/four-seasons-shanghai-bund-panorama-1.jpg" alt="Four Seasons Shanghai Bund Panorama" width="540">
 
@@ -6229,7 +6767,7 @@ Hyper-realistic digital illustration of {Scene}, presented as a single continuou
 
 ---
 
-### #347 French New Wave Gpt Image 2 Poster
+### #376 French New Wave Gpt Image 2 Poster
 
 <img src="assets/gpt-image-2-x-discussions/french-new-wave-gpt-image-2-poster-1.jpg" alt="French New Wave Gpt Image 2 Poster" width="440">
 
@@ -6246,7 +6784,7 @@ Hyper-realistic digital illustration of {Scene}, presented as a single continuou
 
 ---
 
-### #348 Fuji Couple 3X3 Grid Collage
+### #377 Fuji Couple 3X3 Grid Collage
 
 <img src="assets/gpt-image-2-x-discussions/fuji-couple-3x3-grid-collage-1.jpg" alt="Fuji Couple 3X3 Grid Collage" width="360">
 
@@ -6263,7 +6801,7 @@ Hyper-realistic digital illustration of {Scene}, presented as a single continuou
 
 ---
 
-### #349 Futuristic Desert Worldbuilding Set
+### #378 Futuristic Desert Worldbuilding Set
 
 <img src="assets/gpt-image-2-x-discussions/futuristic-desert-worldbuilding-set-1.jpg" alt="Futuristic Desert Worldbuilding Set" width="620">
 
@@ -6280,7 +6818,7 @@ Create a complete visual worldbuilding set for a futuristic desert civilization 
 
 ---
 
-### #350 Geographic Map Illustration
+### #379 Geographic Map Illustration
 
 <img src="assets/gpt-image-2-x-discussions/geographic-map-illustration-1.jpg" alt="Geographic Map Illustration" width="620">
 
@@ -6297,7 +6835,7 @@ an image on an {argument name="country" default="Indian"} physical map
 
 ---
 
-### #351 Gpt Image Case
+### #380 Gpt Image Case
 
 <img src="assets/gpt-image-2-x-discussions/gpt-image-case-1.jpg" alt="Gpt Image Case" width="620">
 
@@ -6314,7 +6852,7 @@ GPT-Image-2 的世界知识里，有些玩法真的很酷。 “在旧金山的�
 
 ---
 
-### #352 Hand Drawn Feynman Infographic Card
+### #381 Hand Drawn Feynman Infographic Card
 
 <img src="assets/gpt-image-2-x-discussions/hand-drawn-feynman-infographic-card-1.jpg" alt="Hand Drawn Feynman Infographic Card" width="360">
 
@@ -6331,7 +6869,7 @@ Create a hand-drawn style infographic card in a 9:16 vertical format. The card s
 
 ---
 
-### #353 Hand Drawn Infographic Card
+### #382 Hand Drawn Infographic Card
 
 <img src="assets/gpt-image-2-x-discussions/hand-drawn-infographic-card-1.jpg" alt="Hand Drawn Infographic Card" width="360">
 
@@ -6348,7 +6886,7 @@ Create a hand-drawn style infographic card with a 9:16 vertical ratio. The card 
 
 ---
 
-### #354 Hermes Agent Character Design Sheet
+### #383 Hermes Agent Character Design Sheet
 
 <img src="assets/gpt-image-2-x-discussions/hermes-agent-character-design-sheet-1.jpg" alt="Hermes Agent Character Design Sheet" width="440">
 
@@ -6365,7 +6903,7 @@ Create a character design sheet for Hermes Agent, with key info
 
 ---
 
-### #355 High End Cinematic Fashion Portrait
+### #384 High End Cinematic Fashion Portrait
 
 | View 1 | View 2 |
 | --- | --- |
@@ -6384,7 +6922,7 @@ Create a character design sheet for Hermes Agent, with key info
 
 ---
 
-### #356 Hooded Fantasy Figure With Obscured Face
+### #385 Hooded Fantasy Figure With Obscured Face
 
 <img src="assets/gpt-image-2-x-discussions/hooded-fantasy-figure-with-obscured-face-1.jpg" alt="Hooded Fantasy Figure With Obscured Face" width="540">
 
@@ -6401,7 +6939,7 @@ A minimalist fantasy character portrait centered on a plain light gray backgroun
 
 ---
 
-### #357 Japanese Business Slide On E Application
+### #386 Japanese Business Slide On E Application
 
 <img src="assets/gpt-image-2-x-discussions/japanese-business-slide-on-e-application-1.jpg" alt="Japanese Business Slide On E Application" width="620">
 
@@ -6418,7 +6956,7 @@ A minimalist fantasy character portrait centered on a plain light gray backgroun
 
 ---
 
-### #358 Japanese Character Relationship Chart Poster
+### #387 Japanese Character Relationship Chart Poster
 
 <img src="assets/gpt-image-2-x-discussions/japanese-character-relationship-chart-poster-1.jpg" alt="Japanese Character Relationship Chart Poster" width="440">
 
@@ -6435,7 +6973,7 @@ Using REFERENCE_0 as the cast reference, transform the simple lineup into an orn
 
 ---
 
-### #359 Japanese Corporate Scope Slide
+### #388 Japanese Corporate Scope Slide
 
 <img src="assets/gpt-image-2-x-discussions/japanese-corporate-scope-slide-1.jpg" alt="Japanese Corporate Scope Slide" width="620">
 
@@ -6452,7 +6990,7 @@ Using REFERENCE_0 as the cast reference, transform the simple lineup into an orn
 
 ---
 
-### #360 Japanese Shonen Manga Quill Page
+### #389 Japanese Shonen Manga Quill Page
 
 <img src="assets/gpt-image-2-x-discussions/japanese-shonen-manga-quill-page-1.jpg" alt="Japanese Shonen Manga Quill Page" width="360">
 
@@ -6469,7 +7007,7 @@ Make a sample page of a colorized Japanese shonen adventure manga. The page shou
 
 ---
 
-### #361 Kawaii Coffee Dog Vector Illustration
+### #390 Kawaii Coffee Dog Vector Illustration
 
 <img src="assets/gpt-image-2-x-discussions/kawaii-coffee-dog-vector-illustration-1.jpg" alt="Kawaii Coffee Dog Vector Illustration" width="620">
 
@@ -6486,7 +7024,7 @@ a cute kawaii cartoon {argument name="animal" default="dog"} holding a steaming 
 
 ---
 
-### #362 Latin American Tech Festival Poster
+### #391 Latin American Tech Festival Poster
 
 <img src="assets/gpt-image-2-x-discussions/latin-american-tech-festival-poster-1.jpg" alt="Latin American Tech Festival Poster" width="540">
 
@@ -6503,7 +7041,7 @@ Create a highly detailed, colorful isometric festival poster illustration of a b
 
 ---
 
-### #363 Luxury Watch Technical Poster
+### #392 Luxury Watch Technical Poster
 
 <img src="assets/gpt-image-2-x-discussions/luxury-watch-technical-poster-1.jpg" alt="Luxury Watch Technical Poster" width="360">
 
@@ -6520,7 +7058,7 @@ Create a highly detailed, colorful isometric festival poster illustration of a b
 
 ---
 
-### #364 Maple Personal Anime Infographic
+### #393 Maple Personal Anime Infographic
 
 <img src="assets/gpt-image-2-x-discussions/maple-personal-anime-infographic-1.jpg" alt="Maple Personal Anime Infographic" width="440">
 
@@ -6537,7 +7075,7 @@ Knowing everything you know about me, make an infographic of me. Make a cartoon 
 
 ---
 
-### #365 Maradona Boca Juniors Infographic Poster
+### #394 Maradona Boca Juniors Infographic Poster
 
 <img src="assets/gpt-image-2-x-discussions/maradona-boca-juniors-infographic-poster-1.jpg" alt="Maradona Boca Juniors Infographic Poster" width="360">
 
@@ -6554,7 +7092,7 @@ infographic poster of {argument name="player" default="Maradona"} at {argument n
 
 ---
 
-### #366 Marcus Rashford Inter Milan Wallpaper
+### #395 Marcus Rashford Inter Milan Wallpaper
 
 | View 1 | View 2 |
 | --- | --- |
@@ -6573,7 +7111,7 @@ Make an image, a {argument name="player" default="Marcus Rashford"} design for {
 
 ---
 
-### #367 Minimal Futuristic Anime Girl Portrait
+### #396 Minimal Futuristic Anime Girl Portrait
 
 <img src="assets/gpt-image-2-x-discussions/minimal-futuristic-anime-girl-portrait-1.jpg" alt="Minimal Futuristic Anime Girl Portrait" width="440">
 
@@ -6590,7 +7128,7 @@ A simple anime-style upper-body character illustration on a plain light gray bac
 
 ---
 
-### #368 Minimal Sci Fi Anime Girl Portrait
+### #397 Minimal Sci Fi Anime Girl Portrait
 
 <img src="assets/gpt-image-2-x-discussions/minimal-sci-fi-anime-girl-portrait-1.jpg" alt="Minimal Sci Fi Anime Girl Portrait" width="440">
 
@@ -6607,7 +7145,7 @@ A simple anime-style upper-body portrait of a futuristic young woman centered on
 
 ---
 
-### #369 Mirror Editorial Portrait
+### #398 Mirror Editorial Portrait
 
 <img src="assets/gpt-image-2-x-discussions/mirror-editorial-portrait-1.jpg" alt="Mirror Editorial Portrait" width="360">
 
@@ -6624,7 +7162,7 @@ Stunningly beautiful woman with a cool, aloof atmospheric vibe, exquisite and re
 
 ---
 
-### #370 Modern Indie Comic Page For Kids
+### #399 Modern Indie Comic Page For Kids
 
 <img src="assets/gpt-image-2-x-discussions/modern-indie-comic-page-for-kids-1.jpg" alt="Modern Indie Comic Page For Kids" width="440">
 
@@ -6641,7 +7179,7 @@ A page of a comic book in the style of modern indie comic topic: a story for 6 y
 
 ---
 
-### #371 Motocross Dirt Bike Action Portrait
+### #400 Motocross Dirt Bike Action Portrait
 
 <img src="assets/gpt-image-2-x-discussions/motocross-dirt-bike-action-portrait-1.jpg" alt="Motocross Dirt Bike Action Portrait" width="440">
 
@@ -6658,7 +7196,7 @@ A cinematic high resolution action portrait of a young man riding a modern motoc
 
 ---
 
-### #372 Neon Tattoo Side Profile Portrait
+### #401 Neon Tattoo Side Profile Portrait
 
 <img src="assets/gpt-image-2-x-discussions/neon-tattoo-side-profile-portrait-1.jpg" alt="Neon Tattoo Side Profile Portrait" width="440">
 
@@ -6675,7 +7213,7 @@ photorealistic portrait of a real person with facial features identical to the m
 
 ---
 
-### #373 Openai Livestream Rahul Cto Screenshot
+### #402 Openai Livestream Rahul Cto Screenshot
 
 <img src="assets/gpt-image-2-x-discussions/openai-livestream-rahul-cto-screenshot-1.jpg" alt="Openai Livestream Rahul Cto Screenshot" width="620">
 
@@ -6692,7 +7230,7 @@ Youtube screenshot of an openai livestream where sam altman and rahul gandhi ann
 
 ---
 
-### #374 Openai Researcher Chinese Comic
+### #403 Openai Researcher Chinese Comic
 
 <img src="assets/gpt-image-2-x-discussions/openai-researcher-chinese-comic-1.jpg" alt="Openai Researcher Chinese Comic" width="360">
 
@@ -6709,7 +7247,7 @@ Generate a full color Chinese-text manga about this OpenAI 研究科学家, 陈�
 
 ---
 
-### #375 Pascal B Comic Strip History
+### #404 Pascal B Comic Strip History
 
 | View 1 | View 2 | View 3 |
 | --- | --- | --- |
@@ -6729,7 +7267,7 @@ a comic about {argument name="subject" default="Pascal-B"}
 
 ---
 
-### #376 Personal Anime Infographic Template
+### #405 Personal Anime Infographic Template
 
 <img src="assets/gpt-image-2-x-discussions/personal-anime-infographic-template-1.jpg" alt="Personal Anime Infographic Template" width="360">
 
@@ -6741,12 +7279,12 @@ a comic about {argument name="subject" default="Pascal-B"}
 **Prompt:**
 
 ```text
-Knowing everything you know about me, make an infographic of me. Make a cartoon anime style image. I'd love to see what you got.
+Knowing everything you know about me, make an infographic of me. Make it a cartoon anime style image.
 ```
 
 ---
 
-### #377 Physical Exam Question Answer Set
+### #406 Physical Exam Question Answer Set
 
 | View 1 | View 2 | View 3 |
 | --- | --- | --- |
@@ -6766,7 +7304,7 @@ generate 4 images and each image is an answer of provided question
 
 ---
 
-### #378 Political Map Visualization
+### #407 Political Map Visualization
 
 <img src="assets/gpt-image-2-x-discussions/political-map-visualization-1.jpg" alt="Political Map Visualization" width="540">
 
@@ -6783,7 +7321,7 @@ an image on a {argument name="region" default="indian"} political map
 
 ---
 
-### #379 Product Marketing Elegant Japanese Divorce Law Lp Hero
+### #408 Product Marketing Elegant Japanese Divorce Law Lp Hero
 
 <img src="assets/gpt-image-2-x-discussions/product-marketing-elegant-japanese-divorce-law-lp-hero-1.jpg" alt="Product Marketing Elegant Japanese Divorce Law Lp Hero" width="620">
 
@@ -6800,7 +7338,7 @@ Create a polished Japanese landing page hero image for a fictional divorce-law f
 
 ---
 
-### #380 Product Marketing Hand Drawn Hermes Agent Poster
+### #409 Product Marketing Hand Drawn Hermes Agent Poster
 
 <img src="assets/gpt-image-2-x-discussions/product-marketing-hand-drawn-hermes-agent-poster-1.jpg" alt="Product Marketing Hand Drawn Hermes Agent Poster" width="440">
 
@@ -6817,7 +7355,7 @@ Generate a hand-drawn style promotional poster introducing {argument name="subje
 
 ---
 
-### #381 Product Marketing Hidden Engraved Rice Grain
+### #410 Product Marketing Hidden Engraved Rice Grain
 
 <img src="assets/gpt-image-2-x-discussions/product-marketing-hidden-engraved-rice-grain-1.jpg" alt="Product Marketing Hidden Engraved Rice Grain" width="620">
 
@@ -6834,7 +7372,7 @@ A photorealistic close-up tabletop scene showing a large mound of uncooked long-
 
 ---
 
-### #382 Product Marketing Japanese Eel Derby Logo
+### #411 Product Marketing Japanese Eel Derby Logo
 
 <img src="assets/gpt-image-2-x-discussions/product-marketing-japanese-eel-derby-logo-1.jpg" alt="Product Marketing Japanese Eel Derby Logo" width="540">
 
@@ -6851,7 +7389,7 @@ Create a bold Japanese logo on a clean light gray background for a fictional rac
 
 ---
 
-### #383 Product Marketing Japanese Inheritance Tax Lp Hero
+### #412 Product Marketing Japanese Inheritance Tax Lp Hero
 
 <img src="assets/gpt-image-2-x-discussions/product-marketing-japanese-inheritance-tax-lp-hero-1.jpg" alt="Product Marketing Japanese Inheritance Tax Lp Hero" width="620">
 
@@ -6868,7 +7406,7 @@ Create a clean, premium Japanese landing page hero image for a fictional tax acc
 
 ---
 
-### #384 Product Marketing Japanese Law Tax Services Lp Hero
+### #413 Product Marketing Japanese Law Tax Services Lp Hero
 
 <img src="assets/gpt-image-2-x-discussions/product-marketing-japanese-law-tax-services-lp-hero-1.jpg" alt="Product Marketing Japanese Law Tax Services Lp Hero" width="620">
 
@@ -6885,7 +7423,7 @@ Create a polished Japanese landing-page hero banner for a fictional combined law
 
 ---
 
-### #385 Product Marketing Surreal Cowboy Fashion Portrait
+### #414 Product Marketing Surreal Cowboy Fashion Portrait
 
 | View 1 | View 2 |
 | --- | --- |
@@ -6904,7 +7442,7 @@ A surreal fashion portrait of a mysterious cowboy figure centered in the frame, 
 
 ---
 
-### #386 Professional Automotive Technical Infographic
+### #415 Professional Automotive Technical Infographic
 
 <img src="assets/gpt-image-2-x-discussions/professional-automotive-technical-infographic-1.jpg" alt="Professional Automotive Technical Infographic" width="360">
 
@@ -6921,7 +7459,7 @@ Chinese infographic with clear layout, striking large titles, and organized para
 
 ---
 
-### #387 Psa 10 Pokemon Slab Method
+### #416 Psa 10 Pokemon Slab Method
 
 <img src="assets/gpt-image-2-x-discussions/psa-10-pokemon-slab-method-1.jpg" alt="Psa 10 Pokemon Slab Method" width="440">
 
@@ -6938,7 +7476,7 @@ PSA 10 Pokemon slab [insert image]
 
 ---
 
-### #388 Rubber Duck Adventure Movie Poster
+### #417 Rubber Duck Adventure Movie Poster
 
 | View 1 | View 2 |
 | --- | --- |
@@ -6957,7 +7495,7 @@ A story about a cute rubber duck boy named "{argument name="character name" defa
 
 ---
 
-### #389 Satirical Expensive Supplements Cartoon
+### #418 Satirical Expensive Supplements Cartoon
 
 <img src="assets/gpt-image-2-x-discussions/satirical-expensive-supplements-cartoon-1.jpg" alt="Satirical Expensive Supplements Cartoon" width="540">
 
@@ -6974,7 +7512,7 @@ A clean, square editorial cartoon in flat vector style with soft shading and bol
 
 ---
 
-### #390 Semiconductor Chip Manufacturing Infographic
+### #419 Semiconductor Chip Manufacturing Infographic
 
 <img src="assets/gpt-image-2-x-discussions/semiconductor-chip-manufacturing-infographic-1.jpg" alt="Semiconductor Chip Manufacturing Infographic" width="360">
 
@@ -6991,7 +7529,7 @@ Create the most detailed infographic ever made about how a modern semiconductor 
 
 ---
 
-### #391 Silicon Valley City Promo Poster
+### #420 Silicon Valley City Promo Poster
 
 <img src="assets/gpt-image-2-x-discussions/silicon-valley-city-promo-poster-1.jpg" alt="Silicon Valley City Promo Poster" width="360">
 
@@ -7008,7 +7546,7 @@ Create the most detailed infographic ever made about how a modern semiconductor 
 
 ---
 
-### #392 Social Media Post Absurd Purple Mofumofu Pachinko Machine
+### #421 Social Media Post Absurd Purple Mofumofu Pachinko Machine
 
 <img src="assets/gpt-image-2-x-discussions/social-media-post-absurd-purple-mofumofu-pachinko-machine-1.jpg" alt="Social Media Post Absurd Purple Mofumofu Pachinko Machine" width="440">
 
@@ -7025,7 +7563,7 @@ A hyper-detailed Japanese pachinko machine front view designed as a surreal cont
 
 ---
 
-### #393 Social Media Post Astronomical Orion Nebula Generation
+### #422 Social Media Post Astronomical Orion Nebula Generation
 
 | View 1 | View 2 |
 | --- | --- |
@@ -7044,7 +7582,7 @@ picture perfect image of the {argument name="celestial object" default="Great Or
 
 ---
 
-### #394 Social Media Post Chibi Catgirl At Yokohama Stadium
+### #423 Social Media Post Chibi Catgirl At Yokohama Stadium
 
 <img src="assets/gpt-image-2-x-discussions/social-media-post-chibi-catgirl-at-yokohama-stadium-1.jpg" alt="Social Media Post Chibi Catgirl At Yokohama Stadium" width="540">
 
@@ -7061,7 +7599,7 @@ A cute anime chibi girl walking toward the camera on the tree-lined pedestrian a
 
 ---
 
-### #395 Social Media Post Cinematic Ai Mood Board
+### #424 Social Media Post Cinematic Ai Mood Board
 
 <img src="assets/gpt-image-2-x-discussions/social-media-post-cinematic-ai-mood-board-1.jpg" alt="Social Media Post Cinematic Ai Mood Board" width="360">
 
@@ -7078,7 +7616,7 @@ Make a {argument name="format" default="mood board"} about {argument name="subje
 
 ---
 
-### #396 Social Media Post Japanese Legal Services Lp Banner
+### #425 Social Media Post Japanese Legal Services Lp Banner
 
 <img src="assets/gpt-image-2-x-discussions/social-media-post-japanese-legal-services-lp-banner-1.jpg" alt="Social Media Post Japanese Legal Services Lp Banner" width="620">
 
@@ -7095,7 +7633,7 @@ A Japanese listing-ad style landing page hero banner for a fictional law office 
 
 ---
 
-### #397 Social Media Post Kawaii Bunny Garden Neon Scene
+### #426 Social Media Post Kawaii Bunny Garden Neon Scene
 
 <img src="assets/gpt-image-2-x-discussions/social-media-post-kawaii-bunny-garden-neon-scene-1.jpg" alt="Social Media Post Kawaii Bunny Garden Neon Scene" width="540">
 
@@ -7112,7 +7650,7 @@ A dreamy kawaii 3D render in a lush flower garden at night, filled with glowing 
 
 ---
 
-### #398 Social Media Post Split Screen Time Travel Scene
+### #427 Social Media Post Split Screen Time Travel Scene
 
 | View 1 | View 2 |
 | --- | --- |
@@ -7131,7 +7669,7 @@ A horizontal split-screen cinematic shot of {argument name="scene" default="Time
 
 ---
 
-### #399 Social Media Post Sunlit Streetwear Jacket Portrait
+### #428 Social Media Post Sunlit Streetwear Jacket Portrait
 
 | View 1 | View 2 |
 | --- | --- |
@@ -7150,7 +7688,7 @@ A realistic lifestyle fashion photo of a woman standing indoors in a warm, sunli
 
 ---
 
-### #400 Social Media Post Transform Train Scene Into Vintage Diner
+### #429 Social Media Post Transform Train Scene Into Vintage Diner
 
 <img src="assets/gpt-image-2-x-discussions/social-media-post-transform-train-scene-into-vintage-diner-1.jpg" alt="Social Media Post Transform Train Scene Into Vintage Diner" width="540">
 
@@ -7167,7 +7705,7 @@ Using the provided reference image, completely replace the train interior scene 
 
 ---
 
-### #401 Social Media Post Vintage Bosphorus Bridge Ferry Scene
+### #430 Social Media Post Vintage Bosphorus Bridge Ferry Scene
 
 <img src="assets/gpt-image-2-x-discussions/social-media-post-vintage-bosphorus-bridge-ferry-scene-1.jpg" alt="Social Media Post Vintage Bosphorus Bridge Ferry Scene" width="440">
 
@@ -7184,7 +7722,7 @@ A dreamy vintage-style photograph of the Bosphorus in {argument name="city" defa
 
 ---
 
-### #402 Social Media Post Vintage Cruise Ship In Istanbul
+### #431 Social Media Post Vintage Cruise Ship In Istanbul
 
 <img src="assets/gpt-image-2-x-discussions/social-media-post-vintage-cruise-ship-in-istanbul-1.jpg" alt="Social Media Post Vintage Cruise Ship In Istanbul" width="440">
 
@@ -7201,7 +7739,7 @@ A front-facing photograph of a massive white cruise ship centered in the frame o
 
 ---
 
-### #403 Spanish Neon Ai Business Infographic
+### #432 Spanish Neon Ai Business Infographic
 
 | View 1 | View 2 |
 | --- | --- |
@@ -7220,7 +7758,7 @@ A front-facing photograph of a massive white cruise ship centered in the frame o
 
 ---
 
-### #404 Sportsperson Career Cinematic Poster Set
+### #433 Sportsperson Career Cinematic Poster Set
 
 | View 1 | View 2 | View 3 |
 | --- | --- | --- |
@@ -7240,7 +7778,7 @@ Create an epic poster showcasing the most iconic moments of (sportsperson name) 
 
 ---
 
-### #405 Studio Portrait From Train Photo
+### #434 Studio Portrait From Train Photo
 
 <img src="assets/gpt-image-2-x-discussions/studio-portrait-from-train-photo-1.jpg" alt="Studio Portrait From Train Photo" width="440">
 
@@ -7257,7 +7795,7 @@ Using the provided reference image, turn the candid train snapshot into a clean 
 
 ---
 
-### #406 Surreal Floating Head With Censor Block
+### #435 Surreal Floating Head With Censor Block
 
 <img src="assets/gpt-image-2-x-discussions/surreal-floating-head-with-censor-block-1.jpg" alt="Surreal Floating Head With Censor Block" width="440">
 
@@ -7274,7 +7812,7 @@ A surreal studio portrait of a floating human head seen straight-on, centered in
 
 ---
 
-### #407 Tifa Side Kick Action Shot
+### #436 Tifa Side Kick Action Shot
 
 <img src="assets/gpt-image-2-x-discussions/tifa-side-kick-action-shot-1.jpg" alt="Tifa Side Kick Action Shot" width="620">
 
@@ -7291,7 +7829,7 @@ Ultra-detailed photorealistic action shot of Tifa Lockhart from Final Fantasy VI
 
 ---
 
-### #408 Tokusatsu Hero Reference Sheet
+### #437 Tokusatsu Hero Reference Sheet
 
 <img src="assets/gpt-image-2-x-discussions/tokusatsu-hero-reference-sheet-1.jpg" alt="Tokusatsu Hero Reference Sheet" width="440">
 
@@ -7308,7 +7846,7 @@ Ultra-detailed photorealistic action shot of Tifa Lockhart from Final Fantasy VI
 
 ---
 
-### #409 Transformers Space Scenes
+### #438 Transformers Space Scenes
 
 | View 1 | View 2 |
 | --- | --- |
@@ -7327,7 +7865,7 @@ Image 1: All {argument name="faction A" default="Autobots"} assembled at the lun
 
 ---
 
-### #410 Translate Japanese Manual To Chinese
+### #439 Translate Japanese Manual To Chinese
 
 <img src="assets/gpt-image-2-x-discussions/translate-japanese-manual-to-chinese-1.jpg" alt="Translate Japanese Manual To Chinese" width="440">
 
@@ -7344,7 +7882,7 @@ Using the provided reference image, recreate the same product instruction sheet 
 
 ---
 
-### #411 Travel Journal Illustration
+### #440 Travel Journal Illustration
 
 <img src="assets/gpt-image-2-x-discussions/travel-journal-illustration-1.jpg" alt="Travel Journal Illustration" width="360">
 
@@ -7361,7 +7899,7 @@ Using the provided reference image, recreate the same product instruction sheet 
 
 ---
 
-### #412 Ultra Woman Kaiju Battle Variations
+### #441 Ultra Woman Kaiju Battle Variations
 
 <img src="assets/gpt-image-2-x-discussions/ultra-woman-kaiju-battle-variations-1.jpg" alt="Ultra Woman Kaiju Battle Variations" width="360">
 
@@ -7378,7 +7916,7 @@ Using the provided reference image, recreate the same product instruction sheet 
 
 ---
 
-### #413 Upscaled Vintage Soccer Photo
+### #442 Upscaled Vintage Soccer Photo
 
 <img src="assets/gpt-image-2-x-discussions/upscaled-vintage-soccer-photo-1.jpg" alt="Upscaled Vintage Soccer Photo" width="620">
 
@@ -7395,7 +7933,7 @@ Using the provided reference image, upscale and restore the old soccer photograp
 
 ---
 
-### #414 Vintage Engraved Knight Helmet
+### #443 Vintage Engraved Knight Helmet
 
 <img src="assets/gpt-image-2-x-discussions/vintage-engraved-knight-helmet-1.jpg" alt="Vintage Engraved Knight Helmet" width="540">
 
@@ -7412,7 +7950,7 @@ A clean minimalist black-and-white ink illustration of a medieval knight helmet 
 
 ---
 
-### #415 Visual Polyglot Magazine Collage
+### #444 Visual Polyglot Magazine Collage
 
 <img src="assets/gpt-image-2-x-discussions/visual-polyglot-magazine-collage-1.jpg" alt="Visual Polyglot Magazine Collage" width="440">
 
@@ -7429,7 +7967,7 @@ I am creating a magazine page with the theme of "visual polyglot". The title in 
 
 ---
 
-### #416 Window Side Sweet Cool Beauty Portrait
+### #445 Window Side Sweet Cool Beauty Portrait
 
 <img src="assets/gpt-image-2-x-discussions/window-side-sweet-cool-beauty-portrait-1.jpg" alt="Window Side Sweet Cool Beauty Portrait" width="360">
 
@@ -7446,7 +7984,7 @@ Sweet-cool atmospheric beauty, soft alluring look, tall and slender figure Scene
 
 ---
 
-### #417 Youtube Thumbnail Cute Winter Anime Channel Poster
+### #446 Youtube Thumbnail Cute Winter Anime Channel Poster
 
 <img src="assets/gpt-image-2-x-discussions/youtube-thumbnail-cute-winter-anime-channel-poster-1.jpg" alt="Youtube Thumbnail Cute Winter Anime Channel Poster" width="620">
 
@@ -7463,7 +8001,7 @@ A cute pastel anime promotional poster in a dreamy idol-fanclub style, landscape
 
 ---
 
-### #418 Youtube Thumbnail Dark Fantasy Wizard Podcast Poster
+### #447 Youtube Thumbnail Dark Fantasy Wizard Podcast Poster
 
 <img src="assets/gpt-image-2-x-discussions/youtube-thumbnail-dark-fantasy-wizard-podcast-poster-1.jpg" alt="Youtube Thumbnail Dark Fantasy Wizard Podcast Poster" width="360">
 
@@ -7480,7 +8018,7 @@ A dramatic dark fantasy studio poster of two wizard-like figures posed like a pa
 
 ---
 
-### #419 Youtube Thumbnail Japanese Ai Design Webinar Thumbnail
+### #448 Youtube Thumbnail Japanese Ai Design Webinar Thumbnail
 
 <img src="assets/gpt-image-2-x-discussions/youtube-thumbnail-japanese-ai-design-webinar-thumbnail-1.jpg" alt="Youtube Thumbnail Japanese Ai Design Webinar Thumbnail" width="620">
 
@@ -7497,7 +8035,7 @@ Create a clean, modern Japanese webinar thumbnail in a wide 16:9 layout with a c
 
 ---
 
-### #420 Youtube Thumbnail Social Media Meme Cover
+### #449 Youtube Thumbnail Social Media Meme Cover
 
 <img src="assets/gpt-image-2-x-discussions/youtube-thumbnail-social-media-meme-cover-1.jpg" alt="Youtube Thumbnail Social Media Meme Cover" width="360">
 
@@ -7514,7 +8052,7 @@ Draw a {argument name="platform" default="Douyin"} short video cover. Large titl
 
 ---
 
-### #421 Youtube Thumbnail Steampunk Electrovid Homepage
+### #450 Youtube Thumbnail Steampunk Electrovid Homepage
 
 <img src="assets/gpt-image-2-x-discussions/youtube-thumbnail-steampunk-electrovid-homepage-1.jpg" alt="Youtube Thumbnail Steampunk Electrovid Homepage" width="360">
 
@@ -7531,7 +8069,7 @@ Create a full-page steampunk video platform homepage mockup in a dark antique br
 
 ---
 
-### #422 Youtube Thumbnail Streaming Scene Screenshot
+### #451 Youtube Thumbnail Streaming Scene Screenshot
 
 <img src="assets/gpt-image-2-x-discussions/youtube-thumbnail-streaming-scene-screenshot-1.jpg" alt="Youtube Thumbnail Streaming Scene Screenshot" width="620">
 
@@ -7548,7 +8086,7 @@ twitch screenshot of {argument name="person" default="tung tung sahur"} playing 
 
 ---
 
-### #423 Ai Image Generation Process Infographic
+### #452 Ai Image Generation Process Infographic
 
 <img src="assets/gpt-image-2-x-discussions/ai-image-generation-process-infographic-1.jpg" alt="Ai Image Generation Process Infographic" width="540">
 
@@ -7565,7 +8103,7 @@ Design a clean, modern infographic explaining how AI image generation models wor
 
 ---
 
-### #424 Ancient Arpg Mmo Screenshot
+### #453 Ancient Arpg Mmo Screenshot
 
 <img src="assets/gpt-image-2-x-discussions/ancient-arpg-mmo-screenshot-1.jpg" alt="Ancient Arpg Mmo Screenshot" width="540">
 
@@ -7582,7 +8120,7 @@ help me generate a screenshot of an ancient ARPG MMO open-world game themed arou
 
 ---
 
-### #425 Backpropagation Explainer Infographic
+### #454 Backpropagation Explainer Infographic
 
 <img src="assets/gpt-image-2-x-discussions/backpropagation-explainer-infographic-1.jpg" alt="Backpropagation Explainer Infographic" width="440">
 
@@ -7599,7 +8137,7 @@ help me generate a screenshot of an ancient ARPG MMO open-world game themed arou
 
 ---
 
-### #426 Barbecue Three Sword Style Portrait
+### #455 Barbecue Three Sword Style Portrait
 
 <img src="assets/gpt-image-2-x-discussions/barbecue-three-sword-style-portrait-1.jpg" alt="Barbecue Three Sword Style Portrait" width="440">
 
@@ -7616,7 +8154,7 @@ a stunning beauty with a cool, aloof atmosphere, delicate facial features, a col
 
 ---
 
-### #427 Black Myth Pan Jinlian Game Screen
+### #456 Black Myth Pan Jinlian Game Screen
 
 <img src="assets/gpt-image-2-x-discussions/black-myth-pan-jinlian-game-screen-1.jpg" alt="Black Myth Pan Jinlian Game Screen" width="620">
 
@@ -7633,7 +8171,7 @@ a stunning beauty with a cool, aloof atmosphere, delicate facial features, a col
 
 ---
 
-### #428 Cartoon Style Infographic
+### #457 Cartoon Style Infographic
 
 <img src="assets/gpt-image-2-x-discussions/cartoon-style-infographic-1.jpg" alt="Cartoon Style Infographic" width="620">
 
@@ -7650,7 +8188,7 @@ Please create a cartoon-style infographic based on the provided content, followi
 
 ---
 
-### #429 Chalkboard Style Infographic
+### #458 Chalkboard Style Infographic
 
 <img src="assets/gpt-image-2-x-discussions/chalkboard-style-infographic-1.jpg" alt="Chalkboard Style Infographic" width="620">
 
@@ -7667,7 +8205,7 @@ Please create an infographic based on the input content, highlighting key themes
 
 ---
 
-### #430 Creamy Garlic Mushroom Pasta Infographic
+### #459 Creamy Garlic Mushroom Pasta Infographic
 
 <img src="assets/gpt-image-2-x-discussions/creamy-garlic-mushroom-pasta-infographic-1.jpg" alt="Creamy Garlic Mushroom Pasta Infographic" width="360">
 
@@ -7684,7 +8222,7 @@ Create step-by-step recipe infographic for creamy garlic mushroom pasta, top-dow
 
 ---
 
-### #431 Data Science Machine Learning Landscape Infographic
+### #460 Data Science Machine Learning Landscape Infographic
 
 <img src="assets/gpt-image-2-x-discussions/data-science-machine-learning-landscape-infographic-1.jpg" alt="Data Science Machine Learning Landscape Infographic" width="620">
 
@@ -7701,7 +8239,7 @@ Generate somthing super complex and info dense…
 
 ---
 
-### #432 Demenigis Anatomy Color Guide
+### #461 Demenigis Anatomy Color Guide
 
 <img src="assets/gpt-image-2-x-discussions/demenigis-anatomy-color-guide-1.jpg" alt="Demenigis Anatomy Color Guide" width="440">
 
@@ -7718,7 +8256,7 @@ Generate somthing super complex and info dense…
 
 ---
 
-### #433 Early Heisei Shibuya Center Gai Street
+### #462 Early Heisei Shibuya Center Gai Street
 
 <img src="assets/gpt-image-2-x-discussions/early-heisei-shibuya-center-gai-street-1.jpg" alt="Early Heisei Shibuya Center Gai Street" width="360">
 
@@ -7735,7 +8273,7 @@ Generate somthing super complex and info dense…
 
 ---
 
-### #434 Family Disney Trip Manga Page
+### #463 Family Disney Trip Manga Page
 
 <img src="assets/gpt-image-2-x-discussions/family-disney-trip-manga-page-1.jpg" alt="Family Disney Trip Manga Page" width="440">
 
@@ -7752,7 +8290,7 @@ Using these images as reference can you make a MANGA of me, my wife, and our son
 
 ---
 
-### #435 Fourteenth Dimension Dusk Shindig
+### #464 Fourteenth Dimension Dusk Shindig
 
 <img src="assets/gpt-image-2-x-discussions/fourteenth-dimension-dusk-shindig-1.jpg" alt="Fourteenth Dimension Dusk Shindig" width="620">
 
@@ -7769,7 +8307,7 @@ A dusk shindig with multiple fake imagination projections all aligned in the 14t
 
 ---
 
-### #436 Fuji Couple Almost Kiss Portrait
+### #465 Fuji Couple Almost Kiss Portrait
 
 <img src="assets/gpt-image-2-x-discussions/fuji-couple-almost-kiss-portrait-1.jpg" alt="Fuji Couple Almost Kiss Portrait" width="360">
 
@@ -7786,7 +8324,7 @@ A dusk shindig with multiple fake imagination projections all aligned in the 14t
 
 ---
 
-### #437 Fuji Strawberry School Uniform Portrait
+### #466 Fuji Strawberry School Uniform Portrait
 
 <img src="assets/gpt-image-2-x-discussions/fuji-strawberry-school-uniform-portrait-1.jpg" alt="Fuji Strawberry School Uniform Portrait" width="360">
 
@@ -7803,7 +8341,7 @@ A dusk shindig with multiple fake imagination projections all aligned in the 14t
 
 ---
 
-### #438 Game Screenshot Prompt
+### #467 Game Screenshot Prompt
 
 <img src="assets/gpt-image-2-x-discussions/game-screenshot-prompt-1.jpg" alt="Game Screenshot Prompt" width="620">
 
@@ -7815,12 +8353,12 @@ A dusk shindig with multiple fake imagination projections all aligned in the 14t
 **Prompt:**
 
 ```text
-我去！OpenAI 新模型这尺度有点大呀！ 提示词：帮我生成一个以《金瓶梅》为主题的古代 ARPG MMO 开放世界游戏的截图
+帮我生成一个以《金瓶梅》为主题的古代 ARPG MMO 开放世界游戏的截图
 ```
 
 ---
 
-### #439 Gpt Image2 Revolution Game Promo
+### #468 Gpt Image2 Revolution Game Promo
 
 <img src="assets/gpt-image-2-x-discussions/gpt-image2-revolution-game-promo-1.jpg" alt="Gpt Image2 Revolution Game Promo" width="360">
 
@@ -7837,7 +8375,7 @@ A dusk shindig with multiple fake imagination projections all aligned in the 14t
 
 ---
 
-### #440 Gta 6 Cj Lucia Screenshot
+### #469 Gta 6 Cj Lucia Screenshot
 
 <img src="assets/gpt-image-2-x-discussions/gta-6-cj-lucia-screenshot-1.jpg" alt="Gta 6 Cj Lucia Screenshot" width="620">
 
@@ -7854,7 +8392,7 @@ generate a scene of GTA 6 screenshot where cj is with lucia
 
 ---
 
-### #441 Juliana Tokyo Bubble Era Dance Floor
+### #470 Juliana Tokyo Bubble Era Dance Floor
 
 <img src="assets/gpt-image-2-x-discussions/juliana-tokyo-bubble-era-dance-floor-1.jpg" alt="Juliana Tokyo Bubble Era Dance Floor" width="360">
 
@@ -7871,7 +8409,7 @@ generate a scene of GTA 6 screenshot where cj is with lucia
 
 ---
 
-### #442 Kids Crayon Travel Journal Illustration
+### #471 Kids Crayon Travel Journal Illustration
 
 <img src="assets/gpt-image-2-x-discussions/kids-crayon-travel-journal-illustration-1.jpg" alt="Kids Crayon Travel Journal Illustration" width="360">
 
@@ -7888,7 +8426,7 @@ Please create a vibrant, child-like crayon-style vertical (9:16) illustration ti
 
 ---
 
-### #443 Morning Fuji Homewear Portrait
+### #472 Morning Fuji Homewear Portrait
 
 <img src="assets/gpt-image-2-x-discussions/morning-fuji-homewear-portrait-1.jpg" alt="Morning Fuji Homewear Portrait" width="360">
 
@@ -7905,7 +8443,7 @@ Please create a vibrant, child-like crayon-style vertical (9:16) illustration ti
 
 ---
 
-### #444 Sam Altman Riding Bear Selfie
+### #473 Sam Altman Riding Bear Selfie
 
 <img src="assets/gpt-image-2-x-discussions/sam-altman-riding-bear-selfie-1.jpg" alt="Sam Altman Riding Bear Selfie" width="540">
 
@@ -7922,7 +8460,7 @@ generate image: Selfie of Sam Altman riding a bear
 
 ---
 
-### #445 Sam Altman Riding Bear Transparent Cutout
+### #474 Sam Altman Riding Bear Transparent Cutout
 
 <img src="assets/gpt-image-2-x-discussions/sam-altman-riding-bear-transparent-cutout-1.jpg" alt="Sam Altman Riding Bear Transparent Cutout" width="620">
 
@@ -7939,7 +8477,7 @@ Remove the background make it transparent
 
 ---
 
-### #446 Science Fiction Movie Poster Echoes
+### #475 Science Fiction Movie Poster Echoes
 
 <img src="assets/gpt-image-2-x-discussions/science-fiction-movie-poster-echoes-1.jpg" alt="Science Fiction Movie Poster Echoes" width="360">
 
@@ -7956,7 +8494,7 @@ Create a Science fiction movie poster
 
 ---
 
-### #447 Soft Black Mist Floor Portrait
+### #476 Soft Black Mist Floor Portrait
 
 <img src="assets/gpt-image-2-x-discussions/soft-black-mist-floor-portrait-1.jpg" alt="Soft Black Mist Floor Portrait" width="360">
 
@@ -7973,7 +8511,7 @@ Create a Science fiction movie poster
 
 ---
 
-### #448 Soft Black Mist Korean Idol Portrait
+### #477 Soft Black Mist Korean Idol Portrait
 
 <img src="assets/gpt-image-2-x-discussions/soft-black-mist-korean-idol-portrait-1.jpg" alt="Soft Black Mist Korean Idol Portrait" width="360">
 
@@ -7990,7 +8528,7 @@ Create a Science fiction movie poster
 
 ---
 
-### #449 Soten No Hekireki Anime Movie Poster
+### #478 Soten No Hekireki Anime Movie Poster
 
 <img src="assets/gpt-image-2-x-discussions/soten-no-hekireki-anime-movie-poster-1.jpg" alt="Soten No Hekireki Anime Movie Poster" width="440">
 
@@ -8007,7 +8545,7 @@ Create a Science fiction movie poster
 
 ---
 
-### #450 Tang Dynasty Queen Minion Squad
+### #479 Tang Dynasty Queen Minion Squad
 
 <img src="assets/gpt-image-2-x-discussions/tang-dynasty-queen-minion-squad-1.jpg" alt="Tang Dynasty Queen Minion Squad" width="620">
 
@@ -8024,7 +8562,7 @@ A traditional Chinese ink and color painting in Gongbi style on aged rice paper 
 
 ---
 
-### #451 Youtube Thumbnail Anime Romance Movie Poster
+### #480 Youtube Thumbnail Anime Romance Movie Poster
 
 | View 1 | View 2 |
 | --- | --- |
@@ -8043,7 +8581,7 @@ A Japanese theatrical romance movie poster in a tall smartphone-style vertical l
 
 ---
 
-### #452 Youtube Thumbnail Celestial Vtuber Livestream Overlay
+### #481 Youtube Thumbnail Celestial Vtuber Livestream Overlay
 
 <img src="assets/gpt-image-2-x-discussions/youtube-thumbnail-celestial-vtuber-livestream-overlay-1.jpg" alt="Youtube Thumbnail Celestial Vtuber Livestream Overlay" width="620">
 
@@ -8060,7 +8598,7 @@ A Japanese theatrical romance movie poster in a tall smartphone-style vertical l
 
 ---
 
-### #453 Youtube Thumbnail Chibi Shark Adventure Movie Poster
+### #482 Youtube Thumbnail Chibi Shark Adventure Movie Poster
 
 <img src="assets/gpt-image-2-x-discussions/youtube-thumbnail-chibi-shark-adventure-movie-poster-1.jpg" alt="Youtube Thumbnail Chibi Shark Adventure Movie Poster" width="440">
 
@@ -8077,7 +8615,7 @@ A bright, hyper-energetic Japanese movie poster illustration in a polished anime
 
 ---
 
-### #454 Youtube Thumbnail Explosive Anime Launch Thumbnail
+### #483 Youtube Thumbnail Explosive Anime Launch Thumbnail
 
 <img src="assets/gpt-image-2-x-discussions/youtube-thumbnail-explosive-anime-launch-thumbnail-1.jpg" alt="Youtube Thumbnail Explosive Anime Launch Thumbnail" width="620">
 
@@ -8094,7 +8632,7 @@ Create a flashy Japanese YouTube thumbnail in a high-impact anime promotional st
 
 ---
 
-### #455 Youtube Thumbnail Explosive Japanese X Monetization Thumbnail
+### #484 Youtube Thumbnail Explosive Japanese X Monetization Thumbnail
 
 <img src="assets/gpt-image-2-x-discussions/youtube-thumbnail-explosive-japanese-x-monetization-thumbnail-1.jpg" alt="Youtube Thumbnail Explosive Japanese X Monetization Thumbnail" width="620">
 
@@ -8111,7 +8649,7 @@ Create a flashy Japanese YouTube thumbnail in a high-impact anime marketing styl
 
 ---
 
-### #456 Youtube Thumbnail Flashy Japanese Ai Thumbnail
+### #485 Youtube Thumbnail Flashy Japanese Ai Thumbnail
 
 <img src="assets/gpt-image-2-x-discussions/youtube-thumbnail-flashy-japanese-ai-thumbnail-1.jpg" alt="Youtube Thumbnail Flashy Japanese Ai Thumbnail" width="620">
 
@@ -8128,7 +8666,7 @@ Create a hyper-saturated Japanese YouTube thumbnail in a flashy clickbait anime 
 
 ---
 
-### #457 Youtube Thumbnail Flashy X Monetization Youtube Thumbnail
+### #486 Youtube Thumbnail Flashy X Monetization Youtube Thumbnail
 
 <img src="assets/gpt-image-2-x-discussions/youtube-thumbnail-flashy-x-monetization-youtube-thumbnail-1.jpg" alt="Youtube Thumbnail Flashy X Monetization Youtube Thumbnail" width="620">
 
@@ -8145,7 +8683,7 @@ Create a high-impact Japanese YouTube thumbnail in a flashy internet-marketing s
 
 ---
 
-### #458 Youtube Thumbnail Japanese Four Panel Healing Ad Collage
+### #487 Youtube Thumbnail Japanese Four Panel Healing Ad Collage
 
 <img src="assets/gpt-image-2-x-discussions/youtube-thumbnail-japanese-four-panel-healing-ad-collage-1.jpg" alt="Youtube Thumbnail Japanese Four Panel Healing Ad Collage" width="540">
 
@@ -8162,7 +8700,7 @@ Create a high-impact Japanese YouTube thumbnail in a flashy internet-marketing s
 
 ---
 
-### #459 Youtube Thumbnail Japanese X Monetization Thumbnail
+### #488 Youtube Thumbnail Japanese X Monetization Thumbnail
 
 <img src="assets/gpt-image-2-x-discussions/youtube-thumbnail-japanese-x-monetization-thumbnail-1.jpg" alt="Youtube Thumbnail Japanese X Monetization Thumbnail" width="620">
 
@@ -8179,7 +8717,7 @@ Create a bold Japanese YouTube thumbnail in a flashy anime-business style, 16:9 
 
 ---
 
-### #460 Youtube Thumbnail Tech Tutorial Thumbnail With Ui Mockup
+### #489 Youtube Thumbnail Tech Tutorial Thumbnail With Ui Mockup
 
 <img src="assets/gpt-image-2-x-discussions/youtube-thumbnail-tech-tutorial-thumbnail-with-ui-mockup-1.jpg" alt="Youtube Thumbnail Tech Tutorial Thumbnail With Ui Mockup" width="620">
 
@@ -8196,7 +8734,7 @@ A clean modern YouTube thumbnail on a bright white background, split visually be
 
 ---
 
-### #461 Youtube Thumbnail Youtube Gaming Stream Despair Scene
+### #490 Youtube Thumbnail Youtube Gaming Stream Despair Scene
 
 <img src="assets/gpt-image-2-x-discussions/youtube-thumbnail-youtube-gaming-stream-despair-scene-1.jpg" alt="Youtube Thumbnail Youtube Gaming Stream Despair Scene" width="620">
 
@@ -8213,24 +8751,24 @@ A scene from a popular Japanese YouTuber's {argument name="content" default="gam
 
 ---
 
-### #462 Ai Self Perception Portrait
+### #491 Ai Self Perception Portrait
 
 <img src="assets/gpt-image-2-x-discussions/ai-self-perception-portrait-1.jpg" alt="Ai Self Perception Portrait" width="540">
 
 - **Author:** [heige](https://x.com/80vul)
 - **Source:** [X](https://x.com/80vul/status/2046218165961753047)
 - **Published:** April 20, 2026
-- **Languages:** zh, en
+- **Languages:** zh
 
 **Prompt:**
 
 ```text
-“根据你对我的认知 给我生成一个“你认识的我”的 图片 ” 看起来是gpt-image-2？
+根据你对我的认知，生成一张“你认识的我”的图片。
 ```
 
 ---
 
-### #463 Anime Martial Arts Battle Illustration
+### #492 Anime Martial Arts Battle Illustration
 
 <img src="assets/gpt-image-2-x-discussions/anime-martial-arts-battle-illustration-1.jpg" alt="Anime Martial Arts Battle Illustration" width="540">
 
@@ -8247,7 +8785,7 @@ An anime-style illustration of a {argument name="action type" default="high-impa
 
 ---
 
-### #464 Ccd Caught Off Guard Homewear Portrait
+### #493 Ccd Caught Off Guard Homewear Portrait
 
 <img src="assets/gpt-image-2-x-discussions/ccd-caught-off-guard-homewear-portrait-1.jpg" alt="Ccd Caught Off Guard Homewear Portrait" width="360">
 
@@ -8264,7 +8802,7 @@ An anime-style illustration of a {argument name="action type" default="high-impa
 
 ---
 
-### #465 Korean Idol 3X3 Grid Collage Portrait
+### #494 Korean Idol 3X3 Grid Collage Portrait
 
 <img src="assets/gpt-image-2-x-discussions/korean-idol-3x3-grid-collage-portrait-1.jpg" alt="Korean Idol 3X3 Grid Collage Portrait" width="360">
 
@@ -8281,7 +8819,7 @@ An anime-style illustration of a {argument name="action type" default="high-impa
 
 ---
 
-### #466 Mecha Girl Derelict Sea City Key Visual
+### #495 Mecha Girl Derelict Sea City Key Visual
 
 <img src="assets/gpt-image-2-x-discussions/mecha-girl-derelict-sea-city-key-visual-1.jpg" alt="Mecha Girl Derelict Sea City Key Visual" width="620">
 
@@ -8298,7 +8836,7 @@ A mecha girl mid-teens, pale skin smudged with soot and salt spray, sharp amber 
 
 ---
 
-### #467 Product Marketing Anime Character Brand Identity Merch Board
+### #496 Product Marketing Anime Character Brand Identity Merch Board
 
 <img src="assets/gpt-image-2-x-discussions/product-marketing-anime-character-brand-identity-merch-board-1.jpg" alt="Product Marketing Anime Character Brand Identity Merch Board" width="360">
 
@@ -8315,7 +8853,7 @@ A mecha girl mid-teens, pale skin smudged with soot and salt spray, sharp amber 
 
 ---
 
-### #468 Soft Airy 35Mm Portrait
+### #497 Soft Airy 35Mm Portrait
 
 <img src="assets/gpt-image-2-x-discussions/soft-airy-35mm-portrait-1.jpg" alt="Soft Airy 35Mm Portrait" width="360">
 
@@ -8332,7 +8870,7 @@ Analog 35mm film photography, soft airy Japanese-style aesthetic, gentle diffuse
 
 ---
 
-### #469 Soft Black Mist Korean Idol 3X3 Collage
+### #498 Soft Black Mist Korean Idol 3X3 Collage
 
 <img src="assets/gpt-image-2-x-discussions/soft-black-mist-korean-idol-3x3-collage-1.jpg" alt="Soft Black Mist Korean Idol 3X3 Collage" width="360">
 
@@ -8349,7 +8887,7 @@ Analog 35mm film photography, soft airy Japanese-style aesthetic, gentle diffuse
 
 ---
 
-### #470 Youtube Thumbnail Next Gen Voxel Game Screenshot
+### #499 Youtube Thumbnail Next Gen Voxel Game Screenshot
 
 <img src="assets/gpt-image-2-x-discussions/youtube-thumbnail-next-gen-voxel-game-screenshot-1.jpg" alt="Youtube Thumbnail Next Gen Voxel Game Screenshot" width="620">
 
@@ -8366,7 +8904,7 @@ A highly detailed, realistic first-person video game screenshot of a next-genera
 
 ---
 
-### #471 Youtube Thumbnail Vtuber Chat Stream Thumbnail
+### #500 Youtube Thumbnail Vtuber Chat Stream Thumbnail
 
 <img src="assets/gpt-image-2-x-discussions/youtube-thumbnail-vtuber-chat-stream-thumbnail-1.jpg" alt="Youtube Thumbnail Vtuber Chat Stream Thumbnail" width="540">
 
@@ -8383,7 +8921,7 @@ A highly detailed, realistic first-person video game screenshot of a next-genera
 
 ---
 
-### #472 Youtube Thumbnail Vtuber Stream Thumbnail
+### #501 Youtube Thumbnail Vtuber Stream Thumbnail
 
 <img src="assets/gpt-image-2-x-discussions/youtube-thumbnail-vtuber-stream-thumbnail-1.jpg" alt="Youtube Thumbnail Vtuber Stream Thumbnail" width="620">
 
@@ -8400,7 +8938,7 @@ An anime-style YouTube stream thumbnail featuring a cheerful female VTuber. She 
 
 ---
 
-### #473 3D Stone Staircase Evolution Infographic
+### #502 3D Stone Staircase Evolution Infographic
 
 <img src="assets/gpt-image-2-x-discussions/3d-stone-staircase-evolution-infographic-1.jpg" alt="3D Stone Staircase Evolution Infographic" width="360">
 
@@ -8417,7 +8955,7 @@ An anime-style YouTube stream thumbnail featuring a cheerful female VTuber. She 
 
 ---
 
-### #474 E Commerce Live Stream Ui Mockup
+### #503 E Commerce Live Stream Ui Mockup
 
 <img src="assets/gpt-image-2-x-discussions/e-commerce-live-stream-ui-mockup-1.jpg" alt="E Commerce Live Stream Ui Mockup" width="440">
 
@@ -8434,7 +8972,7 @@ An anime-style YouTube stream thumbnail featuring a cheerful female VTuber. She 
 
 ---
 
-### #475 Guangzhou City Impression Swallow Poster
+### #504 Guangzhou City Impression Swallow Poster
 
 | View 1 | View 2 |
 | --- | --- |
@@ -8453,7 +8991,7 @@ An anime-style YouTube stream thumbnail featuring a cheerful female VTuber. She 
 
 ---
 
-### #476 Momotaro Explainer Slide In Hybrid Style
+### #505 Momotaro Explainer Slide In Hybrid Style
 
 | View 1 | View 2 |
 | --- | --- |
@@ -8472,7 +9010,7 @@ Create an explanatory slide ({argument name="format" default="ponchi-e diagram"}
 
 ---
 
-### #477 Sam Altman Skatepark Snapshot
+### #506 Sam Altman Skatepark Snapshot
 
 <img src="assets/gpt-image-2-x-discussions/sam-altman-skatepark-snapshot-1.jpg" alt="Sam Altman Skatepark Snapshot" width="360">
 
@@ -8489,7 +9027,7 @@ Sam Altman on a skateboard at a skatepark with no people.
 
 ---
 
-### #478 Social Media Post 4 Panel Japanese Digital Ad Banner Grid
+### #507 Social Media Post 4 Panel Japanese Digital Ad Banner Grid
 
 <img src="assets/gpt-image-2-x-discussions/social-media-post-4-panel-japanese-digital-ad-banner-grid-1.jpg" alt="Social Media Post 4 Panel Japanese Digital Ad Banner Grid" width="540">
 
@@ -8506,7 +9044,7 @@ Sam Altman on a skateboard at a skatepark with no people.
 
 ---
 
-### #479 Surreal Koi Nebula Illustration
+### #508 Surreal Koi Nebula Illustration
 
 <img src="assets/gpt-image-2-x-discussions/surreal-koi-nebula-illustration-1.jpg" alt="Surreal Koi Nebula Illustration" width="360">
 
@@ -8523,24 +9061,24 @@ Sam Altman on a skateboard at a skatepark with no people.
 
 ---
 
-### #480 Urban Turn Back Street Portrait
+### #509 Urban Turn Back Street Portrait
 
 <img src="assets/gpt-image-2-x-discussions/urban-turn-back-street-portrait-1.jpg" alt="Urban Turn Back Street Portrait" width="360">
 
 - **Author:** [Tz](https://x.com/Tz_2022)
 - **Source:** [X](https://x.com/Tz_2022/status/2045892003775361198)
 - **Published:** April 19, 2026
-- **Languages:** zh, en
+- **Languages:** zh
 
 **Prompt:**
 
 ```text
-gpt-image-2 的复杂提示词准确性测试 大家可以对比看看图像是不是极为准确地复刻了文字的所有描述且所有物体的空间位置也是准确的。。。 提示词如下： 该画面为中近景，采用平视镜头，聚焦于一位年轻女性。她以七分身镜头呈现，身体坐姿略带倾斜，臀部向后撅起，双腿自然交叠，左腿在前，右腿在后，膝盖微屈。她将上半身向右后方扭转，头部则转向镜头方向，形成一个经典的“回眸”姿态，目光直视镜头，眼神清澈而略带一丝俏皮。她的发型是蓬松的棕色齐肩短发，刘海自然垂落，发尾微卷，妆容清淡自然，仅在眼部有轻微眼线勾勒，唇色为自然裸粉。画面整体采用自然日光滤镜，光线从画面左上方斜射入，形成柔和的逆光轮廓，面部和身体右侧被温暖的金色光线照亮，左侧则形成自然的阴影过渡，增强了立体感。灯光效果是明亮的自然光，带有轻微的镜头眩光，营造出午后阳光的氛围。拍摄角度为平视，构图上，人物主体位于画面中偏右位置，背景中的斑马线与道路线条形成自然的引导线，将视线引向人物。背景为城市街道，包含道路、斑马线、绿化带和远处的车辆，背景被适度虚化，但依然可辨识出树木、护栏和停放的电动车等元素，构图上利用了三分法，人物位于右侧三分之一处，增强了画面的平衡感。主体穿着一件军绿色迷彩图案的连帽卫衣，下身搭配黑色短裤，脚穿白色高帮运动鞋配白色中筒袜。背包为黑色，带有橙黄色装饰条纹和一个橙色毛绒挂件，材质为帆布和皮革拼接。整体风格为街头休闲风，肢体语言放松自然，表情略带好奇与俏皮，整体呈现出一种随性、青春、充满活力的都市少女形象。
+该画面为中近景，采用平视镜头，聚焦于一位年轻女性。她以七分身镜头呈现，身体坐姿略带倾斜，臀部向后撅起，双腿自然交叠，左腿在前，右腿在后，膝盖微屈。她将上半身向右后方扭转，头部则转向镜头方向，形成一个经典的“回眸”姿态，目光直视镜头，眼神清澈而略带一丝俏皮。她的发型是蓬松的棕色齐肩短发，刘海自然垂落，发尾微卷，妆容清淡自然，仅在眼部有轻微眼线勾勒，唇色为自然裸粉。画面整体采用自然日光滤镜，光线从画面左上方斜射入，形成柔和的逆光轮廓，面部和身体右侧被温暖的金色光线照亮，左侧则形成自然的阴影过渡，增强了立体感。灯光效果是明亮的自然光，带有轻微的镜头眩光，营造出午后阳光的氛围。拍摄角度为平视，构图上，人物主体位于画面中偏右位置，背景中的斑马线与道路线条形成自然的引导线，将视线引向人物。背景为城市街道，包含道路、斑马线、绿化带和远处的车辆，背景被适度虚化，但依然可辨识出树木、护栏和停放的电动车等元素，构图上利用了三分法，人物位于右侧三分之一处，增强了画面的平衡感。主体穿着一件军绿色迷彩图案的连帽卫衣，下身搭配黑色短裤，脚穿白色高帮运动鞋配白色中筒袜。背包为黑色，带有橙黄色装饰条纹和一个橙色毛绒挂件，材质为帆布和皮革拼接。整体风格为街头休闲风，肢体语言放松自然，表情略带好奇与俏皮，整体呈现出一种随性、青春、充满活力的都市少女形象。
 ```
 
 ---
 
-### #481 Vr Headset Exploded View Poster
+### #510 Vr Headset Exploded View Poster
 
 <img src="assets/gpt-image-2-x-discussions/vr-headset-exploded-view-poster-1.jpg" alt="Vr Headset Exploded View Poster" width="360">
 
@@ -8557,7 +9095,7 @@ gpt-image-2 的复杂提示词准确性测试 大家可以对比看看图像是�
 
 ---
 
-### #482 Boston Spring 2026 City Poster
+### #511 Boston Spring 2026 City Poster
 
 <img src="assets/gpt-image-2-x-discussions/boston-spring-2026-city-poster-1.jpg" alt="Boston Spring 2026 City Poster" width="360">
 
@@ -8574,7 +9112,7 @@ A striking Spring 2026 city poster for Boston with an elegant celebratory mood a
 
 ---
 
-### #483 Chengdu Food Map Illustration
+### #512 Chengdu Food Map Illustration
 
 <img src="assets/gpt-image-2-x-discussions/chengdu-food-map-illustration-1.jpg" alt="Chengdu Food Map Illustration" width="540">
 
@@ -8591,7 +9129,7 @@ A striking Spring 2026 city poster for Boston with an elegant celebratory mood a
 
 ---
 
-### #484 Chinese Minimalist S Shaped Poster
+### #513 Chinese Minimalist S Shaped Poster
 
 <img src="assets/gpt-image-2-x-discussions/chinese-minimalist-s-shaped-poster-1.jpg" alt="Chinese Minimalist S Shaped Poster" width="360">
 
@@ -8608,7 +9146,7 @@ A striking Spring 2026 city poster for Boston with an elegant celebratory mood a
 
 ---
 
-### #485 Futuristic Mandala Illustration
+### #514 Futuristic Mandala Illustration
 
 | View 1 | View 2 |
 | --- | --- |
@@ -8617,17 +9155,17 @@ A striking Spring 2026 city poster for Boston with an elegant celebratory mood a
 - **Author:** [Ryo Webエンジニア](https://x.com/4WEB1)
 - **Source:** [X](https://x.com/4WEB1/status/2045390207072256179)
 - **Published:** April 18, 2026
-- **Languages:** ja, en
+- **Languages:** ja
 
 **Prompt:**
 
 ```text
-先週適当に考えたプロンプトでChatGPTで画像を作成してもらって、今日また作成してもらったらGPT image 2かもしれず、出来が変わったように見えるのでメモ 左の水色と黄色のが先週 右の紫のが今日 右のは透明感とか解像度、緻密さが違うような気がする… プロンプト 曼荼羅の近未来SF版を描いて
+曼荼羅の近未来SF版を描いて
 ```
 
 ---
 
-### #486 Guangzhou Dream Return City Poster
+### #515 Guangzhou Dream Return City Poster
 
 | View 1 | View 2 |
 | --- | --- |
@@ -8646,7 +9184,7 @@ A striking Spring 2026 city poster for Boston with an elegant celebratory mood a
 
 ---
 
-### #487 Museum Style Hanfu Breakdown Infographic
+### #516 Museum Style Hanfu Breakdown Infographic
 
 <img src="assets/gpt-image-2-x-discussions/museum-style-hanfu-breakdown-infographic-1.jpg" alt="Museum Style Hanfu Breakdown Infographic" width="440">
 
@@ -8663,7 +9201,7 @@ A striking Spring 2026 city poster for Boston with an elegant celebratory mood a
 
 ---
 
-### #488 Qiongqi Eastern Aesthetics Poster
+### #517 Qiongqi Eastern Aesthetics Poster
 
 | View 1 | View 2 |
 | --- | --- |
@@ -8682,7 +9220,7 @@ A striking Spring 2026 city poster for Boston with an elegant celebratory mood a
 
 ---
 
-### #489 Song Dynasty Social Media Feed
+### #518 Song Dynasty Social Media Feed
 
 <img src="assets/gpt-image-2-x-discussions/song-dynasty-social-media-feed-1.jpg" alt="Song Dynasty Social Media Feed" width="240">
 
@@ -8699,7 +9237,7 @@ A striking Spring 2026 city poster for Boston with an elegant celebratory mood a
 
 ---
 
-### #490 Spring Guangzhou City Poster
+### #519 Spring Guangzhou City Poster
 
 <img src="assets/gpt-image-2-x-discussions/spring-guangzhou-city-poster-1.jpg" alt="Spring Guangzhou City Poster" width="360">
 
@@ -8716,7 +9254,7 @@ A striking Spring 2026 city poster for Boston with an elegant celebratory mood a
 
 ---
 
-### #491 Spring Guangzhou City Poster
+### #520 Spring Guangzhou City Poster
 
 <img src="assets/gpt-image-2-x-discussions/spring-guangzhou-city-poster-2045332620352119274-1.jpg" alt="Spring Guangzhou City Poster" width="360">
 
@@ -8733,7 +9271,7 @@ gpt image 2生成城市宣传海报。 一张充满新春喜庆氛围但不失�
 
 ---
 
-### #492 35Mm Flash Editorial Portrait
+### #521 35Mm Flash Editorial Portrait
 
 <img src="assets/gpt-image-2-x-discussions/35mm-flash-editorial-portrait-1.jpg" alt="35Mm Flash Editorial Portrait" width="360">
 
@@ -8750,7 +9288,7 @@ gpt image 2生成城市宣传海报。 一张充满新春喜庆氛围但不失�
 
 ---
 
-### #493 916 Cosplayer Portrait Screenshot
+### #522 916 Cosplayer Portrait Screenshot
 
 | View 1 | View 2 |
 | --- | --- |
@@ -8769,7 +9307,7 @@ gpt image 2生成城市宣传海报。 一张充满新春喜庆氛围但不失�
 
 ---
 
-### #494 Cinematic Minimal Portrait
+### #523 Cinematic Minimal Portrait
 
 <img src="assets/gpt-image-2-x-discussions/cinematic-minimal-portrait-1.jpg" alt="Cinematic Minimal Portrait" width="360">
 
@@ -8781,12 +9319,12 @@ gpt image 2生成城市宣传海报。 一张充满新春喜庆氛围但不失�
 **Prompt:**
 
 ```text
-1. Open Chat GPT 2. Upload your image 3. Paste Prompt Generate a cinematic minimal portrait of a solitary man standing in an intense orange to red gradient environment, strong silhouette lighting, deep shadow contrast, reflective glossy floor, symmetrical composition, minimal
+Generate a cinematic minimal portrait of a solitary man standing in an intense orange to red gradient environment, strong silhouette lighting, deep shadow contrast, reflective glossy floor, symmetrical composition, minimal.
 ```
 
 ---
 
-### #495 Convenience Store Neon Portrait
+### #524 Convenience Store Neon Portrait
 
 <img src="assets/gpt-image-2-x-discussions/convenience-store-neon-portrait-1.jpg" alt="Convenience Store Neon Portrait" width="360">
 
@@ -8803,7 +9341,7 @@ gpt image 2生成城市宣传海报。 一张充满新春喜庆氛围但不失�
 
 ---
 
-### #496 Creative Calligraphy Zong You Ji Feng Qi
+### #525 Creative Calligraphy Zong You Ji Feng Qi
 
 | View 1 | View 2 |
 | --- | --- |
@@ -8822,7 +9360,7 @@ gpt image 2生成城市宣传海报。 一张充满新春喜庆氛围但不失�
 
 ---
 
-### #497 Doodle Sketch Ai Builder
+### #526 Doodle Sketch Ai Builder
 
 <img src="assets/gpt-image-2-x-discussions/doodle-sketch-ai-builder-1.jpg" alt="Doodle Sketch Ai Builder" width="620">
 
@@ -8839,7 +9377,7 @@ gpt image 2生成城市宣传海报。 一张充满新春喜庆氛围但不失�
 
 ---
 
-### #498 Douyin Tiktok Convenience Store Portrait
+### #527 Douyin Tiktok Convenience Store Portrait
 
 <img src="assets/gpt-image-2-x-discussions/douyin-tiktok-convenience-store-portrait-1.jpg" alt="Douyin Tiktok Convenience Store Portrait" width="620">
 
@@ -8856,7 +9394,7 @@ A 22-year-old East Asian girl, round youthful face, large bright doe eyes with n
 
 ---
 
-### #499 Japanese Onsen Ryokan Portrait
+### #528 Japanese Onsen Ryokan Portrait
 
 <img src="assets/gpt-image-2-x-discussions/japanese-onsen-ryokan-portrait-1.jpg" alt="Japanese Onsen Ryokan Portrait" width="360">
 
@@ -8873,7 +9411,7 @@ A 22-year-old East Asian girl, round youthful face, large bright doe eyes with n
 
 ---
 
-### #500 Mirror Selfie Bedroom Portrait
+### #529 Mirror Selfie Bedroom Portrait
 
 <img src="assets/gpt-image-2-x-discussions/mirror-selfie-bedroom-portrait-1.jpg" alt="Mirror Selfie Bedroom Portrait" width="440">
 
@@ -8890,7 +9428,7 @@ A stunning 18-year-old Chinese girl with a youthful, pure face and realistic ski
 
 ---
 
-### #501 Modern Saas Homepage Design Boards
+### #530 Modern Saas Homepage Design Boards
 
 | View 1 | View 2 | View 3 |
 | --- | --- | --- |
@@ -8909,7 +9447,7 @@ modern SaaS website homepage, figma style, clean navigation bar, hero section wi
 
 ---
 
-### #502 Mona Lisa Drinking Cola Oil Painting
+### #531 Mona Lisa Drinking Cola Oil Painting
 
 <img src="assets/gpt-image-2-x-discussions/mona-lisa-drinking-cola-oil-painting-1.jpg" alt="Mona Lisa Drinking Cola Oil Painting" width="440">
 
@@ -8926,7 +9464,7 @@ modern SaaS website homepage, figma style, clean navigation bar, hero section wi
 
 ---
 
-### #503 Product Marketing Dark Mode Marketing Case Study Ui
+### #532 Product Marketing Dark Mode Marketing Case Study Ui
 
 <img src="assets/gpt-image-2-x-discussions/product-marketing-dark-mode-marketing-case-study-ui-1.jpg" alt="Product Marketing Dark Mode Marketing Case Study Ui" width="360">
 
@@ -8943,24 +9481,24 @@ modern SaaS website homepage, figma style, clean navigation bar, hero section wi
 
 ---
 
-### #504 Super Famicom Retro Poster
+### #533 Super Famicom Retro Poster
 
 <img src="assets/gpt-image-2-x-discussions/super-famicom-retro-poster-1.jpg" alt="Super Famicom Retro Poster" width="620">
 
 - **Author:** [リリムリリィちゃん](https://x.com/lilimliliychan)
 - **Source:** [X](https://x.com/lilimliliychan/status/2045114760937804187)
 - **Published:** April 17, 2026
-- **Languages:** ja, en
+- **Languages:** ja
 
 **Prompt:**
 
 ```text
-ほうほう ワイもうわさの duct-tape-3 こと GPTimage2 とやらを使ってみたぞよ すっげーな！ まずプロンプトが「小悪魔リリムリリィちゃんが スーパーファミコンのゲームだったときのポスターを考えて」に 画像数枚だけで このクオリティ 細かい説明呪文なし すごいぜ！
+小悪魔リリムリリィちゃんが スーパーファミコンのゲームだったときのポスターを考えて
 ```
 
 ---
 
-### #505 Uesugi Kenshin Japanese X Profile Page
+### #534 Uesugi Kenshin Japanese X Profile Page
 
 <img src="assets/gpt-image-2-x-discussions/uesugi-kenshin-japanese-x-profile-page-1.jpg" alt="Uesugi Kenshin Japanese X Profile Page" width="540">
 
@@ -8977,7 +9515,7 @@ modern SaaS website homepage, figma style, clean navigation bar, hero section wi
 
 ---
 
-### #506 Analog 35Mm Police Fashion Portrait
+### #535 Analog 35Mm Police Fashion Portrait
 
 <img src="assets/gpt-image-2-x-discussions/analog-35mm-police-fashion-portrait-1.jpg" alt="Analog 35Mm Police Fashion Portrait" width="440">
 
@@ -8994,7 +9532,7 @@ Analog 35mm film photography, high-fashion editorial portrait with intense on-ca
 
 ---
 
-### #507 Capless Perfume Bottle
+### #536 Capless Perfume Bottle
 
 <img src="assets/gpt-image-2-x-discussions/capless-perfume-bottle-1.jpg" alt="Capless Perfume Bottle" width="540">
 
@@ -9011,7 +9549,7 @@ PHASE 1 — FORM: A solid [MATERIAL] glass teardrop, no cap, no nozzle, no visib
 
 ---
 
-### #508 Crownless Watch Sealed Case
+### #537 Crownless Watch Sealed Case
 
 <img src="assets/gpt-image-2-x-discussions/crownless-watch-sealed-case-1.jpg" alt="Crownless Watch Sealed Case" width="540">
 
@@ -9028,7 +9566,7 @@ PHASE 1 — FORM: A [WATCH STYLE] with a perfectly smooth sealed case — no cro
 
 ---
 
-### #509 Eclipse Android Spaceship Character Sheet
+### #538 Eclipse Android Spaceship Character Sheet
 
 <img src="assets/gpt-image-2-x-discussions/eclipse-android-spaceship-character-sheet-1.jpg" alt="Eclipse Android Spaceship Character Sheet" width="440">
 
@@ -9045,7 +9583,7 @@ PHASE 1 — FORM: A [WATCH STYLE] with a perfectly smooth sealed case — no cro
 
 ---
 
-### #510 Gorilla Knowledge Worker Movie Poster
+### #539 Gorilla Knowledge Worker Movie Poster
 
 <img src="assets/gpt-image-2-x-discussions/gorilla-knowledge-worker-movie-poster-1.jpg" alt="Gorilla Knowledge Worker Movie Poster" width="440">
 
@@ -9062,7 +9600,7 @@ PHASE 1 — FORM: A [WATCH STYLE] with a perfectly smooth sealed case — no cro
 
 ---
 
-### #511 King Taejo Yi Seong Gye X Page
+### #540 King Taejo Yi Seong Gye X Page
 
 <img src="assets/gpt-image-2-x-discussions/king-taejo-yi-seong-gye-x-page-1.jpg" alt="King Taejo Yi Seong Gye X Page" width="360">
 
@@ -9079,26 +9617,7 @@ PHASE 1 — FORM: A [WATCH STYLE] with a perfectly smooth sealed case — no cro
 
 ---
 
-### #512 Luxury Glam Beauty Portrait
-
-| View 1 | View 2 |
-| --- | --- |
-| <img src="assets/gpt-image-2-x-discussions/luxury-glam-beauty-portrait-1.jpg" alt="Luxury Glam Beauty Portrait 1" width="220"> | <img src="assets/gpt-image-2-x-discussions/luxury-glam-beauty-portrait-2.jpg" alt="Luxury Glam Beauty Portrait 2" width="220"> |
-
-- **Author:** [Patrick](https://x.com/patrickassale)
-- **Source:** [X](https://x.com/patrickassale/status/2044581766309060765)
-- **Published:** April 16, 2026
-- **Languages:** en
-
-**Prompt:**
-
-```text
-in comments
-```
-
----
-
-### #513 Oda Nobunaga X Post Page
+### #541 Oda Nobunaga X Post Page
 
 <img src="assets/gpt-image-2-x-discussions/oda-nobunaga-x-post-page-1.jpg" alt="Oda Nobunaga X Post Page" width="540">
 
@@ -9115,7 +9634,7 @@ in comments
 
 ---
 
-### #514 Open Notebook Black Ballpoint Notes
+### #542 Open Notebook Black Ballpoint Notes
 
 <img src="assets/gpt-image-2-x-discussions/open-notebook-black-ballpoint-notes-1.jpg" alt="Open Notebook Black Ballpoint Notes" width="540">
 
@@ -9132,7 +9651,7 @@ Amateur photo of an open notebook lying flat, filled with handwritten notes in b
 
 ---
 
-### #515 Product Marketing 18 Panel Mascot Brand Identity Document
+### #543 Product Marketing 18 Panel Mascot Brand Identity Document
 
 <img src="assets/gpt-image-2-x-discussions/product-marketing-18-panel-mascot-brand-identity-document-1.jpg" alt="Product Marketing 18 Panel Mascot Brand Identity Document" width="360">
 
@@ -9149,7 +9668,7 @@ Amateur photo of an open notebook lying flat, filled with handwritten notes in b
 
 ---
 
-### #516 Ryoma Future Of Japan X Post Page
+### #544 Ryoma Future Of Japan X Post Page
 
 <img src="assets/gpt-image-2-x-discussions/ryoma-future-of-japan-x-post-page-1.jpg" alt="Ryoma Future Of Japan X Post Page" width="360">
 
@@ -9166,7 +9685,7 @@ Amateur photo of an open notebook lying flat, filled with handwritten notes in b
 
 ---
 
-### #517 Seamless Jacket Flatlay
+### #545 Seamless Jacket Flatlay
 
 <img src="assets/gpt-image-2-x-discussions/seamless-jacket-flatlay-1.jpg" alt="Seamless Jacket Flatlay" width="540">
 
@@ -9183,7 +9702,7 @@ PHASE 1 — FORM: A [GARMENT TYPE] with no visible zip, buttons, or fastening of
 
 ---
 
-### #518 Seamless Wallet Single Piece
+### #546 Seamless Wallet Single Piece
 
 <img src="assets/gpt-image-2-x-discussions/seamless-wallet-single-piece-1.jpg" alt="Seamless Wallet Single Piece" width="540">
 
@@ -9200,7 +9719,7 @@ PHASE 1 — FORM: A [MATERIAL] wallet — no visible stitching, clasp, or openin
 
 ---
 
-### #519 Tim Cook Apple Park Keynote
+### #547 Tim Cook Apple Park Keynote
 
 <img src="assets/gpt-image-2-x-discussions/tim-cook-apple-park-keynote-1.jpg" alt="Tim Cook Apple Park Keynote" width="540">
 
@@ -9217,7 +9736,7 @@ Amateur iPhone photo at Apple Park during the iPhone 20 keynote, Tim Cook presen
 
 ---
 
-### #520 White Studio Tennis Editorial Portrait
+### #548 White Studio Tennis Editorial Portrait
 
 <img src="assets/gpt-image-2-x-discussions/white-studio-tennis-editorial-portrait-1.jpg" alt="White Studio Tennis Editorial Portrait" width="360">
 
@@ -9234,7 +9753,7 @@ Professional studio fashion photography, ultra-clean high-end digital editorial 
 
 ---
 
-### #521 Amalfi Coast Vintage Travel Poster
+### #549 Amalfi Coast Vintage Travel Poster
 
 <img src="assets/gpt-image-2-x-discussions/amalfi-coast-vintage-travel-poster-1.jpg" alt="Amalfi Coast Vintage Travel Poster" width="360">
 
@@ -9251,7 +9770,7 @@ Modern pencil illustration of Vintage travel poster illustration of the Amalfi C
 
 ---
 
-### #522 Anime Rival Girls
+### #550 Anime Rival Girls
 
 <img src="assets/gpt-image-2-x-discussions/anime-rival-girls-1.jpg" alt="Anime Rival Girls" width="620">
 
@@ -9268,7 +9787,7 @@ Modern pencil illustration of Vintage travel poster illustration of the Amalfi C
 
 ---
 
-### #523 Lego Poster Every Us President By Year
+### #551 Lego Poster Every Us President By Year
 
 <img src="assets/gpt-image-2-x-discussions/lego-poster-every-us-president-by-year-1.jpg" alt="Lego Poster Every Us President By Year" width="360">
 
@@ -9285,7 +9804,7 @@ Lego poster showing every president of the USA by year.
 
 ---
 
-### #524 Refracted Sans Crystal Typeface
+### #552 Refracted Sans Crystal Typeface
 
 <img src="assets/gpt-image-2-x-discussions/refracted-sans-crystal-typeface-1.jpg" alt="Refracted Sans Crystal Typeface" width="540">
 
@@ -9302,7 +9821,7 @@ PHASE 1 — LETTERFORM: Render [LETTER] as a faceted crystal prism, [THICKNESS]m
 
 ---
 
-### #525 Scrambled Rubiks Cube Mirror Reflection
+### #553 Scrambled Rubiks Cube Mirror Reflection
 
 <img src="assets/gpt-image-2-x-discussions/scrambled-rubiks-cube-mirror-reflection-1.jpg" alt="Scrambled Rubiks Cube Mirror Reflection" width="540">
 
@@ -9319,7 +9838,7 @@ A validly scrambled Rubik's cube placed by a mirror, clearly showing its mirror 
 
 ---
 
-### #526 Snapshot From Actual Anime
+### #554 Snapshot From Actual Anime
 
 <img src="assets/gpt-image-2-x-discussions/snapshot-from-actual-anime-1.jpg" alt="Snapshot From Actual Anime" width="540">
 
@@ -9336,7 +9855,7 @@ Show me the attached image as a snapshot from an actual anime
 
 ---
 
-### #527 Average Engineers Screen
+### #555 Average Engineers Screen
 
 | View 1 | View 2 | View 3 |
 | --- | --- | --- |
@@ -9355,7 +9874,7 @@ average engineer's screen
 
 ---
 
-### #528 Pov Biker Stanford Campus
+### #556 Pov Biker Stanford Campus
 
 | View 1 | View 2 | View 3 |
 | --- | --- | --- |
@@ -9374,7 +9893,7 @@ POV from a biker riding around the Stanford campus
 
 ---
 
-### #529 A16Z Podcast Youtube Screengrab
+### #557 A16Z Podcast Youtube Screengrab
 
 | View 1 | View 2 | View 3 |
 | --- | --- | --- |
@@ -9393,7 +9912,7 @@ screen grab of a16z podcast on YouTube
 
 ---
 
-### #530 Handwritten Medical Notes Notebook
+### #558 Handwritten Medical Notes Notebook
 
 | View 1 | View 2 | View 3 |
 | --- | --- | --- |
@@ -9412,7 +9931,7 @@ A top-down, photorealistic close-up shot of a single page in a spiral-bound note
 
 ---
 
-### #531 Handwritten Notebook Notes
+### #559 Handwritten Notebook Notes
 
 | View 1 | View 2 |
 | --- | --- |
@@ -9431,7 +9950,7 @@ A realistic photo of an open dotted notebook lying flat, filled with dense handw
 
 ---
 
-### #532 Ikea Storefront At Twilight
+### #560 Ikea Storefront At Twilight
 
 | View 1 | View 2 | View 3 |
 | --- | --- | --- |
@@ -9450,7 +9969,7 @@ A high-resolution, photorealistic photograph taken at twilight (blue hour) of an
 
 ---
 
-### #533 Yahoo Homepage Screenshot
+### #561 Yahoo Homepage Screenshot
 
 <img src="assets/gpt-image-2-x-discussions/yahoo-homepage-screenshot-1.jpg" alt="Yahoo Homepage Screenshot" width="620">
 
@@ -9467,7 +9986,7 @@ Screenshot of the Yahoo homepage.
 
 ---
 
-### #534 Gta 6 Ingame Footage Monitor Shot
+### #562 Gta 6 Ingame Footage Monitor Shot
 
 | View 1 | View 2 |
 | --- | --- |
@@ -9486,7 +10005,7 @@ GTA 6 in-game footage, very detailed, very realistic. Close-up shot taken from a
 
 ---
 
-### #535 Raw Iphone Subway Hugging Couple
+### #563 Raw Iphone Subway Hugging Couple
 
 | View 1 | View 2 |
 | --- | --- |
@@ -9505,7 +10024,7 @@ Create a completely RAW quality, unprocessed, unedited image with full iPhone ca
 
 ---
 
-### #536 Ea Fc 26 Icon Neymar Pack
+### #564 Ea Fc 26 Icon Neymar Pack
 
 | View 1 | View 2 |
 | --- | --- |
@@ -9524,7 +10043,7 @@ EA FC 26 Icon Neymar pack. NO ps plus. Rating: 96. LW. NEYMAR JR. PAC 94 SHO 91 
 
 ---
 
-### #537 Jesus In Modern World
+### #565 Jesus In Modern World
 
 | View 1 | View 2 | View 3 |
 | --- | --- | --- |
@@ -9543,7 +10062,7 @@ Jesus in modern world
 
 ---
 
-### #538 Ccd Finger Gun Korean Idol Portrait
+### #566 Ccd Finger Gun Korean Idol Portrait
 
 <img src="assets/gpt-image-2-x-discussions/ccd-finger-gun-korean-idol-portrait-1.jpg" alt="Ccd Finger Gun Korean Idol Portrait" width="360">
 
@@ -9560,7 +10079,7 @@ CCD compact camera direct on-camera flash, full-body portrait, eye-level straigh
 
 ---
 
-### #539 F1 Ferrari Progression Infographic
+### #567 F1 Ferrari Progression Infographic
 
 <img src="assets/gpt-image-2-x-discussions/f1-ferrari-progression-infographic-1.jpg" alt="F1 Ferrari Progression Infographic" width="620">
 
@@ -9577,7 +10096,7 @@ Infographic which shows the progression of F1 Ferrari cars from old to latest ne
 
 ---
 
-### #540 Zelda Totk Link E531 Train
+### #568 Zelda Totk Link E531 Train
 
 <img src="assets/gpt-image-2-x-discussions/zelda-totk-link-e531-train-1.jpg" alt="Zelda Totk Link E531 Train" width="620">
 
@@ -9594,7 +10113,7 @@ In the game Zelda totk link is in a e531 series train made by him
 
 ---
 
-### #541 Gothic Twin Tail Lisa Comic Page
+### #569 Gothic Twin Tail Lisa Comic Page
 
 <img src="assets/gpt-image-2-x-discussions/gothic-twin-tail-lisa-comic-page-1.jpg" alt="Gothic Twin Tail Lisa Comic Page" width="360">
 
@@ -9611,7 +10130,7 @@ In the game Zelda totk link is in a e531 series train made by him
 
 ---
 
-### #542 Young Woman Taking Selfie With Sam Altman
+### #570 Young Woman Taking Selfie With Sam Altman
 
 <img src="assets/gpt-image-2-x-arena-likely/young-woman-taking-selfie-with-sam-altman-1.jpg" alt="Young Woman Taking Selfie With Sam Altman" width="440">
 
@@ -9628,7 +10147,7 @@ young woman taking selfie with Sam Altman
 
 ---
 
-### #543 Fully Labeled Human Cell
+### #571 Fully Labeled Human Cell
 
 | View 1 | View 2 |
 | --- | --- |
@@ -9647,7 +10166,7 @@ Create a fully labeled diagram of a human cell with at least 10 labeled elements
 
 ---
 
-### #544 Front Page Of A Newspaper
+### #572 Front Page Of A Newspaper
 
 <img src="assets/gpt-image-2-x-discussions/front-page-of-a-newspaper-1.jpg" alt="Front Page Of A Newspaper" width="360">
 

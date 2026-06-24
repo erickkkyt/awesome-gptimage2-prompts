@@ -202,6 +202,22 @@ def render_image_tag(local_image: str, alt: str, depth: int = 0, width: int | No
     return f'<img src="{image}" alt="{alt}" width="{width}">'
 
 
+def source_label(source_type: str) -> str:
+    if source_type == "x":
+        return "X"
+    if source_type == "user":
+        return "Local reference"
+    return source_type.replace("_", " ").title() or "Source"
+
+
+def source_line(item: dict) -> str:
+    source = item["post_url"]
+    label = source_label(item["source_type"])
+    if source.startswith(("http://", "https://")):
+        return f"- **Source:** [{label}]({source})"
+    return f"- **Source:** {label}"
+
+
 def build_cover_gallery(items: list[dict], depth: int = 0, link_prefix: str = "#") -> str:
     rows = []
     cover_items = select_cover_items(items, limit=9)
@@ -265,7 +281,6 @@ def build_prompt_blocks(items: list[dict], depth: int = 0) -> str:
         author_name = item["author_name"]
         author_handle = item["author_handle"]
         author_profile = f"https://x.com/{author_handle}"
-        source = item["post_url"]
         published = format_published_date(item["published_at"])
         languages = ", ".join(item["languages"])
         prompt = " ".join(item["prompt"].strip().split())
@@ -277,7 +292,7 @@ def build_prompt_blocks(items: list[dict], depth: int = 0) -> str:
                     image_gallery,
                     "",
                     f"- **Author:** [{author_name}]({author_profile})",
-                    f"- **Source:** [X]({source})",
+                    source_line(item),
                     f"- **Published:** {published}",
                     f"- **Languages:** {languages}",
                     "",
@@ -319,7 +334,7 @@ def export_prompts_json(items: list[dict]) -> None:
                 "date": item["published_at"],
                 "published": format_published_date(item["published_at"]),
                 "languages": item["languages"],
-                "source": "X",
+                "source": source_label(item["source_type"]),
                 "source_url": item["post_url"],
                 "pair_ids": item["pair_ids"],
             }

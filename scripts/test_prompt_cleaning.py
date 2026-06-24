@@ -37,6 +37,43 @@ class PromptCleaningTests(unittest.TestCase):
             "Create a premium editorial-style wildlife infographic.",
         )
 
+    def test_extract_prompt_strips_chinese_prompt_marker_shell(self) -> None:
+        prompt, _reason = extract_prompt(
+            "gpt-image-2 的复杂提示词准确性测试\n"
+            "大家可以对比看看图像是不是准确复刻描述。\n"
+            "提示词如下：\n"
+            "该画面为中近景，采用平视镜头，聚焦于一位年轻女性。"
+        )
+
+        self.assertEqual(
+            prompt,
+            "该画面为中近景，采用平视镜头，聚焦于一位年轻女性。",
+        )
+
+    def test_cleaning_strips_short_chinese_social_intro_before_prompt_label(self) -> None:
+        prompt = clean_social_prompt_shell(
+            "我去！OpenAI 新模型这尺度有点大呀！\n"
+            "提示词：帮我生成一个以《金瓶梅》为主题的古代 ARPG MMO 开放世界游戏的截图"
+        )
+
+        self.assertEqual(
+            prompt,
+            "帮我生成一个以《金瓶梅》为主题的古代 ARPG MMO 开放世界游戏的截图",
+        )
+
+    def test_cleaning_extracts_japanese_prompt_inside_social_reaction(self) -> None:
+        prompt = clean_social_prompt_shell(
+            "ほうほう　ワイもうわさの　duct-tape-3　こと　GPTimage2　とやらを使ってみたぞよ\n"
+            "すっげーな！\n"
+            "まずプロンプトが「小悪魔リリムリリィちゃんが　スーパーファミコンのゲームだったときのポスターを考えて」に　画像数枚だけで\n"
+            "このクオリティ　細かい説明呪文なし　すごいぜ！"
+        )
+
+        self.assertEqual(
+            prompt,
+            "小悪魔リリムリリィちゃんが　スーパーファミコンのゲームだったときのポスターを考えて",
+        )
+
     def test_extract_prompt_keeps_json_prompt_value(self) -> None:
         prompt, _reason = extract_prompt(
             'GPT Image 2 on ChatGPT\n\n'
@@ -123,6 +160,76 @@ class PromptCleaningTests(unittest.TestCase):
             "High-fashion Y2K-inspired editorial artwork featuring a stylish young East Asian woman.",
         )
 
+    def test_cleaning_strips_available_in_social_promo_without_made_with_line(self) -> None:
+        prompt = clean_social_prompt_shell(
+            "Create a premium editorial portrait with glossy black-and-gold magazine typography.\n\n"
+            "🔗Available in\n"
+            "#AIart #GPTImage2"
+        )
+
+        self.assertEqual(
+            prompt,
+            "Create a premium editorial portrait with glossy black-and-gold magazine typography.",
+        )
+
+    def test_cleaning_strips_trailing_free_prompt_guide_cta(self) -> None:
+        prompt = clean_social_prompt_shell(
+            "Create a cinematic futuristic storyboard in 10 shots with neon skyline lighting.\n\n"
+            "🎁 20,000+ ChatGPT Prompts and free guide"
+        )
+
+        self.assertEqual(
+            prompt,
+            "Create a cinematic futuristic storyboard in 10 shots with neon skyline lighting.",
+        )
+
+    def test_cleaning_preserves_structured_json_prompt_with_guide_wording(self) -> None:
+        source = (
+            '{\n'
+            '  "prompt_name": "Universal Hand-Drawn Pencil Caricature Generator",\n'
+            '  "description": "Transforms any attached person into a realistic hand-drawn portrait.",\n'
+            '  "linework": "Use freehand guide marks only where they belong inside the drawing."\n'
+            '}'
+        )
+
+        self.assertEqual(clean_social_prompt_shell(source), source)
+
+    def test_cleaning_strips_chatgpt_upload_step_shell(self) -> None:
+        prompt = clean_social_prompt_shell(
+            "1. Open Chat GPT\n"
+            "2. Upload your image\n"
+            "3. Paste Prompt\n"
+            "Generate a cinematic minimal portrait of a solitary man."
+        )
+
+        self.assertEqual(
+            prompt,
+            "Generate a cinematic minimal portrait of a solitary man.",
+        )
+
+    def test_cleaning_strips_social_question_tail(self) -> None:
+        prompt = clean_social_prompt_shell(
+            "Make a coloring book page with themes of [SUBJECTS], portrait mode.\n\n"
+            "Any themes you'd want me to try next? Curious to hear your ideas"
+        )
+
+        self.assertEqual(
+            prompt,
+            "Make a coloring book page with themes of [SUBJECTS], portrait mode.",
+        )
+
+    def test_cleaning_strips_comments_link_tail(self) -> None:
+        prompt = clean_social_prompt_shell(
+            "Create a clean collection board of reusable AI prompt categories.\n\n"
+            "Save it now!\n\n"
+            "Link in the comments below 👇"
+        )
+
+        self.assertEqual(
+            prompt,
+            "Create a clean collection board of reusable AI prompt categories.",
+        )
+
     def test_cleaning_preserves_prompt_internal_trailing_quote(self) -> None:
         prompt = clean_social_prompt_shell(
             'Make an image, write "{argument name="text" default="Welcome MR14"}"'
@@ -182,6 +289,44 @@ class PromptCleaningTests(unittest.TestCase):
                 "I’ll drop the full negative prompt in the comments."
             )
         )
+
+    def test_detects_comment_only_caption_without_prompt(self) -> None:
+        self.assertTrue(is_unrecoverable_social_caption("in comments"))
+        self.assertEqual(reject_low_value_prompt("in comments"), "full_prompt_not_present")
+
+    def test_detects_prompt_collection_promo_without_image_prompt(self) -> None:
+        caption = (
+            "Seedance 2.0, Nano Banana, etc. Prompts are already divided into many groups "
+            "such as UI & Graphic, Poster Design, Product & Brand.\n\n"
+            "Save it now!\n\n"
+            "Link in the comments below 👇"
+        )
+
+        self.assertTrue(is_unrecoverable_social_caption(caption))
+        self.assertEqual(reject_low_value_prompt(caption), "full_prompt_not_present")
+
+    def test_detects_free_chatgpt_prompt_guide_promo_without_image_prompt(self) -> None:
+        caption = (
+            "🎁 20,000+ ChatGPT Prompts and free guide.\n"
+            "Save the link and check the comments below."
+        )
+
+        self.assertTrue(is_unrecoverable_social_caption(caption))
+        self.assertEqual(
+            reject_low_value_prompt(caption),
+            "prompt_collection_promo_not_reusable",
+        )
+
+    def test_detects_full_original_prompt_below_without_body(self) -> None:
+        caption = (
+            "Original Design\n\n"
+            "💧[ FANTASY SILHOUETTE 👤 TITLE ]\n\n"
+            "Worked on this a few days, create your own jrpg title logo ~\n\n"
+            "🔻full original prompt below"
+        )
+
+        self.assertTrue(is_unrecoverable_social_caption(caption))
+        self.assertEqual(reject_low_value_prompt(caption), "full_prompt_not_present")
 
     def test_keeps_valid_prompt_with_social_media_context(self) -> None:
         self.assertFalse(
