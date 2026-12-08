@@ -9,7 +9,7 @@
 
 > Scroll through 572 source-post cards and 877 curated GPT-Image-2 results, open any card, and copy the prompt directly into your own image workflow.
 
-Gallery build date: 2026-06-24. Latest source post date: 2026-05-16.
+Gallery build date: 2026-12-09. Latest source post date: 2026-05-16.
 
 [Browse Collection](./collections/gpt-image-2-prompt/README.md) • [Download JSON](./prompts/prompts.json)
 
@@ -10182,4 +10182,8 @@ Generate an image of the front page of a newspaper for today that includes today
 ```
 
 ---
+
+## More BeatAPI prompt galleries
+
+- [Nano Banana 3 Prompt Gallery](https://github.com/BeatAPI/awesome-nano-banana-3-prompts)
 

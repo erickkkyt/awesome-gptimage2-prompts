@@ -405,6 +405,10 @@ def build_root_readme(items: list[dict]) -> str:
             "",
             prompt_blocks,
             "",
+            "## More BeatAPI prompt galleries",
+            "",
+            "- [Nano Banana 3 Prompt Gallery](https://github.com/BeatAPI/awesome-nano-banana-3-prompts)",
+            "",
         ]
     )
 
