@@ -7,6 +7,7 @@ import os
 import re
 import sys
 import time
+import urllib.error
 import urllib.parse
 import urllib.request
 from datetime import datetime, timedelta, timezone
@@ -31,8 +32,8 @@ LIKELY_PATH = DATA_DIR / "x-arena-likely.json"
 PAIRS_PATH = DATA_DIR / "x-prompt-image-pairs.json"
 ASSET_DIR = ROOT / "assets" / "gpt-image-2-x-discussions"
 SUMMARY_PATH = ROOT / "tmp" / "gptimage2-latest-ingest-summary.json"
-SEARCH_ENDPOINT = "https://api.twitterapi.io/twitter/tweet/advanced_search"
-TWEETS_ENDPOINT = "https://api.twitterapi.io/twitter/tweets"
+LEGACY_HOST = "https://api.twitterapi.io"
+BLIPBIRD_HOST = "https://api.blipbird.com"
 DEFAULT_QUERIES = [
     '"GPT Image 2" "Prompt:" filter:images -filter:retweets',
     '"GPT-Image-2" prompt filter:images -filter:retweets',
@@ -46,7 +47,7 @@ DEFAULT_QUERIES = [
 
 def parse_args() -> argparse.Namespace:
     parser = argparse.ArgumentParser(
-        description="Ingest new GPT-Image-2 prompt-image pairs from X via twitterapi.io."
+        description="Ingest new GPT-Image-2 prompt-image pairs from X."
     )
     parser.add_argument("--target", type=int, default=100)
     parser.add_argument("--max-pages-per-query", type=int, default=10)
@@ -309,14 +310,39 @@ def tweet_created_at(value: str) -> datetime | None:
     return parsed.astimezone(timezone.utc)
 
 
-def request_json(query: str, cursor: str | None, api_key: str) -> dict[str, Any]:
+def x_reader() -> tuple[str, str]:
+    key = os.getenv("BLIPBIRD_API_KEY", "").strip()
+    if key:
+        return BLIPBIRD_HOST, key
+    old = os.getenv("TWITTERAPI_IO_API_KEY", "").strip()
+    if not old:
+        raise SystemExit("Set BLIPBIRD_API_KEY to read X posts")
+    return LEGACY_HOST, old
+
+
+def read_x(reader: tuple[str, str], path: str, params: dict[str, str]) -> dict[str, Any]:
+    host, key = reader
+    req = urllib.request.Request(f"{host}/twitter/{path}?{urllib.parse.urlencode(params)}")
+    req.add_unredirected_header("X-API-Key", key)
+    try:
+        with urllib.request.urlopen(req, timeout=45) as response:
+            data = json.loads(response.read().decode("utf-8"))
+    except urllib.error.HTTPError as exc:
+        if exc.code == 410 and host == LEGACY_HOST:
+            raise SystemExit("TwitterAPI.io discontinued service (410). Set BLIPBIRD_API_KEY.") from exc
+        raise
+    if data.get("error") or data.get("status") in ("error", "failed"):
+        raise ValueError("X provider rejected the request")
+    if not isinstance(data.get("tweets"), list):
+        raise ValueError("Missing tweets in X response")
+    return data
+
+
+def request_json(query: str, cursor: str | None, reader: tuple[str, str]) -> dict[str, Any]:
     params = {"query": query, "queryType": "Latest"}
     if cursor:
         params["cursor"] = cursor
-    url = f"{SEARCH_ENDPOINT}?{urllib.parse.urlencode(params)}"
-    req = urllib.request.Request(url, headers={"X-API-Key": api_key})
-    with urllib.request.urlopen(req, timeout=45) as response:
-        return json.loads(response.read().decode("utf-8"))
+    return read_x(reader, "tweet/advanced_search", params)
 
 
 def parse_tweet_ids(value: str | None) -> list[str]:
@@ -325,16 +351,11 @@ def parse_tweet_ids(value: str | None) -> list[str]:
     return [item for item in re.split(r"[\s,]+", value.strip()) if item]
 
 
-def request_tweets_by_ids(tweet_ids: list[str], api_key: str) -> list[dict[str, Any]]:
+def request_tweets_by_ids(tweet_ids: list[str], reader: tuple[str, str]) -> list[dict[str, Any]]:
     if not tweet_ids:
         return []
     params = {"tweet_ids": ",".join(tweet_ids)}
-    url = f"{TWEETS_ENDPOINT}?{urllib.parse.urlencode(params)}"
-    req = urllib.request.Request(url, headers={"X-API-Key": api_key})
-    with urllib.request.urlopen(req, timeout=45) as response:
-        data = json.loads(response.read().decode("utf-8"))
-    tweets = data.get("tweets") or []
-    return tweets if isinstance(tweets, list) else []
+    return read_x(reader, "tweets", params)["tweets"]
 
 
 def download(url: str, path: Path) -> None:
@@ -371,9 +392,8 @@ def sort_records(records: list[dict[str, Any]]) -> list[dict[str, Any]]:
 
 def main() -> int:
     args = parse_args()
-    api_key = os.environ.get("TWITTERAPI_IO_API_KEY")
-    if not api_key:
-        raise SystemExit("TWITTERAPI_IO_API_KEY is required")
+    reader = x_reader()
+    source = "Blipbird" if reader[0] == BLIPBIRD_HOST else "twitterapi.io"
 
     verified = load_json(VERIFIED_PATH)
     likely = load_json(LIKELY_PATH)
@@ -471,7 +491,7 @@ def main() -> int:
                 "prompt_visibility": "visible_in_post",
                 "mapping_confidence": "high",
                 "model_confidence": "high",
-                "notes": "Prompt and media recovered from the source X post via twitterapi.io search.",
+                "notes": f"Prompt and media recovered from the source X post via {source}.",
                 "image_url": image_url,
                 "local_image": local_image,
             }
@@ -501,7 +521,7 @@ def main() -> int:
             "prompt_visibility": "visible_in_post",
             "mapping_confidence": "high",
             "model_confidence": "high",
-            "notes": "Prompt and media recovered from the source X post via twitterapi.io search.",
+            "notes": f"Prompt and media recovered from the source X post via {source}.",
             "image_urls": image_urls,
             "local_images": local_images,
         }
@@ -515,7 +535,7 @@ def main() -> int:
         seen_pair_ids.update(item["id"] for item in pair_records)
         seen_local_images.update(item["local_image"] for item in pair_records)
 
-    for tweet in request_tweets_by_ids(parse_tweet_ids(args.tweet_ids), api_key):
+    for tweet in request_tweets_by_ids(parse_tweet_ids(args.tweet_ids), reader):
         if len(accepted_groups) >= args.target:
             break
         process_tweet(tweet)
@@ -529,10 +549,11 @@ def main() -> int:
             else base_query
         )
         cursor = None
+        seen_cursors = set()
         for page in range(args.max_pages_per_query):
             if len(accepted_groups) >= args.target:
                 break
-            data = request_json(query, cursor, api_key)
+            data = request_json(query, cursor, reader)
             tweets = data.get("tweets") or []
             if not isinstance(tweets, list) or not tweets:
                 break
@@ -544,8 +565,11 @@ def main() -> int:
                     break
 
             cursor = data.get("next_cursor")
-            if not data.get("has_next_page") or not cursor:
+            if not data.get("has_next_page") or not isinstance(cursor, str) or not cursor:
                 break
+            if cursor in seen_cursors:
+                break
+            seen_cursors.add(cursor)
             time.sleep(0.4)
 
         if len(accepted_groups) >= args.target:
